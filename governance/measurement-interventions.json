@@ -1834,12 +1834,12 @@
         "src/data/learn.ts": "ac44b6d1a00be5d6711b2a2a48d3105601f7eb87b9f36b5089c199e181a994e4",
         "src/data/monetization-route-registry.mjs": "196f53312cf4cf5611a89581f382dee46743f70153c9bb40778bcb7d69bf6290",
         "src/pages/index.astro": "88ef01cbd39892f12324f9d97a181530818068a3cc38f3c9698b86ca87da7bbc",
-        "src/pages/learn/buddhist-handbook/[slug].astro": "35097a5b26d57ab0eaacc9de8c08b096fa775be84484b369889f8cc3c455a240",
-        "src/pages/learn/buddhist-handbook/index.astro": "84823a1c2a44220a45ca22b93bc703248df82bee3332d04af760531c61dbcce7",
+        "src/pages/learn/buddhist-handbook/[slug].astro": "8f0575986f5c090df14c76887a17ef5e2029acca5b291e1c4fb0b714eede2d1c",
+        "src/pages/learn/buddhist-handbook/index.astro": "b4cd2e5dad3807554ef6dfda751ca15483c2b59cd181ff1f0c71ebc5a8edb9d8",
         "src/pages/learn/index.astro": "484e852a76190548e3133e6b19458edc1ba29bb85961b2cbe91c873dcc61ca30",
         "src/pages/search-index.json.ts": "fd953b533f98af7e2dec4aac74fe4155279a20d2fee9a710094a982da4453c72",
         "src/pages/sitemap.xml.ts": "98153a130748ea7498510b812a1fe84a8e873fa10a9073ede5b3bb80a85cbb83",
-        "src/styles/handbook-reflow.css": "f06118748c3b087f1348f16d5837e770970ac6c0b59dc76220acf295b0993a97"
+        "src/styles/handbook-reflow.css": "b463687803db8b3670a5f717510ad9255380cad3f6219191c8e66ef4d5fdc2a8"
       },
       "supersedesFiles": [
         {

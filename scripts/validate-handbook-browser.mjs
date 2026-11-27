@@ -18,7 +18,7 @@ const browser = await chromium.launch({
 });
 
 try {
-  const context = await browser.newContext();
+  const context = await browser.newContext({ reducedMotion: "reduce" });
   const page = await context.newPage();
   const errors = [];
   page.on("pageerror", (error) => errors.push(error.message));
@@ -78,11 +78,19 @@ try {
           root.style.setProperty("font-size", `${originalSize * 2}px`, "important");
           const main = document.querySelector("main");
           const enlarged = parseFloat(getComputedStyle(root).fontSize) === originalSize * 2;
-          const fits = root.scrollWidth <= innerWidth && main.scrollWidth <= main.clientWidth;
+          const overflow = {
+            document: root.scrollWidth - innerWidth,
+            main: main.scrollWidth - main.clientWidth
+          };
+          const fits = overflow.document <= 0 && overflow.main <= 0;
+          const protrudingElements = fits ? [] : [...document.querySelectorAll("body *")]
+            .filter((element) => element.getBoundingClientRect().right > innerWidth + 0.5)
+            .slice(0, 15)
+            .map((element) => [element.tagName, element.getAttribute("class")]);
           root.style.removeProperty("font-size");
-          return { enlarged, fits };
+          return { enlarged, fits, overflow, protrudingElements };
         });
-        assert.deepEqual(reflow, { enlarged: true, fits: true }, `200% text reflow at ${width}: ${route}`);
+        assert.ok(reflow.enlarged && reflow.fits, `200% text reflow at ${width}: ${route} ${JSON.stringify(reflow)}`);
         checks.push({ route, width, textSizePercent: 200, reflow: true });
       }
     }

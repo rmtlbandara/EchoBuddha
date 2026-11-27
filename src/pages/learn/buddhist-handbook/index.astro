@@ -131,7 +131,7 @@ const jsonLd = [
 
 <style>
   .handbook-hero { background: linear-gradient(135deg, rgba(240, 232, 211, 0.72), rgba(231, 240, 229, 0.54)); }
-  .handbook-hero__grid { align-items: center; display: grid; gap: clamp(2rem, 5vw, 4.5rem); }
+  .handbook-hero__grid { align-items: center; display: grid; gap: clamp(2rem, 5vw, 4.5rem); grid-template-columns: minmax(0, 1fr); }
   .handbook-hero__visual { display: block; }
   .handbook-hero__visual img { aspect-ratio: 16 / 9; border: 1px solid var(--color-line); border-radius: calc(var(--radius) * 1.5); box-shadow: var(--shadow-soft); display: block; height: auto; object-fit: cover; width: 100%; }
   .handbook-actions { align-items: center; display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; }

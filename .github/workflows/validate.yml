@@ -91,9 +91,6 @@ jobs:
       - name: Build site
         run: npm run build
 
-      - name: Run consent and accessibility browser gate
-        run: npm run audit:browser && BROWSER_ENGINES=chromium npm run audit:tools:browser && node scripts/validate-november-editorial-browser.mjs && npm run audit:buddhist-questions:browser && BROWSER_ENGINES=chromium npm run audit:guides:browser
-
       - name: Validate handbook navigation, search and accessibility
         run: |
           npm run preview -- --host 127.0.0.1 --port 4321 &
@@ -104,6 +101,9 @@ jobs:
             sleep 1
           done
           node scripts/validate-handbook-browser.mjs
+
+      - name: Run consent and accessibility browser gate
+        run: npm run audit:browser && BROWSER_ENGINES=chromium npm run audit:tools:browser && node scripts/validate-november-editorial-browser.mjs && npm run audit:buddhist-questions:browser && BROWSER_ENGINES=chromium npm run audit:guides:browser
 
       - name: Upload browser evidence
         if: always()
