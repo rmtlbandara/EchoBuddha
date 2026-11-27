@@ -5,6 +5,7 @@ import ArticleCard from "../components/ArticleCard.astro";
 import { getBuddhistQuestion, getBuddhistQuestionPath } from "../data/buddhistQuestions";
 import { dailyReflections } from "../data/dailyReflections";
 import { fullArticles } from "../data/site";
+import { HANDBOOK_PATH, handbookCountLabel } from "../data/handbook";
 
 const title = "Buddhist Wisdom, Learning & Meditation | Echo Buddha";
 const description =
@@ -199,10 +200,10 @@ const featuredDailyReflection = dailyReflections[0];
         <img src="/images/handbook/refined/buddhist-life-practice-handbook.webp" srcset="/images/handbook/refined/buddhist-life-practice-handbook-800.webp 800w, /images/handbook/refined/buddhist-life-practice-handbook.webp 1600w" sizes="(min-width: 900px) 44vw, 100vw" alt="A Bodhi tree, palm-leaf manuscript, alms bowl, and path toward a stupa at dawn" width="1600" height="900" loading="lazy" decoding="async" />
       </picture>
       <div>
-        <span class="eyebrow">Structured study · Two parts · Twelve chapters</span>
+        <span class="eyebrow">Structured study · {handbookCountLabel}</span>
         <h2 id="homepage-handbook-heading">Buddhist Life & Practice Handbook</h2>
-        <p class="lede">Study the Triple Gem and refuge, then follow the lay Buddhist path through ethics, generosity, shared learning, household life, and accountable Saṅgha relationships.</p>
-        <a class="button button--secondary" href="/learn/buddhist-handbook/">Explore the Handbook</a>
+        <p class="lede">Study the Triple Gem and refuge, explore lay and community practice, and go deeper into non-harming, the ten courses of action, and kamma.</p>
+        <a class="button button--secondary" href={`${HANDBOOK_PATH}/`}>Explore the Handbook</a>
       </div>
     </div>
   </section>

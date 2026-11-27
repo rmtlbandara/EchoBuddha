@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "observedDateLocal": "2026-11-27",
+  "observedTimezone": "Asia/Colombo",
+  "baselineSha": "fdc74711bb6051c11efc7b9cc0f8163a57e16c80",
+  "baselineProductionSha": "59766461e71a1c3a59917c95194efb40aad50be5",
+  "baselineProductionWorkflowRunId": 44435296691,
+  "baselineProductionCloudflareVersionId": "551184b8-3d03-4f8f-ba99-18a48aa5f840",
+  "inventory": {
+    "html": 376,
+    "sitemap": 178,
+    "internalSearch": 355,
+    "holdManualReview": 103,
+    "noindex": 198,
+    "handbookParts": 2,
+    "handbookChapters": 12
+  },
+  "dashboardObservations": {
+    "searchConsole": {
+      "property": "sc-domain:echobuddha.com",
+      "sitemapStatus": "Success",
+      "sitemapLastRead": "2026-11-23",
+      "discoveredPages": 178
+    },
+    "bing": {
+      "property": "https://echobuddha.com/",
+      "sitemapStatus": "Success",
+      "sitemapLastCrawled": "2026-11-24",
+      "discoveredUrls": 178
+    },
+    "adsense": {
+      "site": "echobuddha.com",
+      "status": "Needs attention",
+      "issue": "Low value content",
+      "adsTxt": "Authorized",
+      "statusUpdatedLocal": "2026-11-21 05:14 +0530"
+    }
+  },
+  "historicalInterventions": [
+    {
+      "id": "adsense-final-readiness-2026-11-11",
+      "sha256": "03a0591ea5b2c48f1c575f56aff84bd73ff92948f4aa82da7620b19dda3fd0c9"
+    },
+    {
+      "id": "november-manuscript-refined-candidate-2026-11-14",
+      "sha256": "f133032a82eb107c9650011b4b4dbbe492e97746d67809dacee861a64fd88585"
+    },
+    {
+      "id": "buddhist-questions-q10-q12-2026-11-18",
+      "sha256": "6cb210d71c3a3c219294c1dff5fb50df2b136ad4605ab55199186fdac6458886"
+    },
+    {
+      "id": "handbook-part-two-2026-11-03",
+      "sha256": "17c9d733e8841fb7b2f54af2e1464e7df1651b0c0fd503d0b9d921555e8b998b"
+    }
+  ]
+}

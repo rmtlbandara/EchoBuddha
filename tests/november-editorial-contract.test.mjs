@@ -18,20 +18,27 @@ const q10q12Routes = [
 ];
 const q9Route = '/learn/questions-about-buddhism/which-cetiya-gives-more-merit/';
 const questionHub = '/learn/questions-about-buddhism/';
+const handbookHub = '/learn/buddhist-handbook/';
+const handbookPartThree = ['ten-unwholesome-actions', 'non-harming-first-precept', 'kamma-responsibility-and-results'].map(slug => handbookHub + slug + '/');
+const householdChapter = handbookHub + 'households-sangha-accountability/';
 
 test('November candidate preserves every protected library body and its metadata', () => {
   assert.equal(baseline.protectedRoutes.length, 23);
   for (const expected of baseline.protectedRoutes) {
     const actual = html(expected.route);
-    if (![questionHub, q9Route].includes(expected.route)) {
-      assert.equal(hash(mainContent(actual)), expected.mainSha256, `${expected.route}: authored body`);
+    if (![questionHub, q9Route, handbookHub].includes(expected.route)) {
+      const body = mainContent(actual);
+      const originalBody = expected.route === householdChapter
+        ? body.replace(/<a class="surface chapter-navigation__next" href="\/learn\/buddhist-handbook\/ten-unwholesome-actions\/"[^>]*><span[^>]*>Next chapter<\/span><strong[^>]*>The Ten Unwholesome Actions<\/strong><\/a>/, "")
+        : body;
+      assert.equal(hash(originalBody), expected.mainSha256, `${expected.route}: authored body`);
     }
     assert.equal(actual.match(/<title>(.*?)<\/title>/s)?.[1], expected.title, expected.route);
-    assert.equal(metaContent(actual,'description'), expected.description, expected.route);
+    if (expected.route !== handbookHub) assert.equal(metaContent(actual,'description'), expected.description, expected.route);
     assert.equal(canonicalHref(actual), expected.canonical, expected.route);
     assert.equal(/noindex/.test(metaContent(actual,'robots')), expected.noindex, expected.route);
   }
-  for (const file of ['src/data/handbook.ts','src/pages/learn/buddhist-handbook/index.astro','src/pages/learn/buddhist-handbook/[slug].astro','src/pages/learn/questions-about-buddhism.astro','src/pages/learn/questions-about-buddhism/[slug].astro']) {
+  for (const file of ['src/pages/learn/questions-about-buddhism.astro','src/pages/learn/questions-about-buddhism/[slug].astro']) {
     assert.equal(hash(fs.readFileSync(file)), baseline.fileHashes[file], file);
   }
 });
@@ -39,7 +46,7 @@ test('November candidate preserves every protected library body and its metadata
 test('November inventory adds only the accepted finite routes and preserves existing index/canonical state', () => {
   const generated = fs.readdirSync('dist', {recursive:true}).filter(f=>String(f).endsWith('.html')).map(f=>'/'+String(f).replace(/index\.html$/,''));
   const before = new Set(previous.map(r=>r.route));
-  assert.deepEqual(generated.filter(r=>!before.has(r)).sort(), [...edition.indexableRoutes,...edition.userPermalinks,...q10q12Routes].sort());
+  assert.deepEqual(generated.filter(r=>!before.has(r)).sort(), [...edition.indexableRoutes,...edition.userPermalinks,...q10q12Routes,...handbookPartThree].sort());
   for (const expected of previous) {
     const actual = html(expected.route);
     if(expected.route !== '/404.html') assert.equal(canonicalHref(actual), expected.canonical, expected.route);
@@ -50,7 +57,7 @@ test('November inventory adds only the accepted finite routes and preserves exis
     assert.equal(search.filter(item=>item.url===route).length,1,route);
     assert.equal(canonicalHref(html(route)),'https://echobuddha.com'+route);
   }
-  for (const route of q10q12Routes) {
+  for (const route of [...q10q12Routes, ...handbookPartThree]) {
     assert.ok(sitemap.has(route), route);
     assert.equal(search.filter(item=>item.url===route).length,1,route);
     assert.equal(canonicalHref(html(route)),'https://echobuddha.com'+route);

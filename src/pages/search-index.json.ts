@@ -7,7 +7,7 @@ import {
   resourceGroups
 } from "../data/learn";
 import { buddhistQuestions, getBuddhistQuestionPath } from "../data/buddhistQuestions";
-import { HANDBOOK_PATH, getHandbookPath, handbookPages } from "../data/handbook";
+import { HANDBOOK_DESCRIPTION, HANDBOOK_PATH, getHandbookChapterLabel, getHandbookPath, handbookPages } from "../data/handbook";
 import {
   fullArticles,
   getQuoteStoryPath,
@@ -118,7 +118,7 @@ const handbookItems: SearchIndexItem[] = handbookPages.map((page) => ({
   url: getHandbookPath(page),
   type: "Handbook Chapter",
   excerpt: page.description,
-  category: page.eyebrow,
+  category: getHandbookChapterLabel(page),
   section: "Buddhist Life & Practice Handbook",
   date: page.publishedDate,
   keywords: [page.title, ...page.searchTerms, ...page.relatedTerms],
@@ -335,7 +335,7 @@ const hubItems: SearchIndexItem[] = [
     title: "Buddhist Life & Practice Handbook",
     url: `${HANDBOOK_PATH}/`,
     type: "Learning Collection",
-    excerpt: "A two-part, twelve-chapter guide to the Triple Gem, refuge, lay Buddhist ethics, character, shared practice, and accountable community relationships.",
+    excerpt: HANDBOOK_DESCRIPTION,
     category: "Structured Study",
     section: "Learn",
     keywords: ["Buddhist handbook", "Triple Gem", "Three Jewels", "taking refuge", "Buddha refuge", "Dhamma refuge", "Sangha refuge", "Saṅgha", "lay Buddhist path", "upasaka", "upasika", "Five Precepts", "generosity", "householder", "Vinaya", "monastic community"],

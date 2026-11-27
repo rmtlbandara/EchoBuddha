@@ -1213,7 +1213,7 @@ export const buddhism101Pages: LearningPage[] = [
     "heading": "The First Precept: Respect for Life",
     "paragraphs": [
       "The first precept trains us to avoid taking life. For many beginners, this begins with obvious non-violence, but it also invites a gentler relationship with living beings. It can shape how we treat animals, insects, the natural world, and people who are difficult to like.",
-      "In daily life, this precept may appear as patience during anger, careful driving, eating with gratitude, or refusing to turn another person into an enemy in the mind. It does not answer every ethical question with one simple rule, but it asks a steady question: does this action increase harm or protect life?"
+      "In daily life, this precept may appear as patience during anger, careful driving, eating with gratitude, or refusing to turn another person into an enemy in the mind. It does not answer every ethical question with one simple rule, but it asks a steady question: does this action increase harm or protect life? The Handbook chapter on <a href='/learn/buddhist-handbook/non-harming-first-precept/'>non-harming and the First Precept</a> examines how intention and care apply when harm occurs."
     ]
   },
   {
@@ -1265,7 +1265,8 @@ export const buddhism101Pages: LearningPage[] = [
     relatedLinks: [
       { label: "Noble Eightfold Path", href: "/learn/buddhism-101/the-noble-eightfold-path-explained/" },
       { label: "Right Speech in Daily Life", href: "/learn/sutta-for-daily-life/right-speech-in-daily-life/" },
-      { label: "Karma Lesson", href: "/learn/buddhism-101/what-is-karma-in-buddhism/" }
+      { label: "Karma Lesson", href: "/learn/buddhism-101/what-is-karma-in-buddhism/" },
+      { label: "The Ten Unwholesome Actions", href: "/learn/buddhist-handbook/ten-unwholesome-actions/" }
     ],
     sourceNote:
       "Source note: The Five Precepts are widely taught in Buddhist traditions as lay ethical trainings. Echo Buddha presents them in original beginner-friendly language for reflection and daily practice.",
@@ -1415,6 +1416,7 @@ export const buddhism101Pages: LearningPage[] = [
     practice: "Before one consequential action, name the intention, likely effect, and repair you would owe if harm occurs. Then choose the least harmful honest action available.",
     relatedLinks: [
       { label: "Daily Karma Practice Article", href: "/articles/what-is-karma-in-buddhism/" },
+      { label: "Kamma, Responsibility, and Results", href: "/learn/buddhist-handbook/kamma-responsibility-and-results/" },
       { label: "Karma Dictionary Term", href: "/learn/buddhist-dictionary/karma/" },
       { label: "Dependent Origination", href: "/learn/buddhism-101/dependent-origination-explained/" },
       { label: "Karma Quote", href: "/quotes/wisdom/karma-begins-in-intention/" }

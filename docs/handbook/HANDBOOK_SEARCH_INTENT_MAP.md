@@ -25,3 +25,15 @@ Date: 2026-11-03
 - Search metadata includes legitimate variants such as `Saṅgha`/`Sangha`, `Viṣṇu`/`Vishnu`, and `Theravāda`/`Theravada` without invisible keyword blocks.
 - The handbook supplies depth; beginner lessons retain beginner intent; Deeper Questions retain source-critical historical intent.
 - Hub → chapter, chapter → hub, previous/next, and three contextual related-learning links remain crawlable `<a href>` links.
+
+## Part III ownership
+
+All three articles use the existing hub, Article and BreadcrumbList templates, one canonical URL each, and the existing search and sitemap pipelines. The hub includes all 15 chapters in its collection data.
+
+| Canonical chapter under `/learn/buddhist-handbook/` | Reader intent | Established owner and scope | Discovery |
+| --- | --- | --- | --- |
+| `ten-unwholesome-actions/` | Identify and compare the ten courses and their wholesome counterparts | Five Precepts remains the lay undertaking overview. Right Speech remains the deeper speech lesson. This chapter owns the full 3/4/3 taxonomy. | Part III, chapter 12 next link, First Precept previous link, Five Precepts related learning, and non-diacritic and Pāli search variants |
+| `non-harming-first-precept/` | Apply the first training with care to accident, intention and foreseeability | Five Precepts retains the quick overview. This chapter owns the exact undertaking, five-factor Theravāda explanation and safe ordinary examples. | Part III, chapter 13 next link, chapter 15 previous link, contextual Five Precepts link |
+| `kamma-responsibility-and-results/` | Understand shared responsibility, ripening, and what suffering can tell us | Karma retains beginner definition and daily habits. Q12 retains whether intention alone completes an act. This chapter owns the MN 135–136 and SN 36.21 comparison. | Part III, chapter 14 next link, Karma related learning, and both `vipāka` and `vipaka` search variants |
+
+The hub, Home and Learn share the actual chapter count. The Five Precepts and Karma entry points add contextual links, with their existing titles, dates and canonicals retained. No search keywords target methods of harm. The three new routes are reviewed for indexability, with monetization on manual hold.

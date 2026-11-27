@@ -386,6 +386,54 @@
       "date": "2026-11-27",
       "owner": "Release engineering reconciliation of the adopted Q10–Q12 production gate against the authoritative upstream advisory status.",
       "reason": "GitHub withdrew GHSA-fc5q-39xc-vjpf because it is not a security issue. Remove the active exception, preserve an inactive historical record, and restore strict zero-high/zero-critical dependency enforcement after npm audit reports zero findings."
+    },
+    {
+      "type": "protected-file",
+      "target": "src/data/handbook.ts",
+      "approved": true,
+      "date": "2026-11-27",
+      "owner": "Echo Buddha project owner adopted writing-block-29.md and explicitly requested completion and production/live deployment.",
+      "reason": "Assign explicit handbook parts, preserve existing chapter content and metadata, and integrate the approved chapters with chapter 12 navigation."
+    },
+    {
+      "type": "protected-file",
+      "target": "src/data/learn.ts",
+      "approved": true,
+      "date": "2026-11-27",
+      "owner": "Echo Buddha project owner adopted writing-block-29.md and explicitly requested completion and production/live deployment.",
+      "reason": "Link the existing Five Precepts and beginner Karma lessons to the new in-depth Handbook chapters while preserving their canonicals and publication dates."
+    },
+    {
+      "type": "protected-file",
+      "target": "src/data/monetization-route-registry.mjs",
+      "approved": true,
+      "date": "2026-11-27",
+      "owner": "Echo Buddha project owner adopted writing-block-29.md and explicitly requested completion and production/live deployment.",
+      "reason": "Approve the three new learning details for indexing with HOLD_MANUAL_REVIEW and zero advertising runtime."
+    },
+    {
+      "type": "protected-file",
+      "target": "src/pages/sitemap.xml.ts",
+      "approved": true,
+      "date": "2026-11-27",
+      "owner": "Echo Buddha project owner adopted writing-block-29.md and explicitly requested completion and production/live deployment.",
+      "reason": "Use the actual handbook publication date and include three approved canonical chapter URLs."
+    },
+    {
+      "type": "protected-file",
+      "target": "src/pages/search-index.json.ts",
+      "approved": true,
+      "date": "2026-11-27",
+      "owner": "Echo Buddha project owner adopted writing-block-29.md and explicitly requested completion and production/live deployment.",
+      "reason": "Update the handbook collection description and list its three chapters through existing search generation."
+    },
+    {
+      "type": "release-control",
+      "target": ".github/workflows/validate.yml",
+      "approved": true,
+      "date": "2026-11-27",
+      "owner": "Echo Buddha project owner adopted writing-block-29.md and explicitly requested completion and production/live deployment.",
+      "reason": "Run the handbook navigation, form, viewport and accessibility acceptance check in hosted PR and exact-main CI, retaining the existing release and browser gates."
     }
   ]
 }

@@ -1,0 +1,37 @@
+/* Loaded by the handbook templates only. Allow enlarged text to wrap in the shared shell. */
+@media (max-width: 760px) {
+  .site-header,
+  .site-footer,
+  main {
+    overflow-wrap: anywhere;
+  }
+
+  .site-header .header-actions {
+    flex: 0 1 auto;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    max-width: 100%;
+  }
+
+  .site-header .brand {
+    flex: 0 1 auto;
+    max-width: 100%;
+  }
+
+  .site-footer .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .site-footer .footer-brand {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .site-footer .footer-social-links {
+    flex-wrap: wrap;
+  }
+
+  .site-footer nav {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

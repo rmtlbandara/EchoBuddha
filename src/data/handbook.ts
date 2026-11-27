@@ -1,4 +1,5 @@
 import { countReadableWords, getReadTimeFromWordCount } from "../utils/publicationMetadata.ts";
+import { getEthicsChapters } from "./handbookEthics.ts";
 
 export type HandbookLink = { label: string; href: string; description?: string };
 
@@ -36,7 +37,7 @@ export type HandbookPage = {
   title: string;
   seoTitle: string;
   description: string;
-  eyebrow: string;
+  part: keyof typeof HANDBOOK_PARTS;
   publishedDate: string;
   modifiedDate: string;
   intro: string;
@@ -54,9 +55,22 @@ export type HandbookPage = {
 };
 
 export const HANDBOOK_PATH = "/learn/buddhist-handbook";
-export const HANDBOOK_PART_ONE = "Part I · The Triple Gem & Refuge";
-export const HANDBOOK_PART_TWO = "Part II · The Lay Buddhist Path";
-export const HANDBOOK_PART = HANDBOOK_PART_ONE;
+export const HANDBOOK_PARTS = {
+  "part-1": {
+    numeral: "I", title: "The Triple Gem & Refuge",
+    description: "The Three Jewels, the meaning and forms of refuge, and how reverence and accountability take shape in community life."
+  },
+  "part-2": {
+    numeral: "II", title: "The Lay Buddhist Path",
+    description: "Taking refuge as a lay follower, developing the qualities of practice, and building healthy relationships with the monastic Saṅgha."
+  },
+  "part-3": {
+    numeral: "III", title: "Buddhist Ethics & Wholesome Living",
+    description: "The ten courses of action, the First Precept, and what early Buddhist texts say about intention, responsibility, and the results of kamma."
+  }
+} as const;
+export const HANDBOOK_DESCRIPTION = "A source-aware guide to the Triple Gem, refuge, lay practice, and Buddhist ethics, including the ten courses of action, non-harming, and karmic results.";
+export const HANDBOOK_CONTENT_UPDATED = "2026-11-27";
 export const HANDBOOK_IMAGE = "/images/handbook/refined/buddhist-life-practice-handbook.webp";
 export const HANDBOOK_IMAGE_AVIF = "/images/handbook/refined/buddhist-life-practice-handbook.avif";
 export const HANDBOOK_IMAGE_WIDTH = 1600;
@@ -66,8 +80,9 @@ export function getHandbookImageVariant(src: string, width: 800 | 1600 = 800) {
   return width === 1600 ? src : src.replace(/\.(avif|webp)$/, `-${width}.$1`);
 }
 
-export function getHandbookPart(page: Pick<HandbookPage, "number">) {
-  return page.number <= 8 ? HANDBOOK_PART_ONE : HANDBOOK_PART_TWO;
+export function getHandbookPartLabel(part: keyof typeof HANDBOOK_PARTS) {
+  const { numeral, title } = HANDBOOK_PARTS[part];
+  return `Part ${numeral} · ${title}`;
 }
 
 export const handbookPages: HandbookPage[] = [
@@ -77,7 +92,7 @@ export const handbookPages: HandbookPage[] = [
     title: "The Buddha as Refuge",
     seoTitle: "The Buddha as Refuge: Meaning and Practice | Echo Buddha",
     description: "Learn what taking refuge in the Buddha means, how recollection works, and how early teachings differ from later Theravāda devotional traditions.",
-    eyebrow: "Part I · Chapter 1 of 8",
+    part: "part-1",
     publishedDate: "2026-09-25",
     modifiedDate: "2026-09-26",
     intro: "Taking the Buddha as refuge means orienting life toward awakening through confidence in a teacher and an example—not asking a supernatural rescuer to do the work of practice for us.",
@@ -152,7 +167,7 @@ export const handbookPages: HandbookPage[] = [
     title: "The Dhamma as Refuge",
     seoTitle: "The Dhamma as Refuge: Teaching, Practice, and Realization",
     description: "Understand the Dhamma as teaching, practice, and realization, including the Tipiṭaka, paths and fruits, Nibbāna, and source-aware study.",
-    eyebrow: "Part I · Chapter 2 of 8",
+    part: "part-1",
     publishedDate: "2026-09-25",
     modifiedDate: "2026-09-26",
     intro: "The Dhamma is more than a collection of books. It is the Buddha’s teaching, the practice that can be undertaken, and the liberating reality toward which the teaching points.",
@@ -228,7 +243,7 @@ export const handbookPages: HandbookPage[] = [
     title: "The Saṅgha as Refuge",
     seoTitle: "The Saṅgha as Refuge: Noble and Monastic Communities",
     description: "Learn the difference between the Noble Saṅgha, the monastic Saṅgha, and wider Buddhist community, including the four pairs and eight individuals.",
-    eyebrow: "Part I · Chapter 3 of 8",
+    part: "part-1",
     publishedDate: "2026-09-25",
     modifiedDate: "2026-09-26",
     intro: "Saṅgha can name related but distinct communities. Understanding which meaning is intended prevents confusion about refuge, ordination, and the place of lay disciples.",
@@ -304,7 +319,7 @@ export const handbookPages: HandbookPage[] = [
     title: "Taking Refuge in the Triple Gem",
     seoTitle: "Taking Refuge in the Triple Gem: A Practical Guide",
     description: "A practical guide to taking refuge in the Buddha, Dhamma, and Saṅgha, including the formula, intention, ethics, and daily-life meaning.",
-    eyebrow: "Part I · Chapter 4 of 8",
+    part: "part-1",
     publishedDate: "2026-09-25",
     modifiedDate: "2026-09-26",
     intro: "Taking refuge is a declaration of direction: the Buddha is the teacher, the Dhamma is the path and goal, and the Saṅgha shows that the path can be realized.",
@@ -380,7 +395,7 @@ export const handbookPages: HandbookPage[] = [
     title: "Forms and Depths of Refuge in Theravāda",
     seoTitle: "Four Forms of Refuge in Theravāda Buddhism",
     description: "Explore mundane and supramundane refuge, four traditional forms of commitment, and what strengthens, weakens, or breaks refuge.",
-    eyebrow: "Part I · Chapter 5 of 8",
+    part: "part-1",
     publishedDate: "2026-09-25",
     modifiedDate: "2026-09-26",
     intro: "Traditional Theravāda manuals analyze refuge at different depths and describe several ways a person’s commitment may be formed. The categories are aids to clarity, not grades for judging others.",
@@ -456,7 +471,7 @@ export const handbookPages: HandbookPage[] = [
     title: "Refuge, Devas, and Local Buddhist Practice",
     seoTitle: "Buddhist Refuge, Devas, and Sri Lankan Practice",
     description: "Understand how devas and regional devotional customs relate to Buddhist refuge, with careful attention to Theravāda teaching and Sri Lankan practice.",
-    eyebrow: "Part I · Chapter 6 of 8",
+    part: "part-1",
     publishedDate: "2026-09-25",
     modifiedDate: "2026-09-26",
     intro: "Buddhist texts acknowledge devas, while Buddhist cultures have developed many local relationships with named deities. Neither fact automatically makes a deva the final refuge of Buddhist practice.",
@@ -533,7 +548,7 @@ export const handbookPages: HandbookPage[] = [
     title: "Respecting the Triple Gem",
     seoTitle: "Respecting the Buddha, Dhamma, and Saṅgha",
     description: "Practical, source-aware guidance on respecting the Buddha, Dhamma, Saṅgha, shrines, books, Bodhi trees, temple spaces, and offerings.",
-    eyebrow: "Part I · Chapter 7 of 8",
+    part: "part-1",
     publishedDate: "2026-09-25",
     modifiedDate: "2026-11-03",
     intro: "Respect in Buddhist life includes gestures, speech, care for shared places, attention to teachings, and—most importantly—the conduct those forms are meant to support.",
@@ -617,7 +632,7 @@ export const handbookPages: HandbookPage[] = [
     title: "Lay Buddhists and the Saṅgha",
     seoTitle: "Lay Buddhists and the Monastic Saṅgha: Support and Boundaries",
     description: "Learn how laypeople and monastics support one another, maintain healthy boundaries, respond to misconduct, and understand AN 8.88.",
-    eyebrow: "Part I · Chapter 8 of 8",
+    part: "part-1",
     publishedDate: "2026-09-25",
     modifiedDate: "2026-11-03",
     intro: "The lay–monastic relationship is sustained by generosity, teaching, ethical conduct, and trust. Respect does not require blindness, and accountability does not require abuse.",
@@ -694,7 +709,7 @@ export const handbookPages: HandbookPage[] = [
     title: "Becoming a Lay Buddhist",
     seoTitle: "Becoming a Lay Buddhist: Refuge, Ethics, and Daily Practice",
     description: "Learn how early texts define an upāsaka or upāsikā through refuge, how the Five Precepts shape ethical practice, and what commitment looks like in daily life.",
-    eyebrow: "Part II · Chapter 1 of 4",
+    part: "part-2",
     publishedDate: "2026-11-03",
     modifiedDate: "2026-11-03",
     intro: "A lay Buddhist path begins with a direction of trust and training. Refuge names that direction; ethical conduct shows whether it is becoming part of one’s life.",
@@ -771,7 +786,7 @@ export const handbookPages: HandbookPage[] = [
     title: "Qualities of a Lay Buddhist",
     seoTitle: "Qualities of a Lay Buddhist: Early and Later Theravāda Lists",
     description: "Compare the five qualities in AN 5.175 with the ten later virtues in the Milindapañha, including confidence, ethics, generosity, peace, and careful loyalty.",
-    eyebrow: "Part II · Chapter 2 of 4",
+    part: "part-2",
     publishedDate: "2026-11-03",
     modifiedDate: "2026-11-11",
     intro: "Buddhist texts do not measure a lay follower by appearance or social prestige. They ask what kind of confidence, conduct, generosity, judgment, and relationship to Dhamma a person is cultivating.",
@@ -848,7 +863,7 @@ export const handbookPages: HandbookPage[] = [
     title: "Practicing for Yourself and Others",
     seoTitle: "Practicing for Yourself and Others: The Eight Qualities of AN 8.25",
     description: "Explore the eight practices in AN 8.25—confidence, ethics, generosity, meeting practitioners, hearing, remembering, examining, and living the Dhamma.",
-    eyebrow: "Part II · Chapter 3 of 4",
+    part: "part-2",
     publishedDate: "2026-11-03",
     modifiedDate: "2026-11-03",
     intro: "Mahānāma asks how a lay follower can practice for personal welfare and for the welfare of others. The answer joins inner development to invitation, example, shared learning, and careful encouragement.",
@@ -925,7 +940,7 @@ export const handbookPages: HandbookPage[] = [
     title: "Households, Saṅgha, and Accountability",
     seoTitle: "Lay Households and Saṅgha Accountability in Early Buddhist Texts",
     description: "Study AN 9.17 on household hospitality and AN 8.87 with Vinaya procedure on formal Saṅgha boundaries, restoration, and mutual accountability.",
-    eyebrow: "Part II · Chapter 4 of 4",
+    part: "part-2",
     publishedDate: "2026-11-03",
     modifiedDate: "2026-11-03",
     intro: "Lay–monastic relationships need more than warmth. Early texts describe attentive household hospitality, formal community boundaries, reciprocal repair, and conduct that makes trust possible.",
@@ -993,9 +1008,27 @@ export const handbookPages: HandbookPage[] = [
     ],
     relatedTerms: ["Kula", "Bhikkhu", "Vinaya", "Patta-nikkujjana", "Saṅghakamma"],
     searchTerms: ["AN 9.17 households", "AN 8.87 overturning the bowl", "patta nikkujjana", "lay Sangha accountability", "Buddhist monastic community procedure"],
-    previous: { label: "Practicing for Yourself and Others", href: `${HANDBOOK_PATH}/practicing-for-yourself-and-others/` }
-  }
+    previous: { label: "Practicing for Yourself and Others", href: `${HANDBOOK_PATH}/practicing-for-yourself-and-others/` },
+    next: { label: "The Ten Unwholesome Actions", href: `${HANDBOOK_PATH}/ten-unwholesome-actions/` }
+  },
+  ...getEthicsChapters(HANDBOOK_PATH, HANDBOOK_CONTENT_UPDATED)
 ];
+
+export const handbookParts = (Object.keys(HANDBOOK_PARTS) as HandbookPage["part"][]).map((id) => ({
+  id,
+  ...HANDBOOK_PARTS[id],
+  label: getHandbookPartLabel(id),
+  chapters: handbookPages.filter((page) => page.part === id)
+}));
+
+export const handbookCountLabel = `${handbookParts.length} parts · ${handbookPages.length} chapters`;
+
+export function getHandbookChapterLabel(page: HandbookPage) {
+  const part = HANDBOOK_PARTS[page.part];
+  const chapters = handbookParts.find(({ id }) => id === page.part)!.chapters;
+  const sequence = chapters.findIndex(({ slug }) => slug === page.slug) + 1;
+  return `Part ${part.numeral} · Chapter ${sequence} of ${chapters.length}`;
+}
 
 export function getHandbookPath(page: Pick<HandbookPage, "slug">) {
   return `${HANDBOOK_PATH}/${page.slug}/`;

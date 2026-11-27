@@ -45,3 +45,19 @@ The supplied DOCX is a mandatory reference and coverage source, but its public p
 - The exact source and translation of the four “fire / moral bhikkhu” stanzas in paragraphs 107–114.
 
 These items remain documented in the source coverage audit. They are either omitted from public factual prose or described only as later/unverified tradition.
+
+## Part III sources checked on 2026-11-27
+
+| Reference | Layer | Supported claim or limit |
+| --- | --- | --- |
+| [MN 41](https://www.dhammatalks.org/suttas/MN/MN41.html) and [Cunda](https://www.dhammatalks.org/suttas/AN/AN10_165.html) | Early discourses | Body, speech and mind enumerate three, four and three courses. Both wholesome and unwholesome conduct are described. The latter is AN 10.176 in SuttaCentral and AN 10.165 in the linked edition. |
+| [MN 9](https://www.dhammatalks.org/suttas/MN/MN9.html) and [SN 45.8](https://www.dhammatalks.org/suttas/SN/SN45_8.html) | Early discourses | Roots of conduct and the speech and action factors. Greed, aversion and delusion belong to the analysis of roots. They are distinct from the actions enumerated. |
+| [Khp 2 Pāli, GRETIL](https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/khudptpu.htm) and [AN 8.39](https://www.dhammatalks.org/suttas/AN/AN8_39.html) | Theravāda canonical collection and early discourse | The first canonical undertaking and the gifts of freedom from fear and hostility. |
+| [Paramatthajotikā I, analysis of the first five rules](https://epitaka.org/en/book/Pj-i/ekat%C4%81n%C4%81nat%C4%81divinicchaya%E1%B9%83-123) and [Bhikkhu Bodhi, Taking the Precepts](https://accesstoinsight.org/lib/authors/bodhi/wheel282.html) | Theravāda commentary and modern exposition | Five factors of a completed intentional act. The commentary uses *dosa* and *moha* in its system of roots. Grounds no psychological diagnosis about a caregiver. |
+| [AN 6.63](https://www.dhammatalks.org/suttas/AN/AN6_63.html) and [MN 61](https://www.dhammatalks.org/suttas/MN/MN61.html) | Early discourses | Intention and three channels of action, different timing of results, liberation as context, and reflection before, during and after action. |
+| [AN 5.129](https://www.dhammatalks.org/suttas/AN/AN5_129.html) | Early discourse | Five grave deeds. The explanation of *ānantariya* as fruition in the immediately following rebirth reflects the Theravāda interpretation. No deterministic forecasts about living people. |
+| [AN 8.40](https://www.dhammatalks.org/suttas/AN/AN8_40.html), [MN 135](https://www.dhammatalks.org/suttas/MN/MN135.html) and [MN 136](https://www.dhammatalks.org/suttas/MN/MN136.html) | Early discourses | Traditional unhappy destinations, qualified examples, and the limits of inferring a general result from a particular observed act. |
+| [SN 36.21](https://www.dhammatalks.org/suttas/SN/SN36_21.html) and [AN 4.77](https://www.dhammatalks.org/suttas/AN/AN4_77.html) | Early discourses | Multiple causes of painful feeling and limits on calculating karmic results. |
+| [WHO suicide communication guidance](https://www.who.int/publications/i/item/9789240076846) | Contemporary public-health communication guidance | Non-graphic, non-stigmatising language and practical routes to support. This is an editorial safety reference. |
+
+Part III uses contemporary editorial examples for workplace speech, animal care, ordinary duty of care and repair. The photo author's identity, edition, rights and certain manuals' detailed case attributions remain unresolved. The source-coverage audit records those topics without publishing the original material or attributing it to the Buddha.
