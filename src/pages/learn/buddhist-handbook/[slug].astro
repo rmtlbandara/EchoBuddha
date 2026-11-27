@@ -17,6 +17,7 @@ import {
 import { EDITORIAL_AUTHOR_SCHEMA, PUBLISHER_SCHEMA } from "../../../data/editorialGovernance";
 import { SITE } from "../../../data/site";
 import { formatPublicationDate } from "../../../utils/publicationMetadata";
+import "../../../styles/handbook-reflow.css";
 
 export function getStaticPaths() {
   return handbookPages.map((page) => ({ params: { slug: page.slug }, props: { page } }));
@@ -152,7 +153,7 @@ const jsonLd = [
   .chapter-visual { display: block; }
   .chapter-visual img { aspect-ratio: 16 / 9; border: 1px solid var(--color-line); border-radius: calc(var(--radius) * 1.5); box-shadow: var(--shadow-soft); display: block; height: auto; object-fit: cover; width: 100%; }
   .chapter-meta span + span::before { color: var(--color-muted); content: "/"; margin-right: 0.75rem; }
-  .handbook-shell { padding-bottom: clamp(3rem, 7vw, 5rem); padding-top: clamp(2rem, 5vw, 3.5rem); }
+  .handbook-shell { grid-template-columns: minmax(0, 1fr); overflow-wrap: anywhere; padding-bottom: clamp(3rem, 7vw, 5rem); padding-top: clamp(2rem, 5vw, 3.5rem); }
   .handbook-body > section { margin-top: 2.75rem; }
   .handbook-body > section h2 { margin-top: 0; }
   .key-box { border-left: 4px solid var(--color-gold); padding: 1.35rem; }

@@ -1,0 +1,19 @@
+/* Loaded by the handbook templates only. Allow enlarged text to wrap in the shared shell. */
+@media (max-width: 760px) {
+  .site-header .brand {
+    max-width: 100%;
+  }
+
+  .site-footer .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .site-footer .footer-brand {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .site-footer .footer-social-links {
+    flex-wrap: wrap;
+  }
+}

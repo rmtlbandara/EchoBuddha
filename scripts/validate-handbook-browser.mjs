@@ -70,6 +70,21 @@ try {
         assert.equal(await page.locator("#part-3 .chapter-card").count(), ethics.length);
       }
       checks.push({ route, width, status: 200, image: image.path, axeViolations: issues.length });
+
+      if (width === 320 || width === 390 || width === 1280) {
+        const reflow = await page.evaluate(() => {
+          const root = document.documentElement;
+          const originalSize = parseFloat(getComputedStyle(root).fontSize);
+          root.style.setProperty("font-size", `${originalSize * 2}px`, "important");
+          const main = document.querySelector("main");
+          const enlarged = parseFloat(getComputedStyle(root).fontSize) === originalSize * 2;
+          const fits = root.scrollWidth <= innerWidth && main.scrollWidth <= main.clientWidth;
+          root.style.removeProperty("font-size");
+          return { enlarged, fits };
+        });
+        assert.deepEqual(reflow, { enlarged: true, fits: true }, `200% text reflow at ${width}: ${route}`);
+        checks.push({ route, width, textSizePercent: 200, reflow: true });
+      }
     }
   }
 

@@ -17,6 +17,7 @@ import {
   handbookParts
 } from "../../../data/handbook";
 import { SITE } from "../../../data/site";
+import "../../../styles/handbook-reflow.css";
 
 const title = "Buddhist Life & Practice Handbook";
 const description = HANDBOOK_DESCRIPTION;
@@ -135,11 +136,11 @@ const jsonLd = [
   .handbook-hero__visual img { aspect-ratio: 16 / 9; border: 1px solid var(--color-line); border-radius: calc(var(--radius) * 1.5); box-shadow: var(--shadow-soft); display: block; height: auto; object-fit: cover; width: 100%; }
   .handbook-actions { align-items: center; display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; }
   .section[id^="part-"] { scroll-margin-top: 5rem; }
-  .scope-grid, .pathway-grid { display: grid; gap: 1.25rem 2.5rem; }
+  .scope-grid, .pathway-grid { display: grid; gap: 1.25rem 2.5rem; grid-template-columns: minmax(0, 1fr); overflow-wrap: anywhere; }
   .scope-note, .pathway-card { padding: 1.4rem; }
   .scope-note p:last-child, .pathway-card p:last-of-type { margin-bottom: 0; }
-  .chapter-grid { display: grid; gap: 1rem; list-style: none; margin: 2rem 0 0; padding: 0; }
-  .chapter-card { display: grid; gap: 1rem; grid-template-columns: auto 1fr; padding: 1.35rem; }
+  .chapter-grid { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); list-style: none; margin: 2rem 0 0; padding: 0; }
+  .chapter-card { display: grid; gap: 1rem; grid-template-columns: auto minmax(0, 1fr); overflow-wrap: anywhere; padding: min(1.35rem, 5vw); }
   .chapter-number { color: var(--color-gold-dark, #75531f); font-family: var(--font-display); font-size: 1.45rem; font-weight: 800; }
   .chapter-card h3 { font-size: 1.35rem; margin: 0 0 0.45rem; }
   .chapter-card p { color: var(--color-muted); margin: 0; }
