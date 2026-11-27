@@ -1896,6 +1896,33 @@
         "noindex": 0
       },
       "measurementImpact": "Exclude the actual Pacific deployment date from the current descriptive observation window. After deployment, record a full 28-day post-release interval and the existing three-day finalization buffer. No causal rankings, traffic, revenue, AdSense or consolidation decision is supported."
+    },
+    {
+      "id": "handbook-part-three-production-receipt-2026-11-27",
+      "status": "DEPLOYED",
+      "authorizedBy": "Echo Buddha project owner adopted writing-block-29.md and explicitly requested completion and production/live deployment.",
+      "authorizedOn": "2026-11-27",
+      "baselineSha": "a13897176ae24fe0b3a704ffe4939dea732a9230",
+      "baselineEvidence": "docs/deployments/receipts/2026-11-27-buddhist-handbook-part-three.json",
+      "baselineEvidenceSha256": "727c01544244bec8f9cee8e8a75e3840542f202d908c8fdb24522e54fdd515a1",
+      "publicRouteRemovals": 0,
+      "indexStateChanges": 0,
+      "ownerChanges": 0,
+      "canonicalChanges": 0,
+      "scope": "Append the verified exact-main Part III production receipt, immutable and live evidence, independent smoke, search submissions, advertising hold, and rollback target.",
+      "approvedApplicationFiles": {},
+      "productionSha": "a13897176ae24fe0b3a704ffe4939dea732a9230",
+      "productionDeployedAt": "2026-11-27T03:41:18.185428Z",
+      "latestVerifiedProduction": {
+        "workflowRunId": 45935482146,
+        "cloudflareDeploymentId": "a02cbb39-5b2e-4664-ad79-bc6d3cb878f6",
+        "cloudflareVersionId": "65062396-321a-4b69-a2e7-2348d730e81c",
+        "smokePassed": 15,
+        "independentSmokePassed": 15,
+        "manifestFiles": 880,
+        "indexNowSubmitted": 20
+      },
+      "measurementImpact": "Exclude the Pacific deployment day 2026-11-26. The next descriptive window is 2026-11-27 through 2026-12-24, with review from 2026-12-27 after verifying finalized data. No causal change in traffic, visibility, or revenue is inferred."
     }
   ]
 }

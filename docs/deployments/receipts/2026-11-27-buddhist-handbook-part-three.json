@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "status": "PASS_DEPLOYED_VERIFIED",
+  "baselineGitSha": "fdc74711bb6051c11efc7b9cc0f8163a57e16c80",
+  "sha": "a13897176ae24fe0b3a704ffe4939dea732a9230",
+  "sourcePullRequest": 123,
+  "sourceBranch": "codex/handbook-part-3-buddhist-ethics",
+  "sourcePrHeadSha": "e3507be84057130e5f2aa08b0f1dde02aa3117ef",
+  "githubRunId": 45935482146,
+  "githubDeploymentId": 8101214493,
+  "githubSuccessStatusId": 23277824147,
+  "cloudflareDeploymentId": "a02cbb39-5b2e-4664-ad79-bc6d3cb878f6",
+  "cloudflareVersionId": "65062396-321a-4b69-a2e7-2348d730e81c",
+  "trafficPercent": 100,
+  "deployedAt": "2026-11-27T03:41:18.185428Z",
+  "builtAt": "2026-11-27T03:40:20.932Z",
+  "releaseDateColombo": "2026-11-27",
+  "releaseDatePacific": "2026-11-26",
+  "ownerAuthorization": {
+    "date": "2026-11-27",
+    "adoptedPrompt": "writing-block-29.md",
+    "adoptedPromptSha256": "c474d3388a845548c34fd81b91f97c42650cb8149a5ce6499053522762726ed3",
+    "scope": "Three Handbook Part III chapters and integrated discovery, production publication and eligible indexing requests."
+  },
+  "ci": {
+    "sourcePrRunId": 45934621801,
+    "exactMainRunId": 45935078797,
+    "releaseAndBrowserJobs": "PASS",
+    "localTestCount": 142
+  },
+  "artifact": {
+    "immutableBuildId": 15170342004,
+    "evidenceId": 15170571116,
+    "validation": "PASS",
+    "manifestFiles": 880,
+    "aggregateSha256": "7f0b64a3f5333b9e17d3b25fd04b126c8bf6d0e4b84db66418587b6319d0e882",
+    "evidenceHashes": {
+      "deploymentRecord": "e78d6e7ca426ae4ee057118afbdedbc04456cb57611e491e0d79c265dedce02c",
+      "releaseManifest": "63dc120898cb8ba3d0cf8b00b0f36c0e5657a6e5d3d34e4cadda7c00b482e987",
+      "productionSmoke": "a80b99665e586820f76d605cb2209e9cd92a2e8df792c9ea422a8dccc63a6603",
+      "indexNowPlan": "a37acadc6023daac320e0c989b93235cfeaf9392f5911efd096413acda868e4e",
+      "indexNowResult": "5abdb4e6137a6bdcbf6cce81469b77a90e7ff29bec4f965d3181fa8be5dd44c9",
+      "independentSmoke": "d4cca96db6a023e796b8935b9cde6c5b821f5fc33370bb4c6e965c8b70f68189",
+      "liveBrowser": "14270a926fd9d43d6ee84aec7255fb969aaf2d91dbcd19c35dbb3c9da7154609",
+      "liveRouteParity": "cfaef2581c407fa8c4a870846c0c91bb0318313464cc7198d8c96dd4e7f93a58"
+    }
+  },
+  "smoke": {
+    "productionRunId": 45935482146,
+    "passed": 15,
+    "failed": 0,
+    "verifiedAt": "2026-11-27T03:41:21.948Z",
+    "independentRunId": 45935647514,
+    "independentPassed": 15,
+    "independentFailed": 0,
+    "independentVerifiedAt": "2026-11-27T03:41:56.628Z"
+  },
+  "liveTechnicalVerification": {
+    "verifiedAt": "2026-11-27T03:42:40.266Z",
+    "exactBodyDigests": 36,
+    "htmlRoutes": 20,
+    "imageVariants": 12,
+    "technicalFiles": 5,
+    "edgeManagedRobotsBaseMatches": true
+  },
+  "liveBrowser": {
+    "passed": 40,
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1280,
+      1440
+    ],
+    "enlargedTextChecks": 12,
+    "noJavaScriptChecks": 3,
+    "interactiveSearchChecks": 5,
+    "axeViolations": 0,
+    "harness": "The recorded live check used the released site's exact bytes and suppressed root font-size transitions solely within the test probe."
+  },
+  "inventory": {
+    "parts": 3,
+    "chapters": 15,
+    "htmlIncluding404": 379,
+    "sitemapUrls": 181,
+    "noindexHtml": 198,
+    "localSearchRecords": 358,
+    "monetization": {
+      "NEVER_MONETIZE": 266,
+      "ELIGIBLE_CANDIDATE": 7,
+      "HOLD_MANUAL_REVIEW": 106
+    }
+  },
+  "routes": [
+    "https://echobuddha.com/learn/buddhist-handbook/ten-unwholesome-actions/",
+    "https://echobuddha.com/learn/buddhist-handbook/non-harming-first-precept/",
+    "https://echobuddha.com/learn/buddhist-handbook/kamma-responsibility-and-results/"
+  ],
+  "indexNow": {
+    "status": "SUBMITTED",
+    "httpStatus": 200,
+    "submitted": 20,
+    "manifestVerificationAttempts": 1,
+    "checkedAt": "2026-11-27T03:41:24.479Z",
+    "indexingGuaranteed": false,
+    "added": 3,
+    "updated": 17,
+    "removed": 0,
+    "urls": [
+      {
+        "url": "https://echobuddha.com/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/buddhism-101/five-precepts-buddhism/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/buddhism-101/what-is-karma-in-buddhism/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/buddhist-handbook/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/buddhist-handbook/becoming-a-lay-buddhist/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/buddhist-handbook/buddha-as-refuge/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/buddhist-handbook/dhamma-as-refuge/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/buddhist-handbook/forms-of-refuge-theravada/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/buddhist-handbook/households-sangha-accountability/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/buddhist-handbook/kamma-responsibility-and-results/",
+        "kind": "added"
+      },
+      {
+        "url": "https://echobuddha.com/learn/buddhist-handbook/lay-sangha-relationship/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/buddhist-handbook/non-harming-first-precept/",
+        "kind": "added"
+      },
+      {
+        "url": "https://echobuddha.com/learn/buddhist-handbook/practicing-for-yourself-and-others/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/buddhist-handbook/qualities-of-a-lay-buddhist/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/buddhist-handbook/refuge-devas-buddhist-practice/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/buddhist-handbook/respecting-triple-gem/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/buddhist-handbook/sangha-as-refuge/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/buddhist-handbook/taking-refuge-triple-gem/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/buddhist-handbook/ten-unwholesome-actions/",
+        "kind": "added"
+      }
+    ]
+  },
+  "webmaster": {
+    "observedAt": "2026-11-27T03:46:15.951Z",
+    "searchConsole": {
+      "property": "sc-domain:echobuddha.com",
+      "results": [
+        {
+          "url": "https://echobuddha.com/learn/buddhist-handbook/ten-unwholesome-actions/",
+          "observedBeforeRequest": "URL is unknown to Google",
+          "request": "Indexing requested",
+          "liveTest": "URL is available to Google. Page can be indexed. One valid breadcrumb item."
+        },
+        {
+          "url": "https://echobuddha.com/learn/buddhist-handbook/non-harming-first-precept/",
+          "observedBeforeRequest": "URL is unknown to Google",
+          "request": "Indexing requested"
+        },
+        {
+          "url": "https://echobuddha.com/learn/buddhist-handbook/kamma-responsibility-and-results/",
+          "observedBeforeRequest": "URL is unknown to Google",
+          "request": "Indexing requested"
+        },
+        {
+          "url": "https://echobuddha.com/learn/buddhist-handbook/",
+          "observedBeforeRequest": "URL is on Google",
+          "request": "Indexing requested"
+        }
+      ],
+      "sitemapStatus": "Success",
+      "sitemapDiscoveredAtObservation": 178,
+      "sitemapLastRead": "2026-11-23"
+    },
+    "bing": {
+      "property": "https://echobuddha.com/",
+      "results": [
+        {
+          "url": "https://echobuddha.com/learn/buddhist-handbook/ten-unwholesome-actions/",
+          "bingIndexStatus": "Discovered. Crawl allowed and fetch successful. Indexed snapshot reports indexing allowed: No.",
+          "liveTest": "URL can be indexed by Bing"
+        },
+        {
+          "url": "https://echobuddha.com/learn/buddhist-handbook/non-harming-first-precept/",
+          "bingIndexStatus": "Discovered but not crawled",
+          "liveTest": "URL can be indexed by Bing"
+        },
+        {
+          "url": "https://echobuddha.com/learn/buddhist-handbook/kamma-responsibility-and-results/",
+          "bingIndexStatus": "Discovered. Crawl allowed and fetch successful. Indexed snapshot reports indexing allowed: No.",
+          "liveTest": "URL can be indexed by Bing"
+        }
+      ],
+      "sitemapStatus": "Success",
+      "sitemapDiscoveredAtObservation": 178,
+      "sitemapLastCrawl": "2026-11-24",
+      "additionalManualSubmission": false
+    },
+    "indexedConfirmationForNewChapters": false
+  },
+  "adsense": {
+    "site": "echobuddha.com",
+    "sitesState": "Needs attention",
+    "sitesIssue": "Low value content",
+    "lastUpdatedLocal": "2026-11-21 05:14 Asia/Colombo",
+    "adsTxt": "Authorized",
+    "policyCenter": "No current issues",
+    "reviewRequested": false,
+    "adRuntime": false
+  },
+  "measurement": {
+    "timeZone": "America/Los_Angeles",
+    "excludedDeploymentDay": "2026-11-26",
+    "stablePostWindowStart": "2026-11-27",
+    "stablePostWindowEnd": "2026-12-24",
+    "earliestFinalReview": "2026-12-27",
+    "expectedDays": 28
+  },
+  "rollback": {
+    "previousVerifiedSha": "59766461e71a1c3a59917c95194efb40aad50be5",
+    "cloudflareDeploymentId": "24f6708e-3680-4d89-9cd5-16199ad8ff04",
+    "cloudflareVersionId": "551184b8-3d03-4f8f-ba99-18a48aa5f840"
+  },
+  "acceptanceEvidence": "https://github.com/rmtlbandara/EchoBuddha/actions/runs/45935482146",
+  "acceptanceReportPath": "docs/deployments/2026-11-27-buddhist-handbook-part-three.md"
+}
