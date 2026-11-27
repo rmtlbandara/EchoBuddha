@@ -232,7 +232,7 @@ test("hub, internal search, and sitemap discover all twelve question pages exact
     assert.equal(searchIndex.filter((item) => item.url === route).length, 1);
   }
   assert.equal((hub.match(/<article class="surface question-card"/g) ?? []).length, 12);
-  assert.equal(searchIndex.length, 355);
+  assert.equal(searchIndex.length, 358);
 });
 
 test("homepage uses one representative question as a compact gateway in the intended journey position", () => {
@@ -268,5 +268,5 @@ test("all twelve question routes remain conservative Learn-detail monetization h
       reason: "INDEXABLE_SUBSTANTIVE_ROUTE_NOT_EXPLICITLY_APPROVED"
     });
   }
-  assert.equal(Object.keys(MONETIZATION_ROUTE_REGISTRY).length, 376);
+  assert.equal(Object.keys(MONETIZATION_ROUTE_REGISTRY).length, 379);
 });

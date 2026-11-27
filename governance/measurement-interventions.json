@@ -1796,6 +1796,105 @@
         "indexNowSubmitted": 5
       },
       "measurementImpact": "Actual Pacific deployment day 2026-11-18 is excluded. New complete descriptive observation window: 2026-11-19 through 2026-12-16, 28 days; earliest review 2026-12-19 after the existing three-day buffer. IndexNow HTTP 200 is submission acceptance, not an indexing guarantee. No causal SEO, ranking, revenue, AdSense or destructive consolidation conclusion is authorized."
+    },
+    {
+      "id": "handbook-part-three-2026-11-27",
+      "status": "AUTHORIZED_RELEASE_CANDIDATE",
+      "authorizedBy": "Echo Buddha project owner adopted writing-block-29.md and explicitly requested completion and production/live deployment.",
+      "authorizedOn": "2026-11-27",
+      "baselineSha": "fdc74711bb6051c11efc7b9cc0f8163a57e16c80",
+      "baselineProductionSha": "59766461e71a1c3a59917c95194efb40aad50be5",
+      "baselineEvidence": "docs/audits/handbook-part-three-2026-11-27/PRE_RELEASE_BASELINE.json",
+      "baselineEvidenceSha256": "3824870751dcc9e78e9b3383ec12ddd76d5dff69d95a6c8de293d8b4f4ca5602",
+      "publicRouteRemovals": 0,
+      "indexStateChanges": 0,
+      "ownerChanges": 0,
+      "canonicalChanges": 0,
+      "scope": "Publish three source-aware Part III chapters. Integrate Home, Learn, handbook, internal search and sitemap discovery. Add contextual links from Five Precepts and the beginner Karma lesson. Preserve the 12 established chapter URLs and dates. Maintain the advertising hold and runtime-off policy.",
+      "newIndexableRoutes": [
+        "/learn/buddhist-handbook/ten-unwholesome-actions/",
+        "/learn/buddhist-handbook/non-harming-first-precept/",
+        "/learn/buddhist-handbook/kamma-responsibility-and-results/"
+      ],
+      "approvedApplicationFiles": {
+        "public/images/handbook/refined/kamma-responsibility-and-results-800.avif": "532812295d8f12fbc43e367071e6744bbd0e7994591ad08028e650eb0d54f02a",
+        "public/images/handbook/refined/kamma-responsibility-and-results-800.webp": "e2f7fe8499f6962cee69d6400611ba2c32eead5063cde7b622694f80f3541157",
+        "public/images/handbook/refined/kamma-responsibility-and-results.avif": "85be1083c5feb6683678a6264dbbddea66839c9f8e1561d48be21980e8bf213a",
+        "public/images/handbook/refined/kamma-responsibility-and-results.webp": "68ea4fb7439e0e83a59de75a2dba87b00b7ae6092640883360d5e3fa16f7ba11",
+        "public/images/handbook/refined/non-harming-first-precept-800.avif": "733086bebd10af9f08c52ed2c1de2fcd998a05496dc882902defbf78ce9e3686",
+        "public/images/handbook/refined/non-harming-first-precept-800.webp": "a7ead832a12c261e317f5bfb9a1483e73a8b13c8cb0c0f210af5a707304b3930",
+        "public/images/handbook/refined/non-harming-first-precept.avif": "1a106149d9e2f8d5c5eb051c155b01be7f7377a99ed4ae4905a39042ce676adc",
+        "public/images/handbook/refined/non-harming-first-precept.webp": "0437a46461a5916e126344d1094e77e8e7c89c435202a33a696e6179d21955fe",
+        "public/images/handbook/refined/ten-unwholesome-actions-800.avif": "7aa4a101efb8a1293b66c1cbf9333006b685493a5a272bb46981be9d9d54827f",
+        "public/images/handbook/refined/ten-unwholesome-actions-800.webp": "07d037b5031656e43a386c09e3e397f0e64a09f6392a77de2e583d09fd0763eb",
+        "public/images/handbook/refined/ten-unwholesome-actions.avif": "633763fceb4733e188502e518f0e781cc5586c7c8e6912d518f92cd1b8f2b274",
+        "public/images/handbook/refined/ten-unwholesome-actions.webp": "c1f07676b4bd3c54894d17397e6e9f1b7cd2a8e2d11d9a37ac194827c5068756",
+        "src/data/handbook.ts": "4529cad6f300f67da37c367be6b903705c71d782f78574ea5caa8fd9196efae1",
+        "src/data/handbookEthics.ts": "b99a5692f5a63711f85ed35c71a6dfa0155cd06da78e88c76377623b1fe4bbf8",
+        "src/data/learn.ts": "ac44b6d1a00be5d6711b2a2a48d3105601f7eb87b9f36b5089c199e181a994e4",
+        "src/data/monetization-route-registry.mjs": "196f53312cf4cf5611a89581f382dee46743f70153c9bb40778bcb7d69bf6290",
+        "src/pages/index.astro": "88ef01cbd39892f12324f9d97a181530818068a3cc38f3c9698b86ca87da7bbc",
+        "src/pages/learn/buddhist-handbook/[slug].astro": "2129f0809a551ffa18a52cd6281f625e844fb9de1de5cec56f6744d3b3f603de",
+        "src/pages/learn/buddhist-handbook/index.astro": "0ac019de918396c95881268acbc7f73c1da544cc3f25b5a85220f4cf0efe0a13",
+        "src/pages/learn/index.astro": "484e852a76190548e3133e6b19458edc1ba29bb85961b2cbe91c873dcc61ca30",
+        "src/pages/search-index.json.ts": "fd953b533f98af7e2dec4aac74fe4155279a20d2fee9a710094a982da4453c72",
+        "src/pages/sitemap.xml.ts": "98153a130748ea7498510b812a1fe84a8e873fa10a9073ede5b3bb80a85cbb83"
+      },
+      "supersedesFiles": [
+        {
+          "file": "src/data/handbook.ts",
+          "interventionId": "adsense-final-readiness-2026-11-11",
+          "previousSha256": "a068b196d48b90374309f04fa4b7c94fad0b78e222a8fd8f16376c9b26d9c2fb"
+        },
+        {
+          "file": "src/data/learn.ts",
+          "interventionId": "november-manuscript-refined-candidate-2026-11-14",
+          "previousSha256": "8b2376f70e2c57fc4045760b90e008967f423bc489571bf33524aa4415d44af8"
+        },
+        {
+          "file": "src/data/monetization-route-registry.mjs",
+          "interventionId": "buddhist-questions-q10-q12-2026-11-18",
+          "previousSha256": "3aa7af52db403de5271f7172dd8dce17b369654ab42ddf999796008c3796aa87"
+        },
+        {
+          "file": "src/pages/index.astro",
+          "interventionId": "november-manuscript-refined-candidate-2026-11-14",
+          "previousSha256": "c3d5013bbfc9cae769c91ca78819637761cee16d06f102ecff201845ea3171db"
+        },
+        {
+          "file": "src/pages/learn/buddhist-handbook/[slug].astro",
+          "interventionId": "handbook-part-two-2026-11-03",
+          "previousSha256": "dcce1f31f0366e11039e7b60f70716d8757f04ecde4ce2682af79d38dee3b765"
+        },
+        {
+          "file": "src/pages/learn/buddhist-handbook/index.astro",
+          "interventionId": "handbook-part-two-2026-11-03",
+          "previousSha256": "92c0fe87069af811029eff507f54abe003f4324d306388bd6fa1bebd716b97db"
+        },
+        {
+          "file": "src/pages/learn/index.astro",
+          "interventionId": "november-manuscript-refined-candidate-2026-11-14",
+          "previousSha256": "774e93d1edea831b6bb365f81508ca5b27d233b296675f2e6fbbcf0ca32fe646"
+        },
+        {
+          "file": "src/pages/search-index.json.ts",
+          "interventionId": "november-manuscript-refined-candidate-2026-11-14",
+          "previousSha256": "bfafaa25d754d0e5e4b27d83912957d2dad31211bdb0ff8564837c23295348b5"
+        },
+        {
+          "file": "src/pages/sitemap.xml.ts",
+          "interventionId": "november-manuscript-refined-candidate-2026-11-14",
+          "previousSha256": "8b255c358ed17c77a4ac2ae43d54017fba1b0e970128bbc3f74c29403bc5304e"
+        }
+      ],
+      "routeDelta": {
+        "html": 3,
+        "sitemap": 3,
+        "internalSearch": 3,
+        "holdManualReview": 3,
+        "noindex": 0
+      },
+      "measurementImpact": "Exclude the actual Pacific deployment date from the current descriptive observation window. After deployment, record a full 28-day post-release interval and the existing three-day finalization buffer. No causal rankings, traffic, revenue, AdSense or consolidation decision is supported."
     }
   ]
 }

@@ -37,3 +37,17 @@ Mode: new generation, with targeted edits to remove pseudo-text or watermark-lik
 - The original nine-image set and all four Part II masters were visually inspected for composition, artifacts, pseudo-text, and religious sensationalism. One Part II draft was corrected to remove an ornamental crown-like object, patterned cloth, beads, and a decorative box before production use.
 - Every chapter has a distinct image path; no logo is used as a chapter social image.
 - Public image paths are not blocked by `robots.txt`; pages emit `max-image-preview:large`.
+
+## Part III illustrations, 2026-11-27
+
+Generated for Echo Buddha with OpenAI ImageGen from original text prompts. No uploaded photographs, branded assets or third-party reference images were used. The images serve as editorial illustrations, with no documentary or religious-art attribution. The new files are project assets under the applicable OpenAI output terms. Source PNGs remain private. See [OpenAI Terms of Use](https://openai.com/policies/terms-of-use/).
+
+Each 1672×941 PNG was inspected and cropped to 16:9. Each basename below has a 1600×900 `.avif` and `.webp`, plus 800×450 `-800.avif` and `-800.webp` under `public/images/handbook/refined/`.
+
+| Basename | Concept and rendered alt text | Source master | Bytes at 800 px (AVIF / WebP) | Bytes at 1600 px (AVIF / WebP) |
+| --- | --- | --- | ---: | ---: |
+| `ten-unwholesome-actions` | A woodland footpath branching around a low mossy rise | `exec-b54cae07-5a7b-46a1-a915-366f555a6e0b.png` | 49,910 / 95,320 | 164,795 / 297,584 |
+| `non-harming-first-precept` | A small snail moving along a rain-damp leaf beside a garden stone | `exec-3d8926c7-14e4-4cfb-960b-e4f5d3dd5ad0.png` | 26,884 / 55,774 | 72,141 / 148,164 |
+| `kamma-responsibility-and-results` | Concentric ripples spreading across still water beside a stone pond edge | `exec-ac81aaab-ae45-4ad2-9ab0-9a8efde2c7bd.png` | 23,999 / 50,324 | 63,963 / 132,246 |
+
+The prompts used realistic, quiet natural scenes with muted greens, stone and earth tones, ample 16:9 composition, and exclusion of lettering, logos, people and graphic material. The footpath suggests a choice, the snail gives the protection of small life a concrete subject, and the pond ripples accompany a discussion of effects. Browser images prefer AVIF with WebP fallback. The full-width social images are WebP with explicit 1600×900 dimensions.

@@ -6,11 +6,12 @@ import LearningCard from "../../../components/LearningCard.astro";
 import { getBreadcrumbJsonLd } from "../../../data/learn";
 import {
   HANDBOOK_PATH,
-  getHandbookPart,
+  getHandbookChapterLabel,
   getHandbookImageVariant,
   getHandbookPath,
   getHandbookReadTime,
   handbookPages,
+  handbookParts,
   type HandbookPage
 } from "../../../data/handbook";
 import { EDITORIAL_AUTHOR_SCHEMA, PUBLISHER_SCHEMA } from "../../../data/editorialGovernance";
@@ -24,14 +25,14 @@ export function getStaticPaths() {
 const { page } = Astro.props as { page: HandbookPage };
 const canonicalPath = getHandbookPath(page);
 const readTime = getHandbookReadTime(page);
-const pagePart = getHandbookPart(page);
-const partNumber = page.number <= 8 ? 1 : 2;
-const partChapterCount = partNumber === 1 ? 8 : 4;
+const part = handbookParts.find(({ id }) => id === page.part);
+if (!part) throw new Error(`Missing handbook part for ${page.slug}`);
+const partPath = `${HANDBOOK_PATH}/#${part.id}`;
 const breadcrumbs = [
   { name: "Home", href: "/" },
   { name: "Learn", href: "/learn/" },
   { name: "Buddhist Life & Practice Handbook", href: `${HANDBOOK_PATH}/` },
-  { name: pagePart, href: `${HANDBOOK_PATH}/#part-${partNumber}` },
+  { name: part.label, href: partPath },
   { name: page.title, href: canonicalPath }
 ];
 const jsonLd = [
@@ -49,7 +50,7 @@ const jsonLd = [
       height: page.image.height
     },
     inLanguage: "en",
-    articleSection: pagePart,
+    articleSection: part.label,
     datePublished: page.publishedDate,
     dateModified: page.modifiedDate,
     author: EDITORIAL_AUTHOR_SCHEMA,
@@ -65,12 +66,12 @@ const jsonLd = [
       <div class="container handbook-chapter-hero__grid">
         <div class="prose">
           <Breadcrumbs items={breadcrumbs.map((item, index) => ({ label: item.name, href: index < breadcrumbs.length - 1 ? item.href : undefined }))} />
-          <span class="eyebrow">{page.eyebrow}</span>
+          <span class="eyebrow">{getHandbookChapterLabel(page)}</span>
           <h1>{page.title}</h1>
           <p class="lede">{page.intro}</p>
           <div class="article-meta chapter-meta">
             <span>By <a href="/authors/echo-buddha-editorial/" rel="author">{SITE.author}</a></span>
-            <span>Updated <time datetime={page.modifiedDate}>{formatPublicationDate(page.modifiedDate)}</time></span>
+            <span>{page.part === "part-3" && page.publishedDate === page.modifiedDate ? "Published" : "Updated"} <time datetime={page.modifiedDate}>{formatPublicationDate(page.modifiedDate)}</time></span>
             <span>{readTime}</span>
           </div>
         </div>
@@ -125,9 +126,11 @@ const jsonLd = [
           <ul>{page.relatedTerms.map((term) => <li>{term}</li>)}</ul>
         </div>
         <div class="surface side-card">
-          <span class="eyebrow">{pagePart}</span>
-          <p>Return to the Part {partNumber === 1 ? "I" : "II"} contents or move through its {partChapterCount} chapters in sequence.</p>
-          <a href={`${HANDBOOK_PATH}/`}>Buddhist Life & Practice Handbook</a>
+          <span class="eyebrow">{part.label}</span>
+          <p>Return to the Part {part.numeral} contents or move through its {part.chapters.length} chapters in sequence.</p>
+          {page.part === "part-3"
+            ? <a href={partPath}>View Part {part.numeral} contents</a>
+            : <a href={`${HANDBOOK_PATH}/`}>Buddhist Life & Practice Handbook</a>}
         </div>
       </aside>
     </div>

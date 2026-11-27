@@ -5,7 +5,7 @@ import {
   learningSections
 } from "../data/learn";
 import { buddhistQuestions, getBuddhistQuestionPath } from "../data/buddhistQuestions";
-import { getHandbookPath, handbookPages } from "../data/handbook";
+import { HANDBOOK_CONTENT_UPDATED, getHandbookPath, handbookPages } from "../data/handbook";
 import {
   SITE,
   articleCategories,
@@ -44,7 +44,7 @@ const staticPaths: SitemapEntry[] = [
   { path: "/learn/eightfold-path/" },
   { path: "/learn/questions-about-buddhism/" },
   { path: "/learn/buddhist-resources/" },
-  { path: "/learn/buddhist-handbook/", lastmod: "2026-11-03" },
+  { path: "/learn/buddhist-handbook/", lastmod: HANDBOOK_CONTENT_UPDATED },
   { path: "/daily-reflections/" },
   { path: "/mindful-living/" },
   { path: "/tools/" },
