@@ -1830,7 +1830,7 @@
         "public/images/handbook/refined/ten-unwholesome-actions.avif": "633763fceb4733e188502e518f0e781cc5586c7c8e6912d518f92cd1b8f2b274",
         "public/images/handbook/refined/ten-unwholesome-actions.webp": "c1f07676b4bd3c54894d17397e6e9f1b7cd2a8e2d11d9a37ac194827c5068756",
         "src/data/handbook.ts": "4529cad6f300f67da37c367be6b903705c71d782f78574ea5caa8fd9196efae1",
-        "src/data/handbookEthics.ts": "b99a5692f5a63711f85ed35c71a6dfa0155cd06da78e88c76377623b1fe4bbf8",
+        "src/data/handbookEthics.ts": "e81940875005257cf85f1fab67d24fed34ff23bdf2ef7948b7378a1e322a3440",
         "src/data/learn.ts": "ac44b6d1a00be5d6711b2a2a48d3105601f7eb87b9f36b5089c199e181a994e4",
         "src/data/monetization-route-registry.mjs": "196f53312cf4cf5611a89581f382dee46743f70153c9bb40778bcb7d69bf6290",
         "src/pages/index.astro": "88ef01cbd39892f12324f9d97a181530818068a3cc38f3c9698b86ca87da7bbc",

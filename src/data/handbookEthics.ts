@@ -140,7 +140,7 @@ export function getEthicsChapters(base: string, publishedDate: string): Handbook
       ],
       sourceNote: "The undertaking is canonical. The five-factor explanation is Theravāda commentary as presented in the commentary to Khuddakapāṭha 2 and in Bhikkhu Bodhi’s exposition. The garden, home, and support examples are contemporary editorial applications.",
       sources: [
-        { label: "Ten Training Rules (Khuddakapāṭha 2), Pāli text", href: "https://84000.org/tipitaka/pali/roman_item_s.php?book=25&item=2&items=2", sourceType: "Theravāda canonical collection", note: "Contains the Pāli undertaking used here." },
+        { label: "Ten Training Rules (Khuddakapāṭha 2), Pāli text", href: "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/khudptpu.htm", sourceType: "Theravāda canonical collection", note: "See Khp 2.1 for the Pāli undertaking used here." },
         { label: "Commentary on the Training Rules (Paramatthajotikā I)", href: "https://epitaka.org/en/book/Pj-i/ekat%C4%81n%C4%81nat%C4%81divinicchaya%E1%B9%83-123", sourceType: "Theravāda commentary / tradition", note: "Elaborates the factors in the First Precept within the commentarial tradition." },
         { label: "Bhikkhu Bodhi, Going for Refuge & Taking the Precepts", href: "https://accesstoinsight.org/lib/authors/bodhi/wheel282.html", sourceType: "Traditional Theravāda manual", note: "Explains the five factors and the wider ethical purpose of the restraint." },
         discourse("Gifts of Safety (AN 8.39)", "AN/AN8_39", "Presents restraint as a gift of freedom from fear and hostility.")
