@@ -72,13 +72,15 @@ try {
       checks.push({ route, width, status: 200, image: image.path, axeViolations: issues.length });
 
       if (width === 320 || width === 390 || width === 1280) {
-        const reflow = await page.evaluate(async () => {
+        const reflow = await page.evaluate(() => {
           const root = document.documentElement;
+          const originalStyle = root.getAttribute("style");
           const originalSize = parseFloat(getComputedStyle(root).fontSize);
+          root.style.setProperty("transition", "none", "important");
           root.style.setProperty("font-size", `${originalSize * 2}px`, "important");
-          await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
           const main = document.querySelector("main");
-          const enlarged = parseFloat(getComputedStyle(root).fontSize) === originalSize * 2;
+          const enlargedSize = parseFloat(getComputedStyle(root).fontSize);
+          const enlarged = Math.abs(enlargedSize - originalSize * 2) < 0.01;
           const overflow = {
             document: root.scrollWidth - innerWidth,
             main: main.scrollWidth - main.clientWidth
@@ -88,8 +90,9 @@ try {
             .filter((element) => element.getBoundingClientRect().right > innerWidth + 0.5)
             .slice(0, 15)
             .map((element) => [element.tagName, element.getAttribute("class")]);
-          root.style.removeProperty("font-size");
-          return { enlarged, fits, overflow, protrudingElements };
+          if (originalStyle === null) root.removeAttribute("style");
+          else root.setAttribute("style", originalStyle);
+          return { enlarged, enlargedSize, originalSize, fits, overflow, protrudingElements };
         });
         assert.ok(reflow.enlarged && reflow.fits, `200% text reflow at ${width}: ${route} ${JSON.stringify(reflow)}`);
         checks.push({ route, width, textSizePercent: 200, reflow: true });

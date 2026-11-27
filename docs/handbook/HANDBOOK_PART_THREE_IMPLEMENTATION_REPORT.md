@@ -1,6 +1,6 @@
 # Handbook Part III · implementation and release scope
 
-Prepared 2026-11-27 in Asia/Colombo for [Echo Buddha](https://echobuddha.com/learn/buddhist-handbook/). The release starts from GitHub main `fdc74711bb6051c11efc7b9cc0f8163a57e16c80` and the independently observed production release `59766461e71a1c3a59917c95194efb40aad50be5`. The source evidence, original art and route approvals are recorded alongside this report. Production status belongs in the deployment receipt.
+Prepared 2026-11-27 in Asia/Colombo for [Echo Buddha](https://echobuddha.com/learn/buddhist-handbook/). The release starts from GitHub main `fdc74711bb6051c11efc7b9cc0f8163a57e16c80` and the independently observed production release `59766461e71a1c3a59917c95194efb40aad50be5`. The source evidence, original art and route approvals are recorded alongside this report. [Production verification and receipt](../deployments/2026-11-27-buddhist-handbook-part-three.md)
 
 ## Reader experience
 
