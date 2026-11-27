@@ -378,6 +378,14 @@
       "date": "2026-11-18",
       "owner": "Project owner via the definitive Q10–Q12 prompt and explicit production/live release instruction.",
       "reason": "Record one transparent fourteen-day exception for GHSA-fc5q-39xc-vjpf because no patched Picomatch release exists; constrain it to the static build graph and expire it automatically on 2026-12-02."
+    },
+    {
+      "type": "release-control-resolution",
+      "target": "governance/dependency-risk-exceptions.json",
+      "approved": true,
+      "date": "2026-11-27",
+      "owner": "Release engineering reconciliation of the adopted Q10–Q12 production gate against the authoritative upstream advisory status.",
+      "reason": "GitHub withdrew GHSA-fc5q-39xc-vjpf because it is not a security issue. Remove the active exception, preserve an inactive historical record, and restore strict zero-high/zero-critical dependency enforcement after npm audit reports zero findings."
     }
   ]
 }
