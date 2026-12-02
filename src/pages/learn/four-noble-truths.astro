@@ -2,60 +2,55 @@
 import TopicGuide from "../../components/TopicGuide.astro";
 import { getTopicGuide } from "../../data/topicGuides";
 import { getShareImage } from "../../data/brand";
+import "../../styles/study-guide-reflow.css";
 import Layout from "../../layouts/Layout.astro";
-import LearningCard from "../../components/LearningCard.astro";
 import ArticleCard from "../../components/ArticleCard.astro";
 import EditorialAttribution from "../../components/EditorialAttribution.astro";
 import { SITE, fullArticles } from "../../data/site";
 import { EDITORIAL_AUTHOR_SCHEMA, PUBLISHER_SCHEMA } from "../../data/editorialGovernance";
 
-const title = "Four Noble Truths Explained for Beginners";
-const description =
-  "Learn the Four Noble Truths in simple language: suffering, the causes of suffering, the possibility of release, and the path of practice.";
+const title = "The Four Noble Truths: A Complete Study Guide";
+const description = "Study dukkha, craving, cessation, and the Eightfold Path through six lessons, the Buddha’s four tasks, and guided readings from the early Buddhist discourses.";
 const canonicalPath = "/learn/four-noble-truths/";
-const truthCards = [
-  { label: "1. Dukkha", href: "/learn/buddhist-dictionary/dukkha/", description: "Life includes stress, pain, dissatisfaction, and instability." },
-  { label: "2. Cause", href: "/learn/buddhism-101/the-four-noble-truths-explained/", description: "Craving, clinging, and confusion add suffering to experience." },
-  { label: "3. Release", href: "/learn/buddhist-dictionary/nirvana/", description: "The fires of greed, hatred, and delusion can cool." },
-  { label: "4. Path", href: "/learn/eightfold-path/", description: "The Noble Eightfold Path trains wisdom, conduct, and the mind." }
-];
-const truthTasks = [
-  {
-    truth: "Dukkha",
-    task: "Understand it",
-    explanation: "Recognize pain, stress, dissatisfaction, and the instability of what we depend on. The task is careful understanding, not pessimism or self-blame."
-  },
-  {
-    truth: "Origin",
-    task: "Abandon its cause",
-    explanation: "Notice craving that demands pleasure, continued existence, or escape. Craving is not a claim that every illness, loss, or injustice was caused by the sufferer."
-  },
-  {
-    truth: "Cessation",
-    task: "Realize it",
-    explanation: "The teaching points to the ending of craving and the release that follows. A pleasant break is welcome, but it is not the whole meaning of cessation."
-  },
-  {
-    truth: "Path",
-    task: "Develop it",
-    explanation: "Cultivate the Noble Eightfold Path. The path is an ongoing training in view, intention, conduct, effort, mindfulness, and collectedness—not one quick technique."
-  }
-];
+const chapters = [
+  ["foundations", "Why the truths matter"],
+  ["dukkha", "Dukkha and the five aggregates"],
+  ["origin", "How craving becomes clinging"],
+  ["cessation", "What ceases in Nibbāna?"],
+  ["path", "How to develop the path"],
+  ["realization", "From understanding to realization"]
+] as const;
 const relatedArticles = ["four-noble-truths-explained-simply", "four-noble-truths-explained", "what-is-buddhism-beginner-guide"]
   .map((slug) => fullArticles.find((article) => article.slug === slug))
   .filter(Boolean);
-const sourceLinks = [
-  {
-    label: "Dhammacakkappavattana Sutta (SN 56.11)",
-    href: "https://suttacentral.net/sn56.11/en/sujato",
-    note: "An early-discourse source for the truths and for the distinct task associated with each truth."
-  },
-  {
-    label: "Magga-vibhanga Sutta (SN 45.8)",
-    href: "https://suttacentral.net/sn45.8/en/sujato",
-    note: "Analyzes the Noble Eightfold Path that forms the fourth truth. Translation terminology varies by translator."
-  }
-];
+const sources = [
+  ["SN 56.11", "sn56.11", "The first discourse and its three rounds of understanding."],
+  ["MN 141", "mn141", "Sāriputta explains the four truths in detail."],
+  ["SN 56.32", "sn56.32", "Two leaf baskets illustrate the need for understanding."],
+  ["AN 4.45", "an4.45", "Rohitassa’s journey and the world as experienced."],
+  ["SN 45.165", "sn45.165", "Three ways of analyzing dukkha."],
+  ["SN 22.48", "sn22.48", "The aggregates and the aggregates subject to clinging."],
+  ["SN 22.59", "sn22.59", "Why none of the five is a self that can be commanded."],
+  ["MN 28", "mn28", "The four great elements and the aggregate of form."],
+  ["SN 12.2", "sn12.2", "Feeling, craving, clinging, becoming, and birth."],
+  ["SN 36.21", "sn36.21", "Several conditions can give rise to painful feeling."],
+  ["Iti 44", "iti44", "Two Nibbāna elements and what remains during life."],
+  ["MN 72", "mn72", "Vacchagotta’s questions about a liberated one after death."],
+  ["SN 45.8", "sn45.8", "Definitions of the eight path factors."],
+  ["MN 44", "mn44", "Dhammadinnā on clinging and the three divisions of training."],
+  ["SN 13.1", "sn13.1", "The fingernail comparison and the limit of seven further lives."],
+  ["SN 55.5", "sn55.5", "Sāriputta explains the stream and the stream-enterer."],
+  ["SN 56.45", "sn56.45", "The horsehair comparison and the precision of insight."],
+  ["SN 56.34", "sn56.34", "Burning clothes as an image of urgency."],
+  ["SN 56.35", "sn56.35", "The hundred-spears comparison and the happiness of realization."],
+  ["SN 56.26", "sn56.26", "Encouraging friends and relatives in understanding."],
+  ["SN 56.19", "sn56.19", "Different expressions can teach the same truths."]
+] as const;
+const historicalStudy = "https://doi.org/10.1017/S0041977X25100839";
+const sourceLinks = sources.map(([label, id, note]) => ({
+  label, href: `https://suttacentral.net/${id}/en/sujato`, note
+}));
+const manual = "https://buddho.org/wp-content/uploads/Bodhi_Comprehensive_Manual_of_Abhidhamma.pdf";
 const topicGuide = getTopicGuide(canonicalPath);
 const jsonLd = [
   {
@@ -65,7 +60,7 @@ const jsonLd = [
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE.url}${canonicalPath}` },
     dateModified: topicGuide?.modifiedDate,
     image: `${SITE.url}${getShareImage(canonicalPath).path}`,
-    citation: sourceLinks.map((source) => source.href),
+    citation: [...sourceLinks.map((source) => source.href), manual, historicalStudy],
     headline: title,
     description,
     url: `${SITE.url}${canonicalPath}`,
@@ -89,73 +84,79 @@ const jsonLd = [
     <header class="page-hero">
       <div class="container prose">
         <a class="back-link" href="/learn/">Learn</a>
-        <span class="eyebrow">Core teaching hub</span>
-        <h1>The Four Noble Truths Explained for Beginners</h1>
-        <p class="lede">
-          The Four Noble Truths are a compassionate framework for understanding suffering, its causes, the possibility
-          of release, and the path of practice.
-        </p>
+        <h1>{title}</h1>
+        <p class="lede">What hurts? What keeps it going? What would it mean for its cause to end? How can a person train toward that end? The Four Noble Truths connect those questions to four different tasks.</p>
         <EditorialAttribution />
       </div>
     </header>
 
-    <section class="section section--tight">
-      <div class="container">
-        <div class="grid grid--2">
-          {truthCards.map((item) => <LearningCard item={item} />)}
-        </div>
-      </div>
-    </section>
+    <div class="section section--tight">
+      <nav class="container prose study-nav" aria-labelledby="study-contents">
+        <h2 id="study-contents">Read the guide</h2>
+        <ol>{chapters.map(([id, label]) => <li><a href={`#${id}`}>{label}</a></li>)}</ol>
+      </nav>
+    </div>
 
-    <section class="section section-band">
-      <div class="container prose">
-        <h2>What the Four Truths Ask a Practitioner to Do</h2>
-        <p>
-          The truths are not merely four statements to agree with. In SN 56.11, each has a different task: dukkha is to
-          be understood, its origin is to be abandoned, cessation is to be realized, and the path is to be developed.
-          That distinction prevents a common mistake—trying to “get rid of” painful experience before understanding it.
-        </p>
-        <div class="truth-tasks">
-          {truthTasks.map((item) => (
-            <div>
-              <span>{item.truth}</span>
-              <h3>{item.task}</h3>
-              <p>{item.explanation}</p>
-            </div>
-          ))}
-        </div>
-        <h2>Dukkha Is Broader Than Obvious Pain</h2>
-        <p>
-          Dukkha includes unmistakable pain, but it also includes the strain of depending on changing conditions for
-          lasting security. A pleasant experience can be enjoyable and still be unreliable: it ends, changes, or cannot
-          be held on command. The teaching does not ask a grieving or injured person to dismiss pain as “just
-          attachment.” It asks for an honest view of experience and of the craving that can add another layer of demand.
-        </p>
-        <h2>A Worked Example: Criticism at Work</h2>
-        <p>
-          Imagine receiving critical feedback on work you cared about. The first truth begins with what is present:
-          embarrassment, uncertainty, and a tightening body. The second looks for the demand beneath the reaction—“I
-          must be seen as competent” or “this feeling must disappear now.” The third does not promise that the feedback
-          vanishes; it points to the possibility of not feeding that demand. The fourth asks what to develop next:
-          accurate view, an intention not to retaliate, truthful speech, and enough mindfulness to hear what is useful.
-        </p>
-        <p>
-          This sequence is Echo Buddha's editorial application of the traditional framework, not wording from the
-          discourse. Its purpose is to show why the truths work together rather than turning them into four slogans.
-        </p>
-        <h2>A Focused Practice</h2>
-        <p>
-          With one manageable difficulty, write four short lines: what hurts; what the mind is demanding; what it would
-          mean not to feed that demand for one moment; and which path factor would support the next response. Do not use
-          the exercise to blame yourself for pain or to avoid action on injustice, illness, or unsafe conditions.
-        </p>
-        <TopicGuide route={canonicalPath} />
-        <h2>Source Notes</h2>
-        <p>
-          The framework and four tasks are grounded in SN 56.11. The definitions, workplace example, and practice are
-          concise paraphrase and original editorial explanation. No translation is reproduced here. For formal study,
-          compare translations and learn how different Buddhist traditions teach dukkha, cessation, and the path.
-        </p>
+    <div class="section section-band">
+      <div class="container prose study-body">
+        <section aria-labelledby="foundations">
+          <h2 id="foundations">Why the truths matter</h2>
+          <p>In the traditional account of the Buddha’s first discourse, five ascetics hear him teach at the Deer Park near Vārāṇasī. They have reason to wonder what kind of practice he proposes. He has left behind both indulgence and the attempt to free himself by inflicting pain. He introduces the Eightfold Path before naming the four truths. The listener learns from the outset that something can be done about suffering. <a href="https://suttacentral.net/sn56.11/en/sujato">Read SN 56.11.</a></p>
+          <TopicGuide route={canonicalPath} />
+          <p>Why give each truth its own task? Imagine trying to abandon grief simply because it hurts. That instruction confuses the first task with the second. Grief calls for understanding and care. What can be relinquished is the craving that insists a changing world must obey us. This distinction also leaves room to change a harmful situation or ask someone for help.</p>
+          <p>Two baskets bring the point home in SN 56.32. One is fashioned from leaves too small to carry water. The other, made from broad leaves, can hold it. Both halves of the comparison matter. Ending suffering depends on understanding the truths, and the discourse treats that understanding as possible. <a href="https://suttacentral.net/sn56.32/en/sujato">Read the leaf-basket discourse.</a></p>
+          <details><summary>What does Rohitassa’s journey add?</summary><p>Rohitassa remembers traveling an entire lifetime in search of a place beyond birth and death. His journey ends before his search does. The Buddha turns his attention to the body endowed with perception and mind. Here one can know the world, its arising, its ending, and the way to that ending. Read the two answers together. One concerns how far a traveler can go. The other concerns where suffering can be understood. <a href="https://suttacentral.net/an4.45/en/sujato">Read AN 4.45.</a></p></details>
+        </section>
+        <section aria-labelledby="dukkha">
+          <h2 id="dukkha">Dukkha and the five aggregates</h2>
+          <p>The first truth names birth, aging, death, separation from loved ones, encounters with what we dread, and the frustration of being unable to have things our way. Sāriputta makes the last point vivid. An aging person may wish to be exempt from aging. The wish cannot confer that exemption. The Pāli word <em>dukkha</em> covers evident pain and the deeper unreliability of what we depend on. <a href="https://suttacentral.net/mn141/en/sujato">Read MN 141, especially sections 10–20.</a></p>
+          <h3>Three ways to recognize dukkha</h3>
+          <dl>
+            <dt>Pain itself <span lang="pi">(dukkha-dukkhatā)</span></dt><dd>A sore foot hurts while you stand on it. Rest or treatment may relieve the pain. Its reality needs no further explanation in terms of your attitude.</dd>
+            <dt>Change <span lang="pi">(vipariṇāma-dukkhatā)</span></dt><dd>The relief when you sit down can be genuinely pleasant. Its passing shows how little control you have over the duration of even a welcome feeling.</dd>
+            <dt>Conditioned experience <span lang="pi">(saṅkhāra-dukkhatā)</span></dt><dd>Even on a comfortable day, the body depends on food, sleep, and circumstances that keep changing. Depending on those conditions for permanent security leaves you vulnerable.</dd>
+          </dl>
+          <p>SN 45.165 names the three forms. The foot and the chair are examples for study. <a href="https://suttacentral.net/sn45.165/en/sujato">Read the short discourse.</a></p>
+          <h3>What are we holding on to?</h3>
+          <p>Consider hearing your name in a crowded room. There is a material body and a sound (<em>rūpa</em>, form). Hearing has a pleasant, painful, or neutral tone (<em>vedanā</em>, feeling). You recognize your name (<em>saññā</em>, perception). An intention to turn or answer takes shape (<em>saṅkhārā</em>, formations). There is awareness of sound (<em>viññāṇa</em>, consciousness). These are five ways to examine an event. Their order in the list supplies no timetable for how hearing happens.</p>
+          <p>SN 22.48 distinguishes the aggregates generally from those liable to be grasped. Dhammadinnā identifies the clinging as desire and passion directed at them. A moment of embarrassment becomes easy to hold as evidence of “what I am.” In SN 22.59 the Buddha asks whether any aggregate can be kept exactly as one wishes. Try that question with the embarrassment itself. <a href="/learn/buddhism-101/five-aggregates-buddhism/">Study the five aggregates in detail.</a></p>
+          <details><summary>How does Theravāda Abhidhamma analyze form?</summary><p>MN 28 approaches the body through earth, water, fire, and air. Later Theravāda manuals distinguish these four primary elements from twenty-four forms dependent on them. Visible color and the capacity to hear are examples of derived form. The manual also asks a different question about how material processes arise, including how food sustains them. A classification of kinds of form and an account of their conditions answer different questions. <a href="https://suttacentral.net/mn28/en/sujato">MN 28</a> · <a href={manual}>A Comprehensive Manual of Abhidhamma, chapter VI</a></p></details>
+        </section>
+        <section aria-labelledby="origin">
+          <h2 id="origin">How craving becomes clinging</h2>
+          <p>The second truth, <em>samudaya</em> or origin, identifies <em>taṇhā</em> as the craving that sustains renewed existence. SN 56.11 distinguishes craving for sensual pleasure, for becoming, and for non-becoming. A hunger for a pleasing experience, a determination to secure a lasting identity, and a longing for one’s very existence to be erased have different objects. Each invests relief in having reality turn out a particular way.</p>
+          <p><em>Upādāna</em>, clinging or grasping, gives that thirst a hold. In SN 12.2 feeling conditions craving, craving conditions clinging, and clinging conditions becoming. The discourse carries the sequence through birth, aging, and death. It names four objects of grasping, including pleasures, views, rules and observances, and doctrines about a self. <a href="https://suttacentral.net/sn12.2/en/sujato">Read SN 12.2, sections 5–8.</a></p>
+          <h3>A distinction you can hear in a conversation</h3>
+          <p>Suppose someone questions a decision you made. The wish to hear approval is one thing. Treating your opinion as proof of who you are gives you something to defend long after the conversation ends. Both differ from the intention to listen carefully or repair harm. Right effort itself depends on the wish to cultivate what is skillful. This everyday example illustrates one turn of the teaching. Its traditional scope includes rebirth.</p>
+          <p>When another person is hurt, attend to what happened. SN 36.21 names multiple conditions for painful feelings, including external injury. Offering help or addressing an injustice is consistent with investigating craving. <a href="https://suttacentral.net/sn36.21/en/sujato">Read the exchange with Sīvaka.</a></p>
+        </section>
+        <section aria-labelledby="cessation">
+          <h2 id="cessation">What ceases in Nibbāna?</h2>
+          <p>The third truth, <em>nirodha</em>, points to the complete relinquishing of the craving named in the second. It helps to ask exactly what has ended. A pleasant afternoon depends on the weather, one’s health, and countless other conditions. A quiet hour can end in fresh irritation. The Buddhist term <em>Nibbāna</em> (Sanskrit <em>Nirvāṇa</em>) points to liberation through the ending of greed, hatred, and delusion. Traveling to a more fortunate realm would still leave birth and death to be faced.</p>
+          <p>Iti 44 makes a distinction that matters whenever someone asks whether an awakened person still feels pain. An arahant who is alive still sees, hears, and feels pleasure and pain. This is the Nibbāna element “with residue.” The text also speaks of the element “without residue” at the end of that life, when there is no further becoming. The residue in the first case does not imply a remainder of greed. <a href="https://suttacentral.net/iti44/en/sujato">Read Iti 44.</a></p>
+          <p>Vacchagotta asks what becomes of a liberated one after death. In MN 72 the Buddha compares the question to asking which direction a fire went when its fuel ran out. Sending the fire east, west, north, or south misses what sustained it. The discourse declines all four proposed descriptions of the liberated one after death. <a href="https://suttacentral.net/mn72/en/sujato">Read the conversation in MN 72.</a> · <a href="/learn/buddhist-dictionary/nirvana/">Look up Nibbāna and Nirvana.</a></p>
+        </section>
+        <section aria-labelledby="path">
+          <h2 id="path">How to develop the path</h2>
+          <p>The fourth truth, <em>magga</em>, identifies eight interdependent factors. Right view and intention train discernment. Right speech, action, and livelihood train conduct. Right effort, mindfulness, and concentration train the mind. In MN 44, Dhammadinnā gives this grouping in answer to a precise question about how the eight fit into three. It lets a reader ask what a narrow practice might be leaving out.</p>
+          <p>Return to the difficult conversation. A pause may help you notice anger. What you do with that pause involves more than attention. Intention bears on whether you wish the other person well. Speech bears on whether the answer is truthful or cruel. Effort bears on which response you encourage. These are entry points into a sustained training whose aim is freedom from dukkha. <a href="/learn/eightfold-path/">Explore the eight factors and their relationship to awakening.</a></p>
+        </section>
+        <section aria-labelledby="realization">
+          <h2 id="realization">From understanding to realization</h2>
+          <p>SN 56.11 describes three rounds for each truth. First comes recognition of the truth. Next comes knowledge of its task. Finally comes knowledge that the task is complete. Applied to the origin, the sequence moves from recognizing craving, to understanding that it calls for abandonment, to knowing it has been abandoned. Apply the same three questions to the other truths, keeping their distinct verbs. Four truths considered in three rounds give the twelve aspects.</p>
+          <p>It is possible to explain the twelve aspects accurately and still cling fiercely to a view. The discourse presents completion as the basis on which the Buddha declared his awakening. For a reader, a more modest question can reveal something important. When you notice yourself wanting the last word, can you leave the sentence unsaid and listen?</p>
+          <h3>What changes at stream-entry?</h3>
+          <p>In SN 55.5 the stream is the Noble Eightfold Path, and a <em>sotāpanna</em>, or stream-enterer, is one who possesses it. SN 13.1 compares a speck of soil on a fingernail with the earth. The speck stands for the suffering still to come for a disciple who has broken through in understanding. In this traditional account of rebirth there are at most seven further lives. Stream-entry marks a decisive beginning. An arahant has completed the work of liberation. <a href="https://suttacentral.net/sn13.1/en/sujato">Read the fingernail simile.</a></p>
+          <h3>Precision, urgency, and care</h3>
+          <p>In SN 56.45, Ānanda marvels at young archers’ accuracy. The Buddha asks him to imagine a still finer feat involving a horsehair split into seven and the meeting of two tips. Seeing the truths for oneself is finer still. The image gives a sense of the precision involved. <a href="https://suttacentral.net/sn56.45/en/sujato">Read the horsehair discourse.</a></p>
+          <p>Two more demanding images address urgency. SN 56.34 evokes the attention a person gives to burning clothing, and SN 56.35 asks the listener to imagine an extraordinary ordeal. The second discourse closes the comparison by associating realization itself with happiness. These are teachings about the value of understanding. In actual danger, seek safety and help. Suffering injury earns no spiritual distinction.</p>
+          <details><summary>Words, concepts, and what they point to</summary><p>SN 56.19 allows many phrasings and illustrations of a truth. A description can guide attention even when a reader has yet to see the matter directly. A later Theravāda distinction asks a different question. A conventional designation (<em>paññatti</em>) lets us speak meaningfully of a person. Analysis in ultimate terms (<em>paramattha</em>) examines mental and material phenomena and distinguishes Nibbāna from conditioned experience. Saying “my friend is grieving” still has its place. It tells us whom we can sit with. <a href="https://suttacentral.net/sn56.19/en/sujato">SN 56.19</a> · <a href={manual}>Manual of Abhidhamma, introduction and chapter I</a></p></details>
+          <details><summary>Why do some Theravāda texts also speak of sixteen aspects?</summary><p>The twelve aspects in the first discourse track the practitioner’s knowledge of each task. Another analysis in the <em>Paṭisambhidāmagga</em> (II 104–105) examines four characteristics of each truth. For dukkha, these concern how conditioned experience presses on us, depends on conditions, brings distress, and changes. Applied to a familiar experience such as aging, these questions draw attention to different features of the same truth. The number sixteen comes from asking about characteristics across all four truths. Ooi and Skilling compare this passage with its use in the <em>Visuddhimagga</em> and in early inscriptions. <a href={historicalStudy}>Read their textual comparison.</a></p></details>
+          <h3>Read together</h3>
+          <p>SN 56.26 encourages care for friends and relatives through helping them understand. If someone welcomes the conversation, read one short passage aloud together. Each reader can name the task they hear in it and a question it leaves open. For a first session, try the two baskets. For a closer reading, trace the changes of verb in the first discourse. <a href="/learn/sutta-for-daily-life/dhammacakkappavattana-sutta-four-noble-truths/">Open the guided reading of SN 56.11.</a></p>
+        </section>
+        <h2>Source notes and further reading</h2>
+        <p>The discourse links below open Bhikkhu Sujato’s translations. The examples involving a chair, hearing your name, and a difficult conversation are Echo Buddha editorial illustrations. The advanced notes draw on Theravāda analysis in <a href={manual}>A Comprehensive Manual of Abhidhamma, edited by Bhikkhu Bodhi</a>.</p>
         <ul class="source-list">
           {sourceLinks.map((source) => (
             <li>
@@ -165,7 +166,7 @@ const jsonLd = [
           ))}
         </ul>
       </div>
-    </section>
+    </div>
 
     <section class="section">
       <div class="container">
@@ -211,29 +212,12 @@ const jsonLd = [
     margin-top: 0.15rem;
   }
 
-  .truth-tasks {
-    display: grid;
-    gap: 0.9rem;
-    margin-block: 1.5rem;
-  }
-
-  .truth-tasks > div {
-    border-left: 3px solid var(--color-gold);
-    padding-left: 1rem;
-  }
-
-  .truth-tasks span {
-    color: var(--color-green);
-    font-size: 0.78rem;
-    font-weight: 900;
-    text-transform: uppercase;
-  }
-
-  .truth-tasks h3 {
-    margin: 0.2rem 0 0.35rem;
-  }
-
-  .truth-tasks p {
-    margin: 0;
-  }
+  .study-nav ol { columns: 2 15rem; padding-inline-start: 1.5rem; }
+  .study-nav li { break-inside: avoid; padding: 0.3rem 0.6rem 0.3rem 0; }
+  .study-body > section + section { margin-top: 3rem; border-top: 1px solid var(--color-line); padding-top: 1rem; }
+  .study-body h2[id] { scroll-margin-top: 6rem; }
+  .study-body dt, .study-body summary { font-weight: 700; }
+  .study-body dd { margin: 0.3rem 0 1rem; }
+  .study-body details { padding: 1rem; border-inline-start: 3px solid var(--color-gold); }
+  .study-body summary { color: var(--color-green); cursor: pointer; }
 </style>

@@ -15,7 +15,7 @@ const guides: Record<string, TopicGuide> = {
   "/learn/four-noble-truths/": {
     heading: "Four Truths, Four Different Tasks",
     intro: "The Four Noble Truths describe dukkha, its origin in craving, its cessation, and the path to cessation. Each truth calls for a different response; simply believing the list is not the whole training.",
-    modifiedDate: "2026-10-23",
+    modifiedDate: "2026-12-01",
     table: {
       caption: "The truths and their tasks in SN 56.11, paraphrased",
       headers: ["Truth", "Pali term", "Task", "Everyday starting point"],
@@ -30,12 +30,12 @@ const guides: Record<string, TopicGuide> = {
       { question: "Does Buddhism say that life is only suffering?", answer: "No. The teaching recognizes pleasure and happiness while asking whether changing conditions can provide permanent satisfaction. It also teaches cessation and a path, so acknowledging dukkha is the beginning of a response rather than a verdict of hopelessness." },
       { question: "Is every difficulty caused by my own craving?", answer: "No. Illness, injury, exploitation, and loss have conditions that cannot responsibly be reduced to a person's attitude. Examining craving can reveal an additional source of distress without excusing harm or replacing practical help." }
     ],
-    sourceNote: "The task distinctions are grounded in SN 56.11; the everyday examples are original editorial applications. Sources are listed below."
+    sourceNote: "The table follows SN 56.11. The everyday examples are editorial illustrations."
   },
   "/learn/eightfold-path/": {
     heading: "How the Eight Factors Work Together",
     intro: "The Noble Eightfold Path develops understanding, intention, ethical behavior, and the mind. Its factors support one another; it is not eight achievements that must be completed one at a time.",
-    modifiedDate: "2026-10-23",
+    modifiedDate: "2026-12-01",
     table: {
       caption: "A traditional threefold grouping of the path",
       headers: ["Training", "Path factors", "A daily-life question"],
@@ -49,7 +49,7 @@ const guides: Record<string, TopicGuide> = {
       { question: "Is right concentration simply feeling relaxed?", answer: "Relaxation may help, but SN 45.8 describes right concentration through the four jhānas. A short beginner practice is an entry into mental training, not a claim that the full canonical definition has been attained." },
       { question: "Can meditation replace ethical conduct?", answer: "No. In the path, speech, action, and livelihood matter alongside attention. A useful daily review considers how practice affects choices and relationships as well as what happens while sitting." }
     ],
-    sourceNote: "SN 45.8 explains the factors; MN 44 describes their grouping into the three trainings. Questions and examples are editorial explanation."
+    sourceNote: "SN 45.8 defines the factors, MN 44 groups them, and MN 117 distinguishes two kinds of right view. The everyday examples are editorial illustrations."
   },
   "/learn/buddhism-for-beginners/": {
     heading: "Choose a First Step That Fits Your Question",

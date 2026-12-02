@@ -1923,6 +1923,72 @@
         "indexNowSubmitted": 20
       },
       "measurementImpact": "Exclude the Pacific deployment day 2026-11-26. The next descriptive window is 2026-11-27 through 2026-12-24, with review from 2026-12-27 after verifying finalized data. No causal change in traffic, visibility, or revenue is inferred."
+    },
+    {
+      "id": "four-noble-truths-2026-12-01",
+      "status": "AUTHORIZED_RELEASE_CANDIDATE",
+      "authorizedBy": "Owner explicitly authorized the Four Noble Truths implementation, publication and exact-main production deployment after mandatory checks.",
+      "authorizedOn": "2026-12-01",
+      "baselineSha": "aed765caf524b242d10c0470594aabb22896a5b9",
+      "baselineProductionSha": "a13897176ae24fe0b3a704ffe4939dea732a9230",
+      "baselineEvidence": "docs/audits/four-noble-truths-2026-12-01/PRE_RELEASE_BASELINE.json",
+      "baselineEvidenceSha256": "4817dcae449bf39449e2df7e0da20400a1ba02a4d2a4488a9c8463538c4ed258",
+      "publicRouteRemovals": 0,
+      "indexStateChanges": 0,
+      "ownerChanges": 0,
+      "canonicalChanges": 0,
+      "scope": "Expand two established teaching hubs with primary-source readings, update discovery and revision dates, and retain their canonical ownership. Patch vulnerable ws versions in the development toolchain after the December 2 audit.",
+      "affectedRoutes": [
+        "/learn/four-noble-truths/",
+        "/learn/eightfold-path/"
+      ],
+      "approvedApplicationFiles": {
+        "package-lock.json": "be6a69497b6a1715ca00838c4e826cf15c67279f562ccfbd8f394400e9582f03",
+        "package.json": "ebd251037cd8b2536a6de990703c09999ec50127eab398969c228fb1d63f9059",
+        "scripts/validate-topic-guides-browser.mjs": "c42a6c6d1f6bd2525064feda370aad6ae1cf97af01310e02868c1e7f8f401c55",
+        "src/data/topicGuides.ts": "7fdd7f11e9cea6806e3c9ebd9dada8ccf485baf294a6cabee8b23d7f193a9644",
+        "src/pages/learn/eightfold-path.astro": "b4aeb0d6de87facc68afe70176282755727c65f93c3baf6f2a5a5d0de0b53a3a",
+        "src/pages/learn/four-noble-truths.astro": "defd2d0805a7370d2db25b18662a7c4e5b1ae19566c63733b84141feb73a24dd",
+        "src/pages/search-index.json.ts": "52047384d47d1b6f6a2e440ce2daa4758d25f9a55ca77a434cb39cd8f3d49e9d",
+        "src/pages/sitemap.xml.ts": "3e449bc1acd39257047bea1fab1b6adb251523e30b4cafce2b1d6e958ca2d0fe",
+        "src/styles/study-guide-reflow.css": "1ff0a8e130d6ae489ac333388614eb79e6443bdc39a1e607315fbeaf38698bec",
+        "tests/seo-contract.test.mjs": "258184e2da2c97684ab99a842818f1c1fa0af136e98148a128f3f9ff451f3d25"
+      },
+      "supersedesFiles": [
+        {
+          "file": "src/data/topicGuides.ts",
+          "interventionId": "production-transformation-2026-10-23",
+          "previousSha256": "576365b53ea0d1197ae1eb1c557fe2f52ecd885b8b7667794247a85d1a351d0b"
+        },
+        {
+          "file": "src/pages/learn/eightfold-path.astro",
+          "interventionId": "adsense-recovery-editorial-2026-11-10",
+          "previousSha256": "34373aab9af5f6c513deae041f15d1f79adf3c2fbc7f121ee949436c4be6f9d6"
+        },
+        {
+          "file": "src/pages/learn/four-noble-truths.astro",
+          "interventionId": "production-transformation-2026-10-23",
+          "previousSha256": "fbe6f58d2f8a4bb369c540668e66d946d6c76e58983aad41e8dc41bdf8b68dba"
+        },
+        {
+          "file": "src/pages/search-index.json.ts",
+          "interventionId": "handbook-part-three-2026-11-27",
+          "previousSha256": "fd953b533f98af7e2dec4aac74fe4155279a20d2fee9a710094a982da4453c72"
+        },
+        {
+          "file": "src/pages/sitemap.xml.ts",
+          "interventionId": "handbook-part-three-2026-11-27",
+          "previousSha256": "98153a130748ea7498510b812a1fe84a8e873fa10a9073ede5b3bb80a85cbb83"
+        }
+      ],
+      "routeDelta": {
+        "html": 0,
+        "sitemap": 0,
+        "internalSearch": 0,
+        "holdManualReview": 0,
+        "noindex": 0
+      },
+      "measurementImpact": "Exclude the Pacific deployment day and start a new descriptive 28-day window after it."
     }
   ]
 }

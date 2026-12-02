@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "observedDateLocal": "2026-12-01",
+  "observedTimezone": "Asia/Colombo",
+  "baselineSha": "aed765caf524b242d10c0470594aabb22896a5b9",
+  "baselineProductionSha": "a13897176ae24fe0b3a704ffe4939dea732a9230",
+  "productionRelease": "https://echobuddha.com/release.json",
+  "baselineProductionWorkflowRunId": 45935482146,
+  "inventory": {
+    "sitemap": 181,
+    "internalSearch": 358,
+    "handbookParts": 3,
+    "handbookChapters": 15
+  },
+  "historicalInterventions": [
+    {
+      "id": "production-transformation-2026-10-23",
+      "sha256": "69fa88765a6cbbef30a2fc91193697f1fdec16e5ce42aeb8d4784b5cc125250f"
+    },
+    {
+      "id": "adsense-recovery-editorial-2026-11-10",
+      "sha256": "b60b4342bf490b505e56b61dd7eca40632bfa1ae4dbbd5d12f5fcc7f55441165"
+    },
+    {
+      "id": "handbook-part-three-2026-11-27",
+      "sha256": "704e993d6d865b4f7007e48fc272fe5091786ee8538b836daebcee22e47acc11"
+    }
+  ]
+}

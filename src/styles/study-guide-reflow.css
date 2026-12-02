@@ -1,0 +1,11 @@
+@import "./handbook-reflow.css";
+
+/* Let long footer labels wrap when readers enlarge the type on a tablet. */
+.site-footer .footer-links nav {
+  grid-template-columns: minmax(0, 1fr);
+  overflow-wrap: anywhere;
+}
+
+main {
+  overflow-wrap: anywhere;
+}
