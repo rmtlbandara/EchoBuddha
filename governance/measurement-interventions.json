@@ -1989,6 +1989,37 @@
         "noindex": 0
       },
       "measurementImpact": "Exclude the Pacific deployment day and start a new descriptive 28-day window after it."
+    },
+    {
+      "id": "four-noble-truths-production-receipt-2026-12-02",
+      "status": "DEPLOYED",
+      "authorizedBy": "Owner explicitly authorized the Four Noble Truths implementation, publication and exact-main production deployment after mandatory checks.",
+      "authorizedOn": "2026-12-01",
+      "baselineSha": "9aff983e747a53c75669cd0c4b2abe0c3ab23246",
+      "baselineEvidence": "docs/deployments/receipts/2026-12-02-four-noble-truths.json",
+      "baselineEvidenceSha256": "0d265bfa1dcc590b5a37fa5c383974355092fd615addce47983437ecf462e636",
+      "publicRouteRemovals": 0,
+      "indexStateChanges": 0,
+      "ownerChanges": 0,
+      "canonicalChanges": 0,
+      "scope": "Record verified production, live parity, independent smoke and IndexNow delivery for the two revised study guides.",
+      "affectedRoutes": [
+        "/learn/four-noble-truths/",
+        "/learn/eightfold-path/"
+      ],
+      "approvedApplicationFiles": {},
+      "productionSha": "9aff983e747a53c75669cd0c4b2abe0c3ab23246",
+      "productionDeployedAt": "2026-12-02T05:29:19.741048Z",
+      "latestVerifiedProduction": {
+        "workflowRunId": 46817249906,
+        "cloudflareDeploymentId": "6f6e3228-573f-49a1-8a74-a3b6be77fb02",
+        "cloudflareVersionId": "96561992-998d-45e0-b326-b7fccab14060",
+        "smokePassed": 15,
+        "independentSmokePassed": 15,
+        "manifestFiles": 880,
+        "indexNowSubmitted": 2
+      },
+      "measurementImpact": "Exclude the Pacific deployment day 2026-12-01. The first descriptive window spans 2026-12-02 through 2026-12-29. Check finalization from 2027-01-01."
     }
   ]
 }
