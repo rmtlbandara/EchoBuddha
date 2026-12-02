@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "status": "PASS_DEPLOYED_VERIFIED",
+  "sha": "9aff983e747a53c75669cd0c4b2abe0c3ab23246",
+  "sourcePullRequest": 126,
+  "sourceBranch": "codex/four-noble-truths-study-guide",
+  "sourcePrHeadSha": "2f847ab4cdd817005c5cf8ae28df1b336101aafd",
+  "sourcePrRunId": 46785241246,
+  "exactMainRunId": 46816543063,
+  "githubRunId": 46817249906,
+  "githubDeploymentId": 8217522540,
+  "githubSuccessStatusId": 23675013284,
+  "cloudflareDeploymentId": "6f6e3228-573f-49a1-8a74-a3b6be77fb02",
+  "cloudflareVersionId": "96561992-998d-45e0-b326-b7fccab14060",
+  "trafficPercent": 100,
+  "deployedAt": "2026-12-02T05:29:19.741048Z",
+  "builtAt": "2026-12-02T05:28:09.829Z",
+  "artifact": {
+    "fileCount": 880,
+    "aggregateSha256": "1cb14b85fbe615a8a192e4d070f902aa74dc65c6eab5dd7fcb9971021845281b"
+  },
+  "smoke": {
+    "passed": 15,
+    "failed": 0,
+    "independentRunId": 46817502870,
+    "independentPassed": 15,
+    "independentFailed": 0
+  },
+  "routes": [
+    "https://echobuddha.com/learn/four-noble-truths/",
+    "https://echobuddha.com/learn/eightfold-path/"
+  ],
+  "liveBodyDigestsCompared": 11,
+  "indexNow": {
+    "httpStatus": 200,
+    "status": "SUBMITTED",
+    "submitted": 2,
+    "urls": [
+      {
+        "url": "https://echobuddha.com/learn/eightfold-path/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/four-noble-truths/",
+        "kind": "updated"
+      }
+    ]
+  },
+  "measurement": {
+    "timeZone": "America/Los_Angeles",
+    "excludedDeploymentDay": "2026-12-01",
+    "stablePostWindowStart": "2026-12-02",
+    "stablePostWindowEnd": "2026-12-29",
+    "earliestFinalReview": "2027-01-01"
+  },
+  "rollback": {
+    "previousVerifiedSha": "a13897176ae24fe0b3a704ffe4939dea732a9230",
+    "cloudflareDeploymentId": "a02cbb39-5b2e-4664-ad79-bc6d3cb878f6",
+    "cloudflareVersionId": "65062396-321a-4b69-a2e7-2348d730e81c"
+  }
+}
