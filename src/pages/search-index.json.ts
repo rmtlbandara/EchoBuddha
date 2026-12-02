@@ -474,14 +474,14 @@ const hubItems: SearchIndexItem[] = [
     content: "Buddha Four Noble Truths Noble Eightfold Path mindfulness impermanence Five Precepts karma compassion beginner meditation seven day path"
   },
   {
-    title: "Four Noble Truths Explained for Beginners",
+    title: "The Four Noble Truths: A Complete Study Guide",
     url: "/learn/four-noble-truths/",
     type: "Learning Page",
-    excerpt: "A clear hub for suffering, the causes of suffering, release, and the path of practice.",
+    excerpt: "Six connected lessons on suffering, craving, cessation, the path, and the difference between understanding and realization.",
     category: "Core Teaching",
     section: "Learn",
     keywords: ["Four Noble Truths", "dukkha", "suffering", "Buddhist teaching"],
-    content: "dukkha cause craving clinging release Noble Eightfold Path source notes"
+    content: "dukkha samudaya nirodha magga three types aggregates craving clinging Nibbāna Nirvana four tasks twelve aspects stream-entry horsehair fingernail Rohitassa Noble Eightfold Path"
   },
   {
     title: "Noble Eightfold Path for Daily Life",
@@ -491,7 +491,7 @@ const hubItems: SearchIndexItem[] = [
     category: "Core Practice",
     section: "Learn",
     keywords: ["Eightfold Path", "Noble Eightfold Path", "right speech", "right mindfulness"],
-    content: "right view right intention right speech right action right livelihood right effort right mindfulness right concentration"
+    content: "right view right intention right speech right action right livelihood right effort right mindfulness right concentration three trainings mundane supramundane MN 117"
   }
 ];
 

@@ -1,4 +1,5 @@
 import type { APIRoute } from "astro";
+import { getTopicGuide } from "../data/topicGuides";
 import {
   allMeditationPages,
   getAllLearningPages,
@@ -40,8 +41,8 @@ const staticPaths: SitemapEntry[] = [
   { path: "/authors/echo-buddha-editorial/" },
   { path: "/learn/" },
   { path: "/learn/buddhism-for-beginners/" },
-  { path: "/learn/four-noble-truths/" },
-  { path: "/learn/eightfold-path/" },
+  { path: "/learn/four-noble-truths/", lastmod: getTopicGuide("/learn/four-noble-truths/")?.modifiedDate },
+  { path: "/learn/eightfold-path/", lastmod: getTopicGuide("/learn/eightfold-path/")?.modifiedDate },
   { path: "/learn/questions-about-buddhism/" },
   { path: "/learn/buddhist-resources/" },
   { path: "/learn/buddhist-handbook/", lastmod: HANDBOOK_CONTENT_UPDATED },

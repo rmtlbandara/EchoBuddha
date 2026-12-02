@@ -2,6 +2,7 @@
 import TopicGuide from "../../components/TopicGuide.astro";
 import { getTopicGuide } from "../../data/topicGuides";
 import { getShareImage } from "../../data/brand";
+import "../../styles/study-guide-reflow.css";
 import Layout from "../../layouts/Layout.astro";
 import LearningCard from "../../components/LearningCard.astro";
 import ArticleCard from "../../components/ArticleCard.astro";
@@ -53,6 +54,11 @@ const sourceLinks = [
     label: "Magga-vibhanga Sutta (SN 45.8)",
     href: "https://suttacentral.net/sn45.8/en/sujato",
     note: "An early-discourse analysis of right view, intention, speech, action, livelihood, effort, mindfulness, and concentration."
+  },
+  {
+    label: "The Great Forty (MN 117)",
+    href: "https://suttacentral.net/mn117/en/sujato",
+    note: "Distinguishes two kinds of right view and explains how effort and mindfulness support it."
   },
   {
     label: "Right Livelihood overview",
@@ -128,6 +134,10 @@ const jsonLd = [
             </div>
           ))}
         </div>
+        <h2 id="right-view">How right view develops</h2>
+        <p>In SN 45.8, right view means understanding dukkha, its origin, its cessation, and the path. Those four objects give the other seven factors a direction. Read the <a href="/learn/four-noble-truths/#realization">three rounds of understanding</a> alongside the factor list. Knowing which way to go and having reached the end of the journey are different accomplishments.</p>
+        <p>MN 117 makes a finer distinction. One kind of right view recognizes that generosity matters and that intentional actions bear fruit. The discourse calls this meritorious while still connected with conditions for future existence. Another kind is the wisdom of one developing the noble path. Translators call it <em>supramundane</em> or <em>transcendent</em>. Here the term describes the character of insight during the path, rather than a place one could visit.</p>
+        <p>In the same discourse, three factors keep working together. View recognizes a wrong understanding. Effort does the work of giving it up. Mindfulness keeps the change in view. You can try a modest version when you discover that you misheard someone. Recognize the mistake, set aside the mistaken account, and remember the correction when you speak. This is an illustration of cooperation between factors. <a href="https://suttacentral.net/mn117/en/sujato">Read MN 117, sections 5–9.</a></p>
         <h2>What “Right” Means Here</h2>
         <p>
           “Right” translates <em>sammā</em> in the factor names. It does not mean declaring oneself morally superior or
