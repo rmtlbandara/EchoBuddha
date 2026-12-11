@@ -59,6 +59,8 @@ test("the immediate source study carries its actual date through discovery", () 
   const study = "/learn/sutta-for-daily-life/giving-with-care-an-5-148/";
   const [card] = cards(read("/articles/"));
   assert.ok(card.includes(`class="article-art" href="${study}"`), "Study thumbnail opens the canonical page");
+  assert.ok(card.includes('src="/images/studies/sorting-donated-books.webp"'), "Giving study uses its editorial thumbnail");
+  assert.ok(fs.existsSync("dist/images/studies/sorting-donated-books.webp"));
   assert.match(card, /class="article-details"[^>]*>[\s\S]*?\d+ min read/);
   assert.ok(card.includes(`data-copy-url="https://echobuddha.com${study}"`));
   const date = "2026-12-11";

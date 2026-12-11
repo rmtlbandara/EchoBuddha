@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "sha": "051eee103e4457fd1296ac8e41e9a581595ca1e4",
+  "sourcePullRequest": 133,
+  "sourcePrHeadSha": "0fed19695e2dbc8bf264f866ceede439807eea22",
+  "sourcePrRunId": 48803860633,
+  "exactMainRunId": 48805053254,
+  "githubRunId": 48805112311,
+  "githubDeploymentId": 8474163495,
+  "cloudflareDeploymentId": "eed3eeaa-6b9e-4a6f-926c-cfbe8075d797",
+  "cloudflareVersionId": "749f7d1d-a68e-4f43-8adf-b117bb70d691",
+  "trafficPercent": 100,
+  "deployedAt": "2026-12-11T14:44:03.388998Z",
+  "publicParity": {
+    "release": {
+      "schemaVersion": 1,
+      "sha": "051eee103e4457fd1296ac8e41e9a581595ca1e4",
+      "ref": "refs/heads/main",
+      "builtAt": "2026-12-11T14:42:22.370Z"
+    },
+    "artifact": "56a303e5cac873f6b9bc9fc10a74ac6b96a3031cc29ac81f7fa524c22b770351",
+    "manifestFiles": 882,
+    "configFiles": 2,
+    "checked": 880,
+    "exact": 879,
+    "html": 380,
+    "htmlExact": 380,
+    "edgeRobots": true,
+    "issues": []
+  },
+  "smoke": {
+    "passed": 15,
+    "failed": 0,
+    "independentRunId": 48805650972,
+    "independentPassed": 15,
+    "independentFailed": 0
+  },
+  "installedChrome": {
+    "journeys": 18,
+    "templateRepresentatives": 47,
+    "viewportWidths": [
+      390,
+      1440
+    ]
+  },
+  "indexNow": {
+    "status": "SUBMITTED",
+    "httpStatus": 200,
+    "submitted": 2,
+    "manifestVerificationAttempts": 1,
+    "checkedAt": "2026-12-11T14:44:08.784Z",
+    "indexingGuaranteed": false,
+    "urls": [
+      "https://echobuddha.com/learn/",
+      "https://echobuddha.com/learn/buddhist-dictionary/"
+    ]
+  },
+  "rollback": {
+    "sha": "2380bff54a2d6164d5f12827f5f77d07b1e5e376",
+    "cloudflareVersionId": "5ee48ad8-817a-461d-8eeb-f0cb56ac8c18"
+  }
+}

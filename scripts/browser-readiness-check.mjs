@@ -261,6 +261,31 @@ async function runConsentChecks(browser) {
   return results;
 }
 
+async function checkArchiveCards(browser) {
+  const page = await browser.newPage();
+  await loadAuditPage(page, `${baseUrl}/articles/`);
+  await page.locator("[data-consent-reject]").click();
+  const cards = page.locator("[data-filter-item]:visible .article-card");
+  const count = await cards.count();
+  const input = page.locator("#article-filter");
+  const checks = [];
+  for (const width of [320, 390, 720, 1024, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    for (const query of ["", "meditation"]) {
+      await input.fill(query);
+      const heights = await cards.evaluateAll(items => items.map(item => item.getBoundingClientRect().height));
+      const spread = Math.max(...heights) - Math.min(...heights);
+      const countMatchesFilter = query ? heights.length < count : heights.length === count;
+      if (heights.length < 2 || spread > 1 || !countMatchesFilter) {
+        throw new Error(`Archive layout failed at ${width}px with filter "${query}" and ${heights.length} cards (height spread ${spread}px)`);
+      }
+      checks.push({ width, query, visible: heights.length, heightSpread: spread });
+    }
+  }
+  await page.close();
+  return checks;
+}
+
 async function runAccessibilityChecks(browser) {
   const auditPage = async (pagePath) => {
     console.log(`Accessibility audit: ${pagePath}`);
@@ -320,11 +345,13 @@ try {
     preview = startPreview();
     await waitForPreview();
   }
-  const { consentResults, accessibilityResults } = await withBrowser(async (browser) => ({
+  const { consentResults, accessibilityResults, archiveResults } = await withBrowser(async (browser) => ({
     consentResults: await runConsentChecks(browser),
-    accessibilityResults: await runAccessibilityChecks(browser)
+    accessibilityResults: await runAccessibilityChecks(browser),
+    archiveResults: await checkArchiveCards(browser)
   }));
 
+  fs.writeFileSync(path.join(outDir, "archive-card-results.json"), JSON.stringify(archiveResults, null, 2) + "\n");
   fs.writeFileSync(path.join(outDir, "consent-browser-results.json"), JSON.stringify({
     generatedAt: new Date().toISOString(),
     baseUrl,
