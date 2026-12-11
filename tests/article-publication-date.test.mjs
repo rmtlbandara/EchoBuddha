@@ -35,7 +35,7 @@ test("visible article publication date, semantic time, schema and social metadat
 
 test("every listing card preserves the publication date exposed by its article", () => {
   const listingCards = cards(read("/articles/"));
-  assert.equal(listingCards.length, 49);
+  assert.equal(listingCards.length, 50);
   let previous = "9999-12-31";
   for (const card of listingCards) {
     const target = card.match(/href="(\/articles\/[^/]+\/|\/learn\/sutta-for-daily-life\/[^/]+\/)"/)?.[1];
@@ -53,4 +53,17 @@ test("every listing card preserves the publication date exposed by its article",
       assert.equal(time, null, "Unknown historical dates must stay absent");
     }
   }
+});
+
+test("the immediate source study carries its actual date through discovery", () => {
+  const study = "/learn/sutta-for-daily-life/giving-with-care-an-5-148/";
+  const date = "2026-12-11";
+  const markup = read(study);
+  assert.ok(markup.includes(`property="article:published_time" content="${date}"`));
+  const item = JSON.parse(fs.readFileSync("dist/search-index.json", "utf8")).find(entry => entry.url === study);
+  assert.equal(item.date, date);
+  const sitemap = fs.readFileSync("dist/sitemap.xml", "utf8");
+  assert.ok(sitemap.includes(`<loc>https://echobuddha.com${study}</loc><lastmod>${date}</lastmod>`));
+  const list = schemas(read("/articles/")).find(entry => entry["@type"] === "ItemList");
+  assert.equal(list.itemListElement[0].url, "https://echobuddha.com" + study);
 });
