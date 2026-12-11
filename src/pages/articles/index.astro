@@ -159,7 +159,9 @@ const jsonLd = [
 
 <style>
   .article-index {
+    overflow-wrap: anywhere;
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 2rem;
   }
 
@@ -228,6 +230,14 @@ const jsonLd = [
   .filter-controls {
     display: grid;
     gap: 0.65rem;
+  }
+
+  .article-index > *, .filter-panel > *, .filter-controls > *, [data-filter-item] {
+    min-width: 0;
+  }
+
+  @media (max-width: 40rem) {
+    .category-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); }
   }
 
   .filter-controls input {

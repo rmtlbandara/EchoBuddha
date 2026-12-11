@@ -207,4 +207,13 @@ const socialIconPaths = {
       grid-template-columns: 1fr;
     }
   }
+  @media (max-width: 40rem) {
+    .site-footer .footer-grid, .site-footer nav {
+      grid-template-columns: minmax(0, 1fr);
+      overflow-wrap: anywhere;
+    }
+
+    .site-footer .footer-brand { max-width: 100%; }
+    .footer-social-links { flex-wrap: wrap; }
+  }
 </style>

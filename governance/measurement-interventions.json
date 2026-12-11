@@ -2297,6 +2297,42 @@
         }
       ],
       "measurementImpact": "One new indexable study. Compare growth only after observing finalized periods."
+    },
+    {
+      "id": "immediate-publication-archive-reflow-2026-12-11",
+      "status": "AUTHORIZED_RELEASE_CANDIDATE",
+      "authorizedBy": "Echo Buddha owner, immediate publication brief D and E",
+      "authorizedOn": "2026-12-11",
+      "baselineSha": "3f06554b512993e6696c84e3cc33085810e6a828",
+      "baselineProductionSha": "4118fd437b27eced267671566e369225414c6f8b",
+      "baselineEvidence": "docs/audits/immediate-publication-2026-12-11/REFLOW_BASELINE.json",
+      "baselineEvidenceSha256": "e62cc8da3828f9b60299349d3015fb9dbf1411818c93a9b5789aa6db4a4cea43",
+      "publicRouteRemovals": 0,
+      "indexStateChanges": 0,
+      "ownerChanges": 0,
+      "canonicalChanges": 0,
+      "scope": "Repair confirmed archive grid and mobile footer overflow at 200% text resizing.",
+      "affectedRoutes": [
+        "/articles/",
+        "/learn/sutta-for-daily-life/giving-with-care-an-5-148/"
+      ],
+      "approvedApplicationFiles": {
+        "src/pages/articles/index.astro": "dfd4a681fc2798531941c20321bd9d422054e28a62b0e6b3228b31c5ccd8aa96",
+        "src/components/Footer.astro": "1e492e638611183986faec1cef9c018a496188b779db00dbab886e503450bce5"
+      },
+      "supersedesFiles": [
+        {
+          "file": "src/pages/articles/index.astro",
+          "interventionId": "immediate-publication-2026-12-11",
+          "previousSha256": "6f52e18abf3e75ea99bb1078adbd1bfef0c7dea95ab0ccd92c7e6d5a604cab55"
+        },
+        {
+          "file": "src/components/Footer.astro",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "934c0d2fa7f4ea39a80a09225c61bfc079fbfad9e7779d831a0049d9d8175e91"
+        }
+      ],
+      "measurementImpact": "Narrow responsive corrections with no added events or eligibility changes."
     }
   ]
 }
