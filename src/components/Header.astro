@@ -7,8 +7,8 @@ const navItems = [
   { href: "/learn/", label: "Learn", matches: ["/learn/"] },
   { href: "/meditation/", label: "Meditation", matches: ["/meditation/", "/meditation-guide/", "/meditation-safety/"] },
   { href: "/articles/", label: "Articles", matches: ["/articles/", "/mindful-living/"] },
-  { href: "/quotes/", label: "Quotes", matches: ["/quotes/"] },
-  { href: "/daily-reflections/", label: "Daily Reflection", matches: ["/daily-reflections/"] }
+  { href: "/tools/", label: "Tools", matches: ["/tools/"] },
+  { href: "/daily-reflections/", label: "Reflections", matches: ["/daily-reflections/"] }
 ];
 
 const currentPath = Astro.url.pathname;
@@ -179,6 +179,9 @@ const navState = navItems.map((item) => {
 
     .header-actions {
       margin-left: auto;
+      max-width: 100%;
+      flex-wrap: wrap;
+      flex-shrink: 1;
     }
 
     .site-header[data-menu-ready="true"] .menu-toggle {
@@ -186,6 +189,8 @@ const navState = navItems.map((item) => {
     }
 
     .main-nav {
+      max-height: 60dvh;
+      overflow-y: auto;
       background: rgba(255, 253, 248, 0.96);
       border-top: 1px solid var(--color-line);
       display: grid;
@@ -248,7 +253,7 @@ const navState = navItems.map((item) => {
     menuToggle.setAttribute("aria-expanded", String(open));
     menuToggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
     if (open) {
-      const target = mainNavigation?.querySelector("a[aria-current], a");
+      const target = mainNavigation?.querySelector("a[aria-current]") ?? mainNavigation?.querySelector("a");
       target?.focus();
     } else if (returnFocus) {
       menuToggle.focus();

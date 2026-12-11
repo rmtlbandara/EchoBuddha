@@ -2,22 +2,10 @@
 import { EDITION_COPY } from "../../data/novemberEdition";
 import Layout from "../../layouts/Layout.astro";
 import ArticleCard from "../../components/ArticleCard.astro";
-import { SITE, articleCategories, fullArticles } from "../../data/site";
+import { SITE, articleCategories } from "../../data/site";
 import { PUBLISHER_SCHEMA } from "../../data/editorialGovernance";
 
-import { suttaPages } from "../../data/learn";
-
-const studies = suttaPages.filter(page => page.publishedDate).map(page => ({
-  page, title: page.title, date: page.publishedDate, href: `/learn/${page.section}/${page.slug}/`,
-  filterText: [page.title, page.description, page.eyebrow, ...(page.terms ?? [])].join(" ")
-}));
-const listing = [
-  ...fullArticles.map(article => ({
-    article, title: article.title, date: article.date, href: `/articles/${article.slug}/`,
-    filterText: [article.title, article.description, article.category, ...article.tags].join(" ")
-  })),
-  ...studies
-].sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));
+import { publishedReading as listing } from "../../data/publishedReading";
 
 const title = "Articles and Blog";
 const description = "Browse Echo Buddha articles on mindfulness, meditation, compassion, patience, and Buddhist-inspired daily reflection.";
@@ -71,10 +59,13 @@ const jsonLd = [
       <p class="lede">
         Original educational writing on meditation, Buddhist wisdom, and practical ways to meet daily life with care.
       </p>
+      <nav class="archive-jumps" aria-label="Browse the article library">
+        <a href="#article-filter">Search articles</a>
+        <a href="#all-articles">Latest articles and studies</a>
+      </nav>
     </div>
   </section>
 
-  <section class="section section--tight"><div class="container prose"><h2>{EDITION_COPY[179]}</h2><p>{EDITION_COPY[180]}</p><p>{EDITION_COPY[181]}</p></div></section>
   <section class="section section--tight">
     <div class="container article-index">
       <div data-filter-root>
@@ -106,7 +97,7 @@ const jsonLd = [
           <p class="filter-empty" data-filter-empty hidden>No articles found. Try meditation, anger, patience, or mindfulness.</p>
         </div>
 
-        <h2 class="all-articles-heading">All Articles</h2>
+        <h2 id="all-articles" class="all-articles-heading">All Articles</h2>
         <div class="grid grid--2">
           {listing.map(item => (
             <div data-filter-item data-filter-text={item.filterText}>
@@ -127,6 +118,8 @@ const jsonLd = [
     </div>
   </section>
 
+  <section class="section section--tight"><div class="container prose"><h2>{EDITION_COPY[179]}</h2><p>{EDITION_COPY[180]}</p><p>{EDITION_COPY[181]}</p></div></section>
+
   <section class="section archive-intro">
     <div class="container prose">
       <span class="eyebrow">Learning library</span>
@@ -146,6 +139,9 @@ const jsonLd = [
 </Layout>
 
 <style>
+  .archive-jumps { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+  .archive-jumps a { padding-block: .45rem; font-weight: 700; }
+
   .article-index {
     overflow-wrap: anywhere;
     display: grid;

@@ -61,6 +61,12 @@ try {
       const paused = await page.locator("[data-timer-display]").textContent();
       await page.waitForTimeout(1100);
       assert.equal(await page.locator("[data-timer-display]").textContent(), paused);
+      // A throttled background tab may receive just one callback in five minutes.
+      await page.clock.install();
+      await page.getByRole("button", { name: "Resume" }).click();
+      await page.clock.fastForward(300_000);
+      assert.equal(await page.locator("[data-timer-display]").textContent(), "00:00");
+      assert.match(await page.locator("[data-timer-message]").textContent(), /complete/);
       await page.locator("[data-timer-reset]").click();
       assert.equal(await page.locator("[data-timer-display]").textContent(), "05:00");
       await page.locator("[data-breath-start]").click();

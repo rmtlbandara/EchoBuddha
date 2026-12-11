@@ -11,27 +11,35 @@
     "'": "&#39;"
   })[char]);
 
+  const searchableText = (value) => normalize(value).replace(/\bdharma\b/g, "dhamma").replace(/\bkamma\b/g, "karma");
+
   function loadIndex() {
     if (!indexPromise) {
       indexPromise = fetch("/search-index.json")
-        .then((response) => (response.ok ? response.json() : []))
-        .catch(() => []);
+        .then(response => {
+          if (!response.ok) throw new Error("Search index unavailable");
+          return response.json();
+        })
+        .then(items => items.map(item => ({
+          item,
+          title: searchableText(item.title),
+          type: searchableText(item.type),
+          category: searchableText(item.category),
+          keywords: searchableText((item.keywords || []).join(" ")),
+          excerpt: searchableText(item.excerpt),
+          content: searchableText(item.content)
+        })))
+        .catch(error => {
+          indexPromise = undefined;
+          throw error;
+        });
     }
 
     return indexPromise;
   }
 
-  function scoreItem(item, rawQuery) {
-    const query = normalize(rawQuery).trim();
-    if (!query) return 0;
-
-    const words = query.split(/\s+/).filter(Boolean);
-    const title = normalize(item.title);
-    const type = normalize(item.type);
-    const category = normalize(item.category);
-    const keywords = normalize((item.keywords || []).join(" "));
-    const excerpt = normalize(item.excerpt);
-    const content = normalize(item.content);
+  function scoreItem(entry, query, words) {
+    const { item, title, type, category, keywords, excerpt, content } = entry;
     let score = 0;
 
     if (title === query) score += 160;
@@ -56,8 +64,10 @@
   }
 
   function searchItems(items, query) {
+    const term = searchableText(query).trim();
+    const words = term.split(/\s+/);
     return items
-      .map((item) => ({ item, score: scoreItem(item, query) }))
+      .map(entry => ({ item: entry.item, score: scoreItem(entry, term, words) }))
       .filter((entry) => entry.score > 0)
       .sort((a, b) => b.score - a.score || (b.item.date || "").localeCompare(a.item.date || ""))
       .slice(0, 24)
@@ -92,12 +102,16 @@
     const count = root.querySelector("[data-search-count]");
     const form = root.querySelector("[data-search-form]");
     const mode = root.dataset.searchMode || "page";
+    const failure = root.querySelector("[data-search-error]");
+    let revision = 0;
     let debounceTimer;
 
     if (!input || !results) return;
 
     function render(query, updateUrl = false) {
       const trimmed = query.trim();
+      const request = ++revision;
+      setVisible(failure, false);
       window.clearTimeout(debounceTimer);
       results.setAttribute("aria-busy", trimmed ? "true" : "false");
       debounceTimer = window.setTimeout(async () => {
@@ -111,7 +125,20 @@
           return;
         }
 
-        const items = await loadIndex();
+        let items;
+        try {
+          items = await loadIndex();
+        } catch {
+          if (request !== revision) return;
+          results.replaceChildren();
+          setVisible(empty, false);
+          setVisible(noResults, false);
+          setVisible(failure, true);
+          if (count) count.textContent = "";
+          results.setAttribute("aria-busy", "false");
+          return;
+        }
+        if (request !== revision) return;
         const matches = searchItems(items, trimmed);
         results.innerHTML = matches.map(resultMarkup).join("");
         setVisible(empty, false);
@@ -201,6 +228,9 @@
       focusTarget.focus();
     }
 
+    const fallback = root.querySelector("[data-search-fallback]");
+    if (fallback) fallback.hidden = true;
+    button.hidden = false;
     button.addEventListener("click", open);
     backdrop?.addEventListener("click", close);
     closeButtons.forEach((item) => item.addEventListener("click", close));

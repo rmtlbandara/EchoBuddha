@@ -8,15 +8,16 @@ const root = process.cwd();
 const homepage = fs.readFileSync(path.join(root, "dist/index.html"), "utf8");
 const main = homepage.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] ?? "";
 
-test("homepage communicates a descriptive purpose with one H1 and eight ordered sections", () => {
+test("homepage communicates a descriptive purpose with one H1 and nine ordered sections", () => {
   assert.equal((main.match(/<h1\b/g) ?? []).length, 1);
   assert.match(main, /<h1\b[^>]*>Buddhist Wisdom for Everyday Life<\/h1>/);
-  assert.equal((main.match(/<section\b/g) ?? []).length, 8);
+  assert.equal((main.match(/<section\b/g) ?? []).length, 9);
 
   const orderedHeadings = [
     "Buddhist Wisdom for Everyday Life",
     "Choose Your Path",
     "Start With the Foundations",
+    "Latest reading",
     "Featured Guides",
     "Buddhist Life & Practice Handbook",
     "Pause With One Reflection",
@@ -133,4 +134,19 @@ test("homepage preserves the AdSense verification-only firewall and valid images
     assert.equal(url.origin, "https://echobuddha.com", `${src} should be local`);
     assert.ok(fs.existsSync(path.join(root, "public", url.pathname)), `${src} should exist`);
   }
+});
+
+
+test("latest homepage reading follows the dated archive order and links to published destinations", () => {
+  const latest = main.match(/<ol class="latest-list"[^>]*>([\s\S]*?)<\/ol>/)?.[1];
+  assert.ok(latest);
+  const hrefs = [...latest.matchAll(/<a href="([^"]+)"/g)].map(match => match[1]);
+  const archive = fs.readFileSync(path.join(root, "dist/articles/index.html"), "utf8");
+  const schema = [...archive.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+    .flatMap(match => JSON.parse(match[1])).find(item => item["@type"] === "ItemList");
+  assert.deepEqual(hrefs, schema.itemListElement.slice(0, 3).map(item => new URL(item.url).pathname));
+  const dates = [...latest.matchAll(/datetime="([^"]+)"/g)].map(match => match[1]);
+  assert.equal(dates.length, hrefs.length);
+  assert.ok(dates.every(date => date <= new Date().toISOString().slice(0, 10)));
+  assert.deepEqual(dates, [...dates].sort().reverse());
 });
