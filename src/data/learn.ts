@@ -18,6 +18,7 @@ export type LearningPage = {
   slug: string;
   title: string;
   seoTitle?: string;
+  publishedDate?: string;
   modifiedDate?: string;
   description: string;
   eyebrow: string;
@@ -63,6 +64,13 @@ const commonSourceNote = DEFAULT_LEARNING_SOURCE_NOTE;
 
 const sourceLinksByPage: Record<string, SourceLink[]> = {
   ...NOVEMBER_SOURCES,
+  "sutta-for-daily-life/giving-with-care-an-5-148": [
+  {
+    "label": "AN 5.148, Sappurisadāna Sutta, translated by Ṭhānissaro Bhikkhu",
+    "href": "https://www.accesstoinsight.org/tipitaka/an/an05/an05.148.than.html",
+    "note": "The discourse names five qualities of giving. The library scenario is a modern application."
+  }
+],
   "buddhism-101/who-was-the-buddha": [
     {
       label: "The Buddha — London Buddhist Vihara",
@@ -2985,6 +2993,57 @@ export const dhammapadaPages: LearningPage[] = [
 ];
 
 export const suttaPages: LearningPage[] = [
+  {
+  "section": "sutta-for-daily-life",
+  "slug": "giving-with-care-an-5-148",
+  "title": "Before you give, ask what the gift will ask of its recipient",
+  "seoTitle": "Giving with care in Buddhism: what a gift asks of its recipient",
+  "description": "Read AN 5.148 alongside a community book donation. Learn how to ask about timing, hidden costs and the recipient’s ability to decline.",
+  "eyebrow": "Sutta for Daily Life",
+  "intro": "You have a box of books for a community reading room. They are good books, and you would like someone else to enjoy them. The room opens only on Saturdays. If you leave the box outside on Friday, who will bring it out of the rain? Who has the shelf space? A gift can be free to its giver and expensive to receive.",
+  "presentation": "manuscript",
+  "publishedDate": "2026-12-12",
+  "sections": [
+    {
+      "heading": "Giving in AN 5.148",
+      "paragraphs": [
+        "An early Buddhist discourse gives us a way to think about that second cost. In AN 5.148 the Buddha describes five qualities of a person of integrity’s giving. In Ṭhānissaro Bhikkhu’s translation they concern conviction, attention, timing, empathy, and the effect on oneself and others. The discourse goes on to describe the fruits of such giving. Here we will stay with a narrower question that the passage opens for a giver today. How can you tell whether this particular offer fits the life of the person receiving it? <a href=\"https://www.accesstoinsight.org/tipitaka/an/an05/an05.148.than.html\">Read AN 5.148</a>"
+      ]
+    },
+    {
+      "heading": "Find out what happens after yes",
+      "paragraphs": [
+        "Consider the box again. A volunteer who loves books may still have to catalogue each one, explain why some cannot go on the shelves and find a home for the rest. You can learn more from one specific question than from asking whether the group likes donations. “I have six children’s books in Tamil. Are those useful to you this month? I can bring just the titles you choose when someone is there.”",
+        "That question does three things. It gives the volunteer enough detail to decide. It leaves the timing in their hands. And it leaves the unwanted books with the person who already has them. This is our contemporary example of attending to a gift. The discourse itself says nothing about book donations."
+      ]
+    },
+    {
+      "heading": "Make room for an inconvenient answer",
+      "paragraphs": [
+        "Suppose the volunteer replies that what the reading room needs is someone to repair a shelf. You cannot do carpentry. You also need the money you were saving for a household bill. Hearing the actual need has already helped you avoid giving the room a new problem. You can thank the volunteer and take your books home. You owe neither an unaffordable gift nor a promise you cannot keep.",
+        "Now change one detail. A volunteer asks for two of the six books and offers a time to collect them. It is easy to add the other four because the trip is happening anyway. Delivering the two that were requested takes the answer seriously. Whether the gift was considerate becomes visible in a small decision made after the generous impulse."
+      ]
+    },
+    {
+      "heading": "Try it with one offer",
+      "paragraphs": [
+        "Before you offer something this week, finish this sentence privately. “If they accept, the next thing they will have to do is …” If your answer includes storage, travel, upkeep, expense or an obligation to respond publicly, name that part in your offer. Give the other person a comfortable way to decline. If you are the recipient, an honest answer about a limit can help the giver choose well.",
+        "These questions are an editorial exercise. Readers exploring how to move from a translated discourse to an application can try the <a href=\"/learn/sutta-for-daily-life/how-to-read-a-buddhist-sutta/\">guide to reading a Buddhist sutta</a>. For a different question about how lay practice relates to a community, continue with the <a href=\"/learn/buddhist-handbook/lay-sangha-relationship/\">Handbook’s discussion of the lay–Saṅgha relationship</a>."
+      ]
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "How to read a Buddhist sutta",
+      "href": "/learn/sutta-for-daily-life/how-to-read-a-buddhist-sutta/"
+    },
+    {
+      "label": "The lay–Saṅgha relationship",
+      "href": "/learn/buddhist-handbook/lay-sangha-relationship/"
+    }
+  ],
+  "sourceNote": "AN 5.148 is the textual source. Echo Buddha Editorial devised the reading-room example and the closing exercise."
+},
   {
     presentation: "manuscript",
     modifiedDate: "2026-11-14",

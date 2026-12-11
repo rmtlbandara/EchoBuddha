@@ -37,8 +37,8 @@ function runSmoke(mutate=()=>{}) {
 
 test('production smoke accepts the complete release with twelve approved noindex search permalinks',()=>{
   const {exit,report,output}=runSmoke();assert.equal(exit,0,output);assert.equal(report.passed,15);
-  assert.equal(report.failed,0);assert.match(report.checks.find(c=>c.name==='search').evidence,/358\/358/);
-  assert.match(report.checks.find(c=>c.name==='sitemap').evidence,/181\/181/);
+  assert.equal(report.failed,0);assert.match(report.checks.find(c=>c.name==='search').evidence,/359\/359/);
+  assert.match(report.checks.find(c=>c.name==='sitemap').evidence,/182\/182/);
 });
 
 test('production smoke rejects a missing approved permalink even when total search count is unchanged',()=>{

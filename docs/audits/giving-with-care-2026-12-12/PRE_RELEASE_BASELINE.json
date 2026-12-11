@@ -1,0 +1,23 @@
+{
+  "baselineSha": "4118fd437b27eced267671566e369225414c6f8b",
+  "baselineProductionSha": "9aff983e747a53c75669cd0c4b2abe0c3ab23246",
+  "historicalInterventions": [
+    {
+      "id": "reader-value-2026-12-10",
+      "sha256": "bc099f8acb39e9d3923112868f86519bb33d75cb01f2b1a806310c8a7e175fc5"
+    },
+    {
+      "id": "handbook-part-three-2026-11-27",
+      "sha256": "704e993d6d865b4f7007e48fc272fe5091786ee8538b836daebcee22e47acc11"
+    },
+    {
+      "id": "november-manuscript-refined-candidate-2026-11-14",
+      "sha256": "f133032a82eb107c9650011b4b4dbbe492e97746d67809dacee861a64fd88585"
+    }
+  ],
+  "sourceHashes": {
+    "src/data/learn.ts": "5ec692d762c1a1ce0e0a913aabb8a78225c4f6efb1308a3a8865d3f789c2fe92",
+    "src/data/monetization-route-registry.mjs": "196f53312cf4cf5611a89581f382dee46743f70153c9bb40778bcb7d69bf6290",
+    "src/pages/learn/[section]/[slug].astro": "70badc104106066f5fb59bd5286935e9740d5e230734e4a3e5918b9c7742b6a4"
+  }
+}

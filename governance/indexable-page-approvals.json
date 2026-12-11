@@ -665,6 +665,26 @@
       "owner": "Echo Buddha project owner via the adopted Part III brief and explicit live-release request",
       "approvedAt": "2026-11-27",
       "status": "Approved"
+    },
+    {
+      "route": "/learn/sutta-for-daily-life/giving-with-care-an-5-148/",
+      "topicCluster": "Generosity and ethical practice",
+      "pageRole": "Source-led application",
+      "primaryOwner": "/learn/sutta-for-daily-life/",
+      "userNeed": "Assess practical burdens an offered gift can impose.",
+      "intendedReader": "A lay giver choosing what and when to offer.",
+      "closestExistingPage": "/learn/buddhist-handbook/lay-sangha-relationship/",
+      "whyNotImproveExisting": "The Handbook addresses relations with monastic communities. This worked decision can apply to any recipient.",
+      "uniqueValue": "A worked donation, refusal and partial acceptance illustrate how to act on the recipient’s answer.",
+      "sourceRequirements": "AN 5.148 in the linked Ṭhānissaro translation. Distinguish the modern exercise.",
+      "safetyRequirements": "Respect refusal, consent and household means.",
+      "indexIntent": "Index as a distinct learning detail after publication.",
+      "monetizationSuitability": "Hold manual review; no ad activation.",
+      "nextStep": "Read the linked sutta and use the offer exercise.",
+      "independentValueWithoutSearchOrAds": "A reader can use the gift-cost question immediately.",
+      "owner": "Echo Buddha owner through December 11 release brief K4–K7",
+      "approvedAt": "2026-12-11",
+      "status": "Approved"
     }
   ]
 }
