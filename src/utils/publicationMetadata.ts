@@ -1,7 +1,8 @@
 const publicationDateFormatter = new Intl.DateTimeFormat("en", {
   month: "long",
   day: "numeric",
-  year: "numeric"
+  year: "numeric",
+  timeZone: "UTC"
 });
 
 export function formatPublicationDate(date: string) {

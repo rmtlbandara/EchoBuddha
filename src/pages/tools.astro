@@ -280,7 +280,9 @@ const jsonLd = [
   const copyStatus = document.querySelector("[data-copy-status]");
   let reflectionIndex = new Date().getDate() % reflectionItems.length;
   let quoteIndex = new Date().getDate() % quoteItems.length;
-  let timerSeconds = 300;
+  const sessionLength = 300_000;
+  let remainingMs = sessionLength;
+  let deadline = 0;
   let timerId;
   let breathId;
   let currentQuoteText = "";
@@ -330,7 +332,7 @@ const jsonLd = [
 
   const updateTimer = () => {
     const display = document.querySelector("[data-timer-display]");
-    if (display) display.textContent = formatTime(timerSeconds);
+    if (display) display.textContent = formatTime(Math.ceil(remainingMs / 1000));
   };
 
   const renderGlossary = () => {
@@ -372,25 +374,53 @@ const jsonLd = [
     }
   });
 
-  document.querySelector("[data-timer-start]")?.addEventListener("click", () => {
-    window.clearInterval(timerId);
-    document.querySelector("[data-timer-message]").textContent = "";
-    timerId = window.setInterval(() => {
-      timerSeconds = Math.max(0, timerSeconds - 1);
-      updateTimer();
-      if (timerSeconds === 0) {
-        window.clearInterval(timerId);
-        document.querySelector("[data-timer-message]").textContent = "Practice complete. Return gently.";
-      }
-    }, 1000);
-  });
+  const timerStart = document.querySelector("[data-timer-start]");
+  const timerPause = document.querySelector("[data-timer-pause]");
+  const timerMessage = document.querySelector("[data-timer-message]");
 
-  document.querySelector("[data-timer-pause]")?.addEventListener("click", () => window.clearInterval(timerId));
-  document.querySelector("[data-timer-reset]")?.addEventListener("click", () => {
+  function stopTimer() {
     window.clearInterval(timerId);
-    timerSeconds = 300;
+    deadline = 0;
+    timerStart.disabled = false;
+    timerPause.disabled = true;
+  }
+
+  function syncTimer() {
+    if (!deadline) return;
+    remainingMs = Math.max(0, deadline - Date.now());
     updateTimer();
-    document.querySelector("[data-timer-message]").textContent = "";
+    if (remainingMs === 0) {
+      stopTimer();
+      timerStart.textContent = "Start again";
+      timerMessage.textContent = "Practice complete. Return gently.";
+    }
+  }
+
+  timerPause.disabled = true;
+  timerStart.addEventListener("click", () => {
+    if (!remainingMs) remainingMs = sessionLength;
+    deadline = Date.now() + remainingMs;
+    timerStart.disabled = true;
+    timerStart.textContent = "Start";
+    timerPause.disabled = false;
+    timerMessage.textContent = "Timer running.";
+    syncTimer();
+    timerId = window.setInterval(syncTimer, 250);
+  });
+  document.addEventListener("visibilitychange", syncTimer);
+  timerPause.addEventListener("click", () => {
+    syncTimer();
+    if (!deadline) return;
+    stopTimer();
+    timerStart.textContent = "Resume";
+    timerMessage.textContent = "Timer paused.";
+  });
+  document.querySelector("[data-timer-reset]").addEventListener("click", () => {
+    stopTimer();
+    remainingMs = sessionLength;
+    updateTimer();
+    timerStart.textContent = "Start";
+    timerMessage.textContent = "Timer reset to five minutes.";
   });
 
   document.querySelector("[data-breath-start]")?.addEventListener("click", () => {

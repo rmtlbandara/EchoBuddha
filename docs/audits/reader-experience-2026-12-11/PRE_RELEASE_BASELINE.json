@@ -1,0 +1,53 @@
+{
+  "baselineSha": "44764e5ac62292eef366af59aaff927e41026e05",
+  "baselineProductionSha": "44764e5ac62292eef366af59aaff927e41026e05",
+  "cloudflareVersion": "56142299-91f4-4d1a-87bc-4b90fabb8582",
+  "sitemapCount": 182,
+  "historicalInterventions": [
+    {
+      "id": "october-audit-remediation-2026-10-27",
+      "sha256": "352d11601ba6940dbb9f7c195979b1010b4a3417853d90ea36c9f29f4bdf9c0a"
+    },
+    {
+      "id": "immediate-publication-archive-reflow-2026-12-11",
+      "sha256": "b8e537354d2cdeee3c711e9902cb4d4c8ceacd00d54d233294c41ad236b9d053"
+    },
+    {
+      "id": "reader-value-2026-12-10",
+      "sha256": "bc099f8acb39e9d3923112868f86519bb33d75cb01f2b1a806310c8a7e175fc5"
+    },
+    {
+      "id": "study-archive-card-2026-12-11",
+      "sha256": "fba218f1a5e504447247e683b119e998b14a91ac50625c7079a4c38cf7f6d925"
+    },
+    {
+      "id": "handbook-part-three-2026-11-27",
+      "sha256": "704e993d6d865b4f7007e48fc272fe5091786ee8538b836daebcee22e47acc11"
+    },
+    {
+      "id": "four-noble-truths-2026-12-01",
+      "sha256": "c8ba63a9c8c4ac645be91ebec47d3f71f642dc8cc4055cb23f5d0eb099441581"
+    },
+    {
+      "id": "november-manuscript-refined-candidate-2026-11-14",
+      "sha256": "f133032a82eb107c9650011b4b4dbbe492e97746d67809dacee861a64fd88585"
+    },
+    {
+      "id": "production-transformation-2026-10-23",
+      "sha256": "69fa88765a6cbbef30a2fc91193697f1fdec16e5ce42aeb8d4784b5cc125250f"
+    }
+  ],
+  "sourceHashes": {
+    "public/search.js": "51684a51efaccb77affa83efa5abc809cc312c4c65e2352583e6f059d24582cc",
+    "src/components/Footer.astro": "1e492e638611183986faec1cef9c018a496188b779db00dbab886e503450bce5",
+    "src/components/Header.astro": "fd1027e1b7aef69d0eed6278558b407071555778250045152792ab9015c5b6b8",
+    "src/components/SearchOverlay.astro": "db6840c8dbaf06ca85d856d35e0fc7f20f6f2c4a4aa38d66412cf41ff7e15aae",
+    "src/pages/articles/index.astro": "bb10cb1f2aae0899bff44e72c06ed44b819212fed8a98d96e3bd699b5508eb5d",
+    "src/pages/index.astro": "88ef01cbd39892f12324f9d97a181530818068a3cc38f3c9698b86ca87da7bbc",
+    "src/pages/learn/four-noble-truths.astro": "defd2d0805a7370d2db25b18662a7c4e5b1ae19566c63733b84141feb73a24dd",
+    "src/pages/search.astro": "8a595c68e17a0779ba1b7d7b81d204caed0b1505a21f0ed61ac635f3f0abff03",
+    "src/pages/tools.astro": "ed224c8710f9f7b1e73e37d2f09208081dc2c1ae8f32c34adb2bbd1cbf599723",
+    "src/styles/global.css": "0b9695362d25efcd13506b217484ccd5269a5a35f4dcf8fd0c69d4e064cfe33c",
+    "src/utils/publicationMetadata.ts": "71231d808b4d629db9f91512223a4a2bb5c412f17021d8d0f1678bc53e7914c2"
+  }
+}

@@ -3,7 +3,8 @@ const popularSearches = ["Mindfulness", "Metta", "Karma", "Anicca", "Meditation"
 ---
 
 <div class="search-overlay" data-search-overlay data-search-root data-search-mode="overlay" data-open="false">
-  <button
+  <a class="search-trigger" data-search-fallback href="/search/">Search</a>
+  <button hidden
     class="search-trigger"
     type="button"
     data-search-open
@@ -48,6 +49,7 @@ const popularSearches = ["Mindfulness", "Metta", "Karma", "Anicca", "Meditation"
         {popularSearches.map((term) => <button type="button" data-popular-search={term}>{term}</button>)}
       </div>
     </div>
+    <p class="search-state" data-search-error role="status" hidden>Search could not load. Submit your search to try again or browse the <a href="/learn/">learning library</a>.</p>
     <p class="search-state" data-search-no-results role="status" aria-live="polite" hidden>
       No results found. Try a shorter term or open the full search page for browsing options.
     </p>
@@ -73,6 +75,9 @@ const popularSearches = ["Mindfulness", "Metta", "Karma", "Anicca", "Meditation"
     min-height: 2.75rem;
     padding: 0.5rem 0.7rem;
   }
+
+  .search-trigger[hidden] { display: none; }
+  a.search-trigger { text-decoration: none; }
 
   .search-trigger:hover {
     border-color: var(--color-green);

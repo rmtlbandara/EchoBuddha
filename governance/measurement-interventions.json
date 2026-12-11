@@ -2368,6 +2368,91 @@
         }
       ],
       "measurementImpact": "Existing archive placement, canonical and tracking are preserved."
+    },
+    {
+      "id": "reader-experience-2026-12-11",
+      "status": "AUTHORIZED_RELEASE_CANDIDATE",
+      "authorizedBy": "Echo Buddha owner, December 11 UI/UX, learning and production transformation brief",
+      "authorizedOn": "2026-12-11",
+      "baselineSha": "44764e5ac62292eef366af59aaff927e41026e05",
+      "baselineProductionSha": "44764e5ac62292eef366af59aaff927e41026e05",
+      "baselineEvidence": "docs/audits/reader-experience-2026-12-11/PRE_RELEASE_BASELINE.json",
+      "baselineEvidenceSha256": "b695451e780cc306bb41a3e619456d79779781db926d8305e978539a9baca1ca",
+      "publicRouteRemovals": 0,
+      "indexStateChanges": 0,
+      "ownerChanges": 0,
+      "canonicalChanges": 0,
+      "scope": "Homepage pathways and reading list, shared navigation and typography, study navigation, search reliability and timer accuracy.",
+      "affectedRoutes": [
+        "/",
+        "/articles/",
+        "/learn/four-noble-truths/",
+        "/tools/",
+        "/search/",
+        "Shared header, footer, search and reading styles across rendered routes"
+      ],
+      "approvedApplicationFiles": {
+        "public/search.js": "e56dbf457296ea835271b4807d4922b1b5f4b0f7c3c8ab9ce9082fecbf431408",
+        "src/components/Footer.astro": "06d3094a6389dc50dbdfb5fbae91c4b1e52c8310f0953be537d73e9d30d804d6",
+        "src/components/Header.astro": "84d164ac296292d07f1d30f2b988ef6cfbaea27078eac48acbeb34c0cf66e753",
+        "src/components/SearchOverlay.astro": "4a3b2e3fbcaeb29f9c8d43960c3beba1ec93b131ac043b985a8086a000cc5c8c",
+        "src/data/publishedReading.ts": "4f3e849b9c3ccd04e6cb999bcf66fd07f3a8c0fb8b1ebfc41f6a175a87cca406",
+        "src/pages/articles/index.astro": "02b839a47b729e2882b80b8011e5ff89b765963528abe1218a7eb23d4f08bdbb",
+        "src/pages/index.astro": "0c46807ebd2e18e0757f7026f253975374e36b698284c55ae2d43ce7e176619d",
+        "src/pages/learn/four-noble-truths.astro": "073b260542d0b7468f23a51ce6e2f3a8080b4efa3bca97f833d85be5955ccce1",
+        "src/pages/search.astro": "80aeb64ecea9a4bdc861f2ac08c8ea5eee0423d5a69d30e6401a4e71a5fe14d6",
+        "src/pages/tools.astro": "aee5a5f53dd8c8edb111f009733a63da991d3c6c20da1a92a1e0aa02e98d415d",
+        "src/styles/global.css": "b5b0c2e6a87ab440ce7079184cb8eae66f59285e1ba4107b7f924fddb48f4129",
+        "src/utils/publicationMetadata.ts": "b4bdf1cd6a581009079ac9b8e56066c4f49ba8f5e82c1f728d1f96f3c71ce52f"
+      },
+      "supersedesFiles": [
+        {
+          "file": "public/search.js",
+          "interventionId": "october-audit-remediation-2026-10-27",
+          "previousSha256": "51684a51efaccb77affa83efa5abc809cc312c4c65e2352583e6f059d24582cc"
+        },
+        {
+          "file": "src/components/Footer.astro",
+          "interventionId": "immediate-publication-archive-reflow-2026-12-11",
+          "previousSha256": "1e492e638611183986faec1cef9c018a496188b779db00dbab886e503450bce5"
+        },
+        {
+          "file": "src/components/Header.astro",
+          "interventionId": "reader-value-2026-12-10",
+          "previousSha256": "fd1027e1b7aef69d0eed6278558b407071555778250045152792ab9015c5b6b8"
+        },
+        {
+          "file": "src/pages/articles/index.astro",
+          "interventionId": "study-archive-card-2026-12-11",
+          "previousSha256": "bb10cb1f2aae0899bff44e72c06ed44b819212fed8a98d96e3bd699b5508eb5d"
+        },
+        {
+          "file": "src/pages/index.astro",
+          "interventionId": "handbook-part-three-2026-11-27",
+          "previousSha256": "88ef01cbd39892f12324f9d97a181530818068a3cc38f3c9698b86ca87da7bbc"
+        },
+        {
+          "file": "src/pages/learn/four-noble-truths.astro",
+          "interventionId": "four-noble-truths-2026-12-01",
+          "previousSha256": "defd2d0805a7370d2db25b18662a7c4e5b1ae19566c63733b84141feb73a24dd"
+        },
+        {
+          "file": "src/pages/search.astro",
+          "interventionId": "november-manuscript-refined-candidate-2026-11-14",
+          "previousSha256": "8a595c68e17a0779ba1b7d7b81d204caed0b1505a21f0ed61ac635f3f0abff03"
+        },
+        {
+          "file": "src/pages/tools.astro",
+          "interventionId": "november-manuscript-refined-candidate-2026-11-14",
+          "previousSha256": "ed224c8710f9f7b1e73e37d2f09208081dc2c1ae8f32c34adb2bbd1cbf599723"
+        },
+        {
+          "file": "src/styles/global.css",
+          "interventionId": "production-transformation-2026-10-23",
+          "previousSha256": "0b9695362d25efcd13506b217484ccd5269a5a35f4dcf8fd0c69d4e064cfe33c"
+        }
+      ],
+      "measurementImpact": "Website navigation and presentation change. Begin the next comparison after confirmed deployment and finalized data."
     }
   ]
 }
