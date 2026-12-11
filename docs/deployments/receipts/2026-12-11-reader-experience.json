@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "status": "PASS_PRODUCTION_DEPLOYED_AND_VERIFIED",
+  "sha": "2380bff54a2d6164d5f12827f5f77d07b1e5e376",
+  "sourcePullRequest": 131,
+  "sourceBranch": "codex/reader-navigation-dec11",
+  "sourcePrHeadSha": "2a88b0f966be4f233b18b3c5cd05108ae1fe8626",
+  "sourcePrRunId": 48770077150,
+  "exactMainRunId": 48770984127,
+  "githubRunId": 48771037005,
+  "githubDeploymentId": 8469584125,
+  "githubSuccessStatusId": 24554699998,
+  "cloudflareDeploymentId": "5628bce2-7b0a-4012-9c9f-c1d5d1391683",
+  "cloudflareVersionId": "5ee48ad8-817a-461d-8eeb-f0cb56ac8c18",
+  "trafficPercent": 100,
+  "deployedAt": "2026-12-11T11:15:08.210377Z",
+  "builtAt": "2026-12-11T11:13:56.773Z",
+  "artifact": {
+    "fileCount": 881,
+    "aggregateSha256": "f289f5d0b2f00f5c4a509787804d42e0d7f7a248ac3b27eea373df597776c2a4"
+  },
+  "smoke": {
+    "passed": 15,
+    "failed": 0,
+    "independentRunId": 48771414513,
+    "independentPassed": 15,
+    "independentFailed": 0
+  },
+  "liveBodyParity": {
+    "checked": 387,
+    "matched": 386,
+    "statusFailures": [],
+    "htmlChecked": 380,
+    "htmlMatched": 380,
+    "exceptions": [
+      {
+        "actual": "392793712f2231d308ba20cd9c1efc59b45154799db549a5601ca5439617aa3b",
+        "path": "/robots.txt"
+      }
+    ],
+    "robotsIncludesExactSource": true,
+    "robotsEdgePrefix": true
+  },
+  "indexNow": {
+    "status": "SUBMITTED",
+    "httpStatus": 200,
+    "submitted": 2,
+    "manifestVerificationAttempts": 1,
+    "checkedAt": "2026-12-11T11:15:13.970Z",
+    "indexingGuaranteed": false,
+    "urls": [
+      {
+        "url": "https://echobuddha.com/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/articles/",
+        "kind": "updated"
+      }
+    ]
+  },
+  "searchConsole": {
+    "inspected": "https://echobuddha.com/",
+    "statusBeforeRequest": "URL is on Google; Page is indexed",
+    "recrawl": "Indexing requested"
+  },
+  "measurement": {
+    "timeZone": "America/Los_Angeles",
+    "excludedDeploymentDay": "2026-12-11",
+    "stablePostWindowStart": "2026-12-12",
+    "stablePostWindowEnd": "2027-01-08",
+    "earliestFinalReview": "2027-01-11"
+  },
+  "rollback": {
+    "previousVerifiedSha": "44764e5ac62292eef366af59aaff927e41026e05",
+    "cloudflareVersionId": "56142299-91f4-4d1a-87bc-4b90fabb8582"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "capturedAt": "2026-12-11T11:19:44.611Z",
+  "release": {
+    "builtAt": "2026-12-11T11:13:56.773Z",
+    "ref": "refs/heads/main",
+    "schemaVersion": 1,
+    "sha": "2380bff54a2d6164d5f12827f5f77d07b1e5e376"
+  },
+  "homepage": {
+    "heading": "Buddhist Wisdom for Everyday Life",
+    "beginnerAction": "Start learning",
+    "guide": "/learn/four-noble-truths/",
+    "latest": "/learn/sutta-for-daily-life/giving-with-care-an-5-148/"
+  },
+  "byteParity": {
+    "checked": 387,
+    "matched": 386,
+    "statusFailures": [],
+    "htmlChecked": 380,
+    "htmlMatched": 380,
+    "exceptions": [
+      {
+        "actual": "392793712f2231d308ba20cd9c1efc59b45154799db549a5601ca5439617aa3b",
+        "path": "/robots.txt"
+      }
+    ],
+    "robotsIncludesExactSource": true,
+    "robotsEdgePrefix": true
+  },
+  "consent": {
+    "fresh": {
+      "googleRequests": 0,
+      "open": "true",
+      "rejected": true,
+      "storedPreference": null
+    },
+    "afterRejection": {
+      "choice": false,
+      "external": 0,
+      "h": "Buddhist Wisdom for Everyday Life"
+    },
+    "affirmativeDiagnostic": {
+      "choice": true,
+      "events": [
+        {
+          "destination": "G-6QB396HNKN",
+          "event": "page_view",
+          "path": "/"
+        }
+      ],
+      "rejectedAfter": true,
+      "tagId": "G-6QB396HNKN"
+    }
+  },
+  "mobile": {
+    "menu": {
+      "closed": "false",
+      "first": "/start-here/",
+      "open": "true",
+      "overflow": 0,
+      "restored": true,
+      "width": 390
+    },
+    "search": {
+      "recovered": true,
+      "results": [
+        {
+          "empty": false,
+          "first": "/learn/buddhist-dictionary/karma/",
+          "q": "karma"
+        },
+        {
+          "empty": false,
+          "first": "/learn/buddhist-dictionary/metta/",
+          "q": "mettā"
+        },
+        {
+          "empty": false,
+          "first": "/learn/buddhist-dictionary/metta/",
+          "q": "metta"
+        },
+        {
+          "empty": false,
+          "first": "/learn/buddhist-dictionary/dhamma/",
+          "q": "dharma"
+        },
+        {
+          "empty": true,
+          "first": null,
+          "q": "zqxwvv"
+        }
+      ]
+    },
+    "timer": {
+      "label": "Resume",
+      "paused": "04:59",
+      "reset": "05:00",
+      "running": "Timer running.",
+      "stable": true
+    },
+    "daily": {
+      "full": "/daily-reflections/soften-the-inner-argument/",
+      "selected": "soften-the-inner-argument"
+    },
+    "archive": {
+      "first": "/learn/sutta-for-daily-life/giving-with-care-an-5-148/",
+      "order": "2026-12-11",
+      "title": "Before you give, ask what the gift will ask of its recipient"
+    }
+  },
+  "rendered": [
+    {
+      "brokenImages": 0,
+      "canonical": "https://echobuddha.com/learn/four-noble-truths/",
+      "lcpMs": 916,
+      "overflow": 0,
+      "path": "/learn/four-noble-truths/",
+      "primaryLinks": 65,
+      "title": "The Four Noble Truths: A Complete Study Guide"
+    },
+    {
+      "brokenImages": 0,
+      "canonical": "https://echobuddha.com/learn/eightfold-path/",
+      "lcpMs": 448,
+      "overflow": 0,
+      "path": "/learn/eightfold-path/",
+      "primaryLinks": 29,
+      "title": "The Noble Eightfold Path for Daily Life"
+    },
+    {
+      "brokenImages": 0,
+      "canonical": "https://echobuddha.com/learn/buddhist-handbook/",
+      "lcpMs": 572,
+      "overflow": 0,
+      "path": "/learn/buddhist-handbook/",
+      "primaryLinks": 24,
+      "title": "Buddhist Life & Practice Handbook"
+    },
+    {
+      "brokenImages": 0,
+      "canonical": "https://echobuddha.com/learn/buddhist-handbook/taking-refuge-triple-gem/",
+      "lcpMs": 544,
+      "overflow": 0,
+      "path": "/learn/buddhist-handbook/taking-refuge-triple-gem/",
+      "primaryLinks": 17,
+      "title": "Taking Refuge in the Triple Gem"
+    },
+    {
+      "brokenImages": 0,
+      "canonical": "https://echobuddha.com/meditation/meditation-for-beginners/",
+      "lcpMs": 356,
+      "overflow": 0,
+      "path": "/meditation/meditation-for-beginners/",
+      "primaryLinks": 16,
+      "title": "Meditation for Beginners"
+    },
+    {
+      "brokenImages": 0,
+      "canonical": "https://echobuddha.com/learn/sutta-for-daily-life/giving-with-care-an-5-148/",
+      "lcpMs": 284,
+      "overflow": 0,
+      "path": "/learn/sutta-for-daily-life/giving-with-care-an-5-148/",
+      "primaryLinks": 13,
+      "title": "Before you give, ask what the gift will ask of its recipient"
+    },
+    {
+      "brokenImages": 0,
+      "canonical": "https://echobuddha.com/editorial-policy/",
+      "lcpMs": 280,
+      "overflow": 0,
+      "path": "/editorial-policy/",
+      "primaryLinks": 12,
+      "title": "Editorial Policy"
+    },
+    {
+      "brokenImages": 0,
+      "canonical": "https://echobuddha.com/",
+      "lcpMs": 468,
+      "overflow": 0,
+      "path": "/",
+      "primaryLinks": 43,
+      "title": "Buddhist Wisdom for Everyday Life"
+    }
+  ],
+  "searchConsole": {
+    "inspected": "https://echobuddha.com/",
+    "statusBeforeRequest": "URL is on Google; Page is indexed",
+    "recrawl": "Indexing requested"
+  }
+}
