@@ -2341,14 +2341,14 @@ export const dictionaryPages: LearningPage[] = [
   {
     section: "buddhist-dictionary",
     slug: "karuna",
-    modifiedDate: "2026-11-10",
+    modifiedDate: "2026-12-11",
     title: "Karuna",
     seoTitle: "Karuna Meaning: Compassion in Buddhism",
     description:
       "A simple explanation of Karuna, Buddhist compassion, with daily-life meaning and related teachings.",
     eyebrow: "Buddhist Dictionary",
     intro:
-      "Karuṇā is a Pāli term commonly translated as compassion: care directed toward suffering and the wish for its relief.",
+      "In a Pāli discourse, karuṇā means compassion. When it appears among the four immeasurables, look for how the practitioner extends the wish for relief from suffering in every direction.",
     sections: [
       {
         heading: "Karuṇā as an Immeasurable",
@@ -2651,14 +2651,14 @@ export const dictionaryPages: LearningPage[] = [
   {
     section: "buddhist-dictionary",
     slug: "compassion",
-    modifiedDate: "2026-10-27",
+    modifiedDate: "2026-12-11",
     title: "Compassion",
     seoTitle: "Compassion Meaning in Buddhist Wisdom",
     description:
       "Learn compassion in Buddhist wisdom as clear care for suffering with boundaries, kindness, and wise action.",
     eyebrow: "Buddhist Dictionary",
     intro:
-      "Compassion is the caring response to suffering. In Buddhist wisdom, it is warm, clear, and practical.",
+      "Compassion begins with noticing suffering and wishing for relief. In daily life, the next question is what help the person wants and what you can responsibly offer.",
     sections: [
       {
         heading: "Simple Meaning",
@@ -2677,7 +2677,7 @@ export const dictionaryPages: LearningPage[] = [
       {
         heading: "Related Teaching",
         paragraphs: [
-          "Karuṇā is the Pāli term treated in the companion <a href='/learn/buddhist-dictionary/karuna/'>Karuna entry</a>. This page uses the English word to help readers recognize caring responses in ordinary situations. The source on goodwill supports the wider ethical setting; AN 4.125 directly includes compassion as a cultivated quality."
+          "Karuṇā is the Pāli term treated in the companion <a href='/learn/buddhist-dictionary/karuna/'>Karuṇā entry</a>. This page uses the English word to help readers recognize caring responses in ordinary situations. The source on goodwill supports the wider ethical setting; AN 4.125 directly includes compassion as a cultivated quality."
         ]
       }
     ],

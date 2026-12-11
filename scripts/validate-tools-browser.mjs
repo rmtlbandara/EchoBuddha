@@ -108,8 +108,8 @@ try {
       await page.locator("#header-search-input").press("Escape");
       assert.equal(await open.evaluate(node => document.activeElement === node), true, "Overlay restores focus");
       const revisedRoutes = [
-        ["/learn/buddhist-dictionary/karuna/", "2026-11-10"],
-        ["/learn/buddhist-dictionary/compassion/", "2026-10-27"],
+        ["/learn/buddhist-dictionary/karuna/", "2026-12-11"],
+        ["/learn/buddhist-dictionary/compassion/", "2026-12-11"],
         ["/learn/buddhist-dictionary/sati/", "2026-11-14"],
         ["/learn/buddhism-101/what-is-mindfulness/", "2026-10-27"],
         ["/meditation/5-minute-meditation-practice/", "2026-11-14"],

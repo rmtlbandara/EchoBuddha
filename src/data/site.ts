@@ -2133,10 +2133,9 @@ export function getQuoteStory(quote: Quote) {
     throw new Error(`Missing quote-specific editorial application: ${quote.text}`);
   }
   const frame = storyFrames[quote.theme];
-  const titleStart = quote.text.split(" ").slice(0, 5).join(" ");
   return {
     slug: getQuoteSlug(quote),
-    title: `Original ${quote.theme} Reflection: ${titleStart}...`,
+    title: application.title,
     description: `An original Echo Buddha reflection on ${quote.theme.toLowerCase()} practice through the quote "${quote.text}"`,
     articleCategory: frame.articleCategory,
     intro: application.interpretation,
@@ -2517,6 +2516,7 @@ export const articles: Article[] = [
         heading: "One Word Can Do Several Jobs",
         paragraphs: [
           "When English writing says \"the Dhamma\" or \"the Dharma,\" it often means the Buddha's teaching and the path of practice. In other contexts, dhamma or dharma can indicate a quality, principle, mental object, or phenomenon. Outside Buddhism, Sanskrit dharma also appears in other Indian traditions with additional ethical, social, and philosophical meanings.",
+          "Try reading verses 277–279 of the <a href='https://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.20.than.html'>Dhammapada in Ṭhānissaro Bhikkhu’s translation</a>. The first two verses describe conditioned things. In the third, the Pāli changes from <i>saṅkhārā</i> to <i>dhammā</i> as the verse turns to not-self. Reading that plural as a name for Buddhist teachings would miss the change in scope. The surrounding verses help you decide which sense fits.",
           "This is why a one-word substitution such as \"religion\" or \"truth\" can mislead. Read the sentence around the term. Ask whether it is naming the teaching, a practice principle, or phenomena being analyzed. For the full lookup entry and related meanings, use the <a href=\"/learn/buddhist-dictionary/dhamma/\">Dhamma dictionary page</a>."
         ]
       },
@@ -5024,8 +5024,8 @@ export const articles: Article[] = [
       {
         heading: "The Four Filters of Right Speech",
         paragraphs: [
-          "The visual below is a practical decision guide. Before speaking, ask four quiet questions: Is it true? Is it kind? Is it useful? Is it the right time? If you are unsure whether a claim is true or speaking would be beneficial, pause to check rather than treating the filters as points that can compensate for one another. Kindness concerns the intention and manner of speaking; a necessary truth may still be unwelcome.",
-          "The filters are especially helpful when emotion is strong. If a sentence is true but meant to wound, it may need a different tone. If it is kind but not honest, it may create confusion later. If it is useful but badly timed, silence may serve better for now."
+          "Echo Buddha uses this visual to apply the teachings in SN 45.8 and MN 58 to an everyday choice. Before speaking, ask four quiet questions: Is it true? Is it kind? Is it useful? Is it the right time? If you are unsure whether a claim is true or speaking would be beneficial, pause to check rather than treating the filters as points that can compensate for one another. Kindness concerns the intention and manner of speaking; a necessary truth may still be unwelcome.",
+          "Suppose a handrail has come loose. Warn the next person who reaches for it and tell the caretaker which fastening moved. A message naming the last person to use the stairs adds an accusation you cannot verify. Here timely speech means speaking up at once, with care about what you actually saw."
         ],
         visual: articleVisuals.rightSpeech
       },
@@ -8524,7 +8524,7 @@ export const articleSeoDetails: Record<string, ArticleSeoDetails> = {
     ]
   },
   "dhamma-vs-dharma": {
-    reviewedDate: "2026-09-27",
+    reviewedDate: "2026-12-10",
     takeaways: [
       "Dhamma is usually the Pali form and Dharma is usually the Sanskrit form.",
       "The broader dictionary entry explains Dhamma's meanings; this article focuses on spelling and context.",
@@ -9313,7 +9313,7 @@ export const articleSeoDetails: Record<string, ArticleSeoDetails> = {
     ]
   },
   "right-speech-buddhism": {
-    reviewedDate: "2026-11-05",
+    reviewedDate: "2026-12-10",
     takeaways: [
       "Right Speech is a Buddhist practice of honest, kind, useful, and timely communication.",
       "The practice avoids lying, divisive speech, harsh speech, and careless speech.",
@@ -10881,8 +10881,8 @@ export function getArticleSeoDetails(slug: string) {
   const intentDetails = phase1IntentSeoDetails[slug];
   if (intentDetails) return hasNovemberArticleEdit(slug) ? { ...intentDetails, reviewedDate: "2026-11-14" } : intentDetails;
   const details = sixNewArticleSeoDetails[slug] ?? week3ArticleSeoDetails[slug] ?? week2ArticleSeoDetails[slug] ?? articleSeoDetails[slug];
-  if (hasNovemberArticleEdit(slug) && details) return { ...details, reviewedDate: "2026-11-14" };
-  return contentRecoveryEdits[slug] && details ? { ...details, reviewedDate: "2026-10-30" } : details;
+  if (hasNovemberArticleEdit(slug) && details && details.reviewedDate < "2026-11-14") return { ...details, reviewedDate: "2026-11-14" };
+  return contentRecoveryEdits[slug] && details && details.reviewedDate < "2026-10-30" ? { ...details, reviewedDate: "2026-10-30" } : details;
 }
 
 export function getArticleWordCount(article: Article) {

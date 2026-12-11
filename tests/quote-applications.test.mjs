@@ -17,7 +17,7 @@ test("quote collections offer relevant, maintained reading paths", () => {
 test("every concise quote permalink has its own explicit editorial application", () => {
   const concise = quotes.filter(quote => !quote.story);
   assert.deepEqual(Object.keys(QUOTE_APPLICATIONS).sort(), concise.map(quote => quote.text).sort(), "Missing or stale applications must be corrected, not replaced with generated snippets");
-  for (const field of ["interpretation", "application", "question"]) {
+  for (const field of ["title", "interpretation", "application", "question"]) {
     const seen = new Set();
     for (const quote of concise) {
       const text = QUOTE_APPLICATIONS[quote.text][field].trim();
@@ -42,11 +42,27 @@ test("the built quote pages render the reviewed copy and preserve exclusion and 
       assert.ok(html.includes("imagined example, not a historical Buddhist account"));
     } else {
       for (const text of Object.values(QUOTE_APPLICATIONS[quote.text])) assert.ok(decode(html).includes(text), `${route}: reviewed copy missing`);
-      const expectedDate = quote.updatedDate ?? "2026-10-30";
+      assert.equal(story.title, QUOTE_APPLICATIONS[quote.text].title);
+      assert.doesNotMatch(story.title, /(?:\.{3}|…)$/, "A standalone title must be complete");
+      assert.equal(decode(html.match(/<h1[^>]*>(.*?)<\/h1>/s)[1]), story.title);
+      const expectedDate = [quote.updatedDate ?? "", "2026-12-10"].sort().at(-1);
       assert.ok(html.includes(`datetime="${expectedDate}"`));
       const schemas = [...html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1])).flat();
       assert.ok(schemas.some(s => s["@type"] === "WebPage" && s.dateModified === expectedDate));
       assert.deepEqual(story.sections, [], "Concise permalinks cannot generate fictional filler");
     }
+  }
+});
+
+test("concise story headings remain discoverable under both the original quote and the editorial title", () => {
+  const entries = JSON.parse(fs.readFileSync("dist/search-index.json", "utf8"));
+  const byRoute = new Map(entries.map(entry => [entry.url, entry]));
+  for (const quote of quotes.filter(quote => !quote.story)) {
+    const story = getQuoteStory(quote);
+    const route = `/quotes/${getQuoteCategory(quote.theme).slug}/${story.slug}/`;
+    const entry = byRoute.get(route);
+    assert.ok(entry, route);
+    assert.equal(entry.title, quote.text);
+    assert.ok(entry.content.includes(story.title), route);
   }
 });

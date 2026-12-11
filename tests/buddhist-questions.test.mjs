@@ -15,7 +15,9 @@ const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
 const escapeRegex = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const questionRoutes = buddhistQuestions.map(getBuddhistQuestionPath);
 const releaseDates = ["2026-09-02", "2026-09-02", "2026-09-14", "2026-09-14", "2026-09-20", "2026-09-24", "2026-09-28", "2026-11-01", "2026-11-01", "2026-11-18", "2026-11-18", "2026-11-18"];
-const modifiedDates = releaseDates.map((date, index) => index === 1 ? "2026-11-11" : date);
+const modifiedDates = [...releaseDates];
+modifiedDates[1] = "2026-11-11";
+modifiedDates[5] = "2026-12-10";
 
 test("controlled Buddhist question collection contains exactly twelve complete, unique records", () => {
   assert.equal(buddhistQuestions.length, 12);
@@ -195,7 +197,9 @@ test("all twelve question pages resolve with truthful dates, canonical Article m
     assert.match(html, new RegExp(`<time datetime="${releaseDates[index]}"[^>]*>${formatPublicationDate(releaseDates[index])}</time>`));
     assert.match(html, new RegExp(escapeRegex(getBuddhistQuestionReadTime(buddhistQuestions[index]))));
     assert.doesNotMatch(html, /Prepared by/);
-    if (index === 1) assert.match(html, /Updated <time datetime="2026-11-11"[^>]*>November 11, 2026<\/time>/);
+    if (modifiedDates[index] !== releaseDates[index]) {
+      assert.ok(html.includes(`Updated <time datetime="${modifiedDates[index]}"`));
+    }
     else assert.doesNotMatch(html, />Updated <time/);
     assert.doesNotMatch(html, /"@type":"FAQPage"/);
     assert.match(html, /rel="author"[^>]*>Echo Buddha Editorial/);

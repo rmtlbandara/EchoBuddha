@@ -8,7 +8,7 @@ const root = process.cwd();
 const port = process.env.Q34_AUDIT_PORT || "4323";
 const baseUrl = process.env.Q34_AUDIT_BASE_URL || `http://127.0.0.1:${port}`;
 const chromePath = process.env.CHROME_EXECUTABLE_PATH || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
-const output = path.join(root, "docs/audits/buddhist-questions-q3-q4-2026-09-14/BROWSER_VALIDATION.json");
+const output = path.resolve(process.env.AUDIT_OUT_DIR || ".artifacts/buddhist-questions-q3-q4", "BROWSER_VALIDATION.json");
 const consentKey = "echo_buddha_privacy_consent";
 const consentVersion = "2026-08-13";
 const routes = [
@@ -25,7 +25,7 @@ const viewports = [
 ];
 const expectedNavigation = {
   [routes[0]]: [routes[4], routes[1]],
-  [routes[1]]: [routes[0]],
+  [routes[1]]: [routes[0], "/learn/questions-about-buddhism/why-bodhi-tree-planted-at-jetavana/"],
   [routes[3]]: [routes[4]],
   [routes[4]]: [routes[3], routes[0]]
 };
@@ -104,7 +104,7 @@ try {
           && pageFacts.replacementCharacters === 0
           && headingSkips.length === 0
           && seriousViolations.length === 0
-          && (route !== routes[2] || pageFacts.cardCount === 4)
+          && (route !== routes[2] || pageFacts.cardCount === 12)
           && (route === routes[2] || JSON.stringify(pageFacts.navigationLinks) === JSON.stringify(expectedLinks));
         results.push({
           route,
@@ -133,6 +133,7 @@ try {
     pass: results.every((result) => result.pass),
     results
   };
+  fs.mkdirSync(path.dirname(output), { recursive: true });
   fs.writeFileSync(output, `${JSON.stringify(report, null, 2)}\n`);
   if (!report.pass) throw new Error(`Q3/Q4 browser validation failed; inspect ${path.relative(root, output)}`);
   console.log(`Q3/Q4 browser validation passed: ${results.length} route/viewport combinations, zero critical or serious accessibility violations.`);

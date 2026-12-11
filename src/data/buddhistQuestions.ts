@@ -704,7 +704,7 @@ export const buddhistQuestions: BuddhistQuestion[] = [
       "Does appaṭimo mean Buddha images are invalid? Explore AN 1.174, Theravāda commentary, the limits of exact likeness, and how Buddha images function as representations.",
     eyebrow: "Question 6",
     publishedDate: "2026-09-24",
-    modifiedDate: "2026-09-24",
+    modifiedDate: "2026-12-10",
     intro:
       "The word appaṭimo describes the Buddha as without a true counterpart or equal. That does not require a Buddha image to be an exact physical replica in order to function as a representation.",
     takeaway:
@@ -788,10 +788,10 @@ export const buddhistQuestions: BuddhistQuestion[] = [
         note: "Supports the early textual context: appaṭimo occurs within a sequence praising the Tathāgata as unique, peerless, incomparable, matchless, and unequalled. The discourse is not used as though it discusses or prohibits Buddha statues."
       },
       {
-        label: "Ekapuggalavaggavaṇṇanā — Theravāda.vn",
-        href: "https://theravada.vn/13-ekapuggalavaggavannana-2/",
+        label: "Ekapuggalavaggavaṇṇanā, §174 — Chaṭṭha Saṅgāyana edition",
+        href: "https://tipitaka.org/romn/cscd/s0401a.att13.xml",
         sourceType: "Theravāda commentary",
-        note: "Provides the later commentarial explanation that no bodily counterpart is truly like the Tathāgata and that human-made images, including gold and silver ones, cannot reproduce his bodily form exactly. It is not presented as an image ban."
+        note: "In the paragraph beginning Asahāyoti after the number 174, find Appaṭimoti. This gloss gives the later commentarial explanation that no bodily counterpart is truly like the Tathāgata and that human-made images, including gold and silver ones, cannot reproduce his bodily form exactly. It is not presented as an image ban."
       },
       {
         label: "Buddhism and Buddhist Art — The Metropolitan Museum of Art",

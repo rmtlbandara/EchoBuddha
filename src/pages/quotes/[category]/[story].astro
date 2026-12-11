@@ -35,7 +35,7 @@ const canonicalPath = `/quotes/${category.slug}/${story.slug}/`;
 const quoteUrl = `${SITE.url}${canonicalPath}`;
 const isIndexable = isQuoteStoryIndexable(quote);
 const hasAuthoredReflection = Boolean(quote.story);
-const modifiedDate = quote.story?.updatedDate ?? quote.updatedDate ?? (!hasAuthoredReflection ? "2026-10-30" : undefined);
+const modifiedDate = [quote.story?.updatedDate, quote.updatedDate, hasAuthoredReflection ? undefined : "2026-12-10"].filter((date): date is string => Boolean(date)).sort().at(-1);
 const modifiedLabel = modifiedDate ? new Intl.DateTimeFormat("en", { timeZone: "UTC", year: "numeric", month: "long", day: "numeric" }).format(new Date(`${modifiedDate}T12:00:00Z`)) : undefined;
 const relatedQuotes = quotes.filter((item) => item.theme === quote.theme && item.text !== quote.text).slice(0, 3);
 const relatedArticles = getArticlesForQuoteTheme(quote.theme).slice(0, 2);
