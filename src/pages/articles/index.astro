@@ -6,7 +6,6 @@ import { SITE, articleCategories, fullArticles } from "../../data/site";
 import { PUBLISHER_SCHEMA } from "../../data/editorialGovernance";
 
 import { suttaPages } from "../../data/learn";
-import { getShareImage } from "../../data/brand";
 
 const studies = suttaPages.filter(page => page.publishedDate).map(page => ({
   page, title: page.title, date: page.publishedDate, href: `/learn/${page.section}/${page.slug}/`,
@@ -19,7 +18,6 @@ const listing = [
   })),
   ...studies
 ].sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));
-const studyImage = getShareImage("/learn/");
 
 const title = "Articles and Blog";
 const description = "Browse Echo Buddha articles on mindfulness, meditation, compassion, patience, and Buddhist-inspired daily reflection.";
@@ -112,17 +110,7 @@ const jsonLd = [
         <div class="grid grid--2">
           {listing.map(item => (
             <div data-filter-item data-filter-text={item.filterText}>
-              {"article" in item ? <ArticleCard article={item.article} /> : (
-                <article class="article-card surface study-card">
-                  <img src={studyImage.path} width={studyImage.width} height={studyImage.height} alt={studyImage.alt} loading="lazy" />
-                  <div class="study-card-body">
-                    <p class="eyebrow"><a href="/learn/sutta-for-daily-life/">Sutta for Daily Life</a></p>
-                    <h3><a href={item.href}>{item.title}</a></h3>
-                    <p>{item.page.description}</p>
-                    <time datetime={item.date}>{new Date(item.date + "T12:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}</time>
-                  </div>
-                </article>
-              )}
+              {"article" in item ? <ArticleCard article={item.article} /> : <ArticleCard study={item.page} />}
             </div>
           ))}
         </div>
@@ -300,10 +288,4 @@ const jsonLd = [
       grid-template-columns: minmax(0, 1fr) auto;
     }
   }
-</style>
-
-<style>
-  .study-card { overflow: hidden; }
-  .study-card img { display: block; width: 100%; height: auto; }
-  .study-card-body { padding: 1.25rem; }
 </style>
