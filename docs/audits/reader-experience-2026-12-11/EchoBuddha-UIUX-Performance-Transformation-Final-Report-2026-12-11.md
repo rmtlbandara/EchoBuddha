@@ -2,7 +2,7 @@
 
 ## Release decision
 
-This report covers the release candidate and its comparison with production commit `44764e5ac62292eef366af59aaff927e41026e05`. The version and traffic receipt for the subsequent deployment belongs in the release handover after GitHub validates the merge and Cloudflare assigns traffic.
+**PASS_PRODUCTION_DEPLOYED_AND_VERIFIED.** Cloudflare assigned 100% of traffic to version `5ee48ad8-817a-461d-8eeb-f0cb56ac8c18` at 11:15:08 UTC on December 11. Both GitHub checks passed on the reviewed head and on merged main. The production SHA is `2380bff54a2d6164d5f12827f5f77d07b1e5e376`. The public site returned the expected SHA and all 380 HTML bodies matched the approved artifact. [PR #131](https://github.com/rmtlbandara/EchoBuddha/pull/131) · [Deployment](https://github.com/rmtlbandara/EchoBuddha/actions/runs/48771037005) · [Release receipt](../../deployments/receipts/2026-12-11-reader-experience.json)
 
 The reader can begin a first lesson, try beginner meditation, or enter the six-lesson Four Noble Truths guide from the opening screen. The archive and homepage draw from the same dated collection, including published sutta studies. Search handles an unavailable index and a new query during loading. The meditation timer measures elapsed time across delayed callbacks. Shared reading and navigation changes apply to the full publication.
 
@@ -76,7 +76,17 @@ The candidate had 25,340 valid internal references, including 831 fragments, and
 
 Earlier tests run while the preview directory was rebuilding saw an image decode failure and missing routes. The full browser suite passed against the stationary candidate build. An early no-script journey selected a hidden error-state link. The corrected journey follows the visible directory entry to the dictionary and passed. Full template contact sheets and homepage captures are in the evidence directory. Mobile screenshots use browser viewports. [Desktop templates before](evidence/before-templates-desktop.jpg) · [After](evidence/after-templates-desktop.jpg) · [Mobile templates before](evidence/before-templates-mobile.jpg) · [After](evidence/after-templates-mobile.jpg) · [Full desktop homepage](evidence/after-full-desktop.jpg) · [Full mobile homepage](evidence/after-full-mobile.jpg) · [Open mobile navigation](evidence/after-menu.jpg)
 
-| Status field | Candidate evidence |
+## Independent production verification
+
+The deployment smoke gate passed 15 checks. A separate production-monitor workflow resolved the new deployment and also passed all 15 checks. The browser checked 387 public responses and observed the expected status on every one. All 380 HTML bodies matched the immutable artifact, including the 404 response. Of the seven additional resources, six had identical bytes. Cloudflare prepended its documented managed crawler policy to robots.txt. The response retained the complete repository policy, crawler permissions and sitemap declaration. [Main CI](https://github.com/rmtlbandara/EchoBuddha/actions/runs/48770984127) · [Independent smoke](https://github.com/rmtlbandara/EchoBuddha/actions/runs/48771414513)
+
+At a 390 CSS-pixel viewport, the live menu opened, Escape closed it and focus returned to its trigger. Four spelling checks returned the intended dictionary entries. An empty search recovered. The timer paused, held the reading, resumed and reset to five minutes. The archive and homepage agreed on the latest study. The daily selection linked to its matching permalink. Eight rendered routes had no horizontal overflow or broken eager images. Their recorded paint samples describe this browser session. [Browser evidence](evidence/production-browser.json) · [Live desktop](evidence/live-desktop.jpg) · [Live mobile](evidence/live-mobile.jpg)
+
+A first diagnostic load in the browser profile made Analytics requests before the test established the stored preference. A repeat visit with the site-specific preference cleared showed the consent prompt and zero Google requests. Reloading after rejection also made zero Google requests. After explicit acceptance, one diagnostic page view reached the configured GA4 collection endpoint for the homepage. The test ended with rejection restored. Exclude this visit from organic measurement.
+
+IndexNow accepted the two reviewed URLs, the homepage and article archive, with HTTP 200. Google Search Console showed the homepage as indexed and accepted one homepage recrawl request. It added the URL to its priority queue. Search-engine processing, the AdSense review and comparable field metrics remain external. Exclude December 11 from the new measurement window. The next 28 full Pacific days are December 12 through January 8, with finalized data to be checked from January 11.
+
+| Status field | Verified release status |
 | --- | --- |
 | PROJECT_CONTEXT_REVIEW_STATUS | Local intelligence and production receipts reviewed. Named hosted ChatGPT project unavailable in the connected project list. |
 | HOMEPAGE_TRANSFORMATION_STATUS | Implemented and rendered on mobile, tablet, laptop and desktop. |
@@ -91,16 +101,16 @@ Earlier tests run while the preview directory was rebuilding saw an image decode
 | PERFORMANCE_STATUS | Paired lab results in performance.md. Field data unavailable. |
 | SEO_INTEGRITY_STATUS | Sitemap and search-index bytes identical. Canonical, robots and H1 counts preserved. |
 | CONTENT_INTEGRITY_STATUS | Full built route set preserved. December 11 study verified first in the generated list. |
-| GA4_STATUS | Property report observed. Local consent and collection-request behavior verified. Post-release measurement window pending. |
-| GOOGLE_SEARCH_CONSOLE_STATUS | Sitemap successful. 181 discovered pages reported by Google. Insufficient field data. |
-| BING_STATUS | Apex property and sitemap listed. Discovery and indexing decisions remain external. |
+| GA4_STATUS | Intended collection endpoint and opt-in page view observed in production. Comparable post-release outcomes are pending. |
+| GOOGLE_SEARCH_CONSOLE_STATUS | Sitemap successful. Homepage indexed and recrawl accepted. Insufficient field data. |
+| BING_STATUS | Apex property and sitemap observed. IndexNow accepted two URLs. Subsequent indexing remains external. |
 | ADSENSE_STATUS | Getting ready. Earlier review request recorded. |
 | SECURITY_STATUS | Existing headers preserved. Dependency gate passed. |
-| AUTOMATED_TEST_STATUS | Deterministic release and browser gates passed locally. |
+| AUTOMATED_TEST_STATUS | Deterministic release and browser gates passed locally, on the reviewed PR and on merged main. |
 | CHROME_VERIFICATION_STATUS | Installed Chrome used for rendered, keyboard, accessibility, enlarged-type and timer journeys. |
-| GITHUB_CI_STATUS | See release handover for current-head checks. |
-| PRODUCTION_DEPLOYMENT_STATUS | Candidate prepared for the manual exact-main workflow. |
-| PRODUCTION_VERIFICATION_STATUS | Prior release verified. Record the new public identity and smoke results after rollout. |
+| GITHUB_CI_STATUS | Both checks passed on the exact PR head and merged main. |
+| PRODUCTION_DEPLOYMENT_STATUS | Verified at 100% traffic on the merged release SHA. |
+| PRODUCTION_VERIFICATION_STATUS | All 380 HTML bodies matched and both smoke gates passed. |
 | DOCUMENTATION_STATUS | Report, regression tests, baseline and dated evidence recorded. |
-| OWNER_ACTION_REQUIRED | NONE for the candidate. |
-| OVERALL_VERDICT | Candidate passed local release gates. Production verdict pending. |
+| OWNER_ACTION_REQUIRED | NONE. |
+| OVERALL_VERDICT | PASS_PRODUCTION_DEPLOYED_AND_VERIFIED. |

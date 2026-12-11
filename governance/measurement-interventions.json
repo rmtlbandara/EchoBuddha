@@ -2453,6 +2453,39 @@
         }
       ],
       "measurementImpact": "Website navigation and presentation change. Begin the next comparison after confirmed deployment and finalized data."
+    },
+    {
+      "id": "reader-experience-production-receipt-2026-12-11",
+      "status": "DEPLOYED",
+      "authorizedBy": "Echo Buddha owner, December 11 UI/UX production delivery and release documentation brief",
+      "authorizedOn": "2026-12-11",
+      "baselineSha": "2380bff54a2d6164d5f12827f5f77d07b1e5e376",
+      "baselineEvidence": "docs/deployments/receipts/2026-12-11-reader-experience.json",
+      "baselineEvidenceSha256": "47a3acf89eb42b3650095d15554029e3acb82bdfbb35121eadaf3fd74723d68f",
+      "publicRouteRemovals": 0,
+      "indexStateChanges": 0,
+      "ownerChanges": 0,
+      "canonicalChanges": 0,
+      "scope": "Record verified production delivery of the reader experience release and start the next measurement window.",
+      "affectedRoutes": [
+        "/",
+        "/articles/",
+        "/learn/four-noble-truths/",
+        "/tools/",
+        "/search/"
+      ],
+      "approvedApplicationFiles": {},
+      "productionSha": "2380bff54a2d6164d5f12827f5f77d07b1e5e376",
+      "productionDeployedAt": "2026-12-11T11:15:08.210377Z",
+      "latestVerifiedProduction": {
+        "workflowRunId": 48771037005,
+        "cloudflareDeploymentId": "5628bce2-7b0a-4012-9c9f-c1d5d1391683",
+        "cloudflareVersionId": "5ee48ad8-817a-461d-8eeb-f0cb56ac8c18",
+        "smokePassed": 15,
+        "independentSmokePassed": 15,
+        "manifestFiles": 881,
+        "indexNowSubmitted": 2
+      }
     }
   ]
 }
