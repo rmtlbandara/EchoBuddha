@@ -1,0 +1,62 @@
+[
+  {
+    "file": "og-default.svg",
+    "same": true,
+    "bytes": 1655,
+    "sha256": "b396a80ef88a870104b081f69839f9d0fedd71084dafb87233287b18dbfa3184"
+  },
+  {
+    "file": "images/hero-buddha-source.svg",
+    "same": true,
+    "bytes": 3959,
+    "sha256": "30ea0b6188efb9be64f31fed86c3a7b08faed9adb30ff1366a92732c00f814b4"
+  },
+  {
+    "file": "images/publisher-logo.svg",
+    "same": true,
+    "bytes": 541,
+    "sha256": "a500da86fb453fc877819c0ac20ae4145f487684b00fab7f23f45ba8c2a53912"
+  },
+  {
+    "file": "images/articles/appreciative-joy-when-comparison-hurts.svg",
+    "same": true,
+    "bytes": 1572,
+    "sha256": "7089ceef9b5ffc4f2868781412ae343d79f2edd2b251bec11192578cfc4eed4a"
+  },
+  {
+    "file": "images/articles/buddhist-gratitude-practice.svg",
+    "same": true,
+    "bytes": 1133,
+    "sha256": "165d520fb1df5661e9d9befba5520c129180c50d403733cd3ae835d7eae076f3"
+  },
+  {
+    "file": "images/articles/equanimity-in-buddhism.svg",
+    "same": true,
+    "bytes": 1249,
+    "sha256": "6cc820dcdc37f2c424311fa1b05c82bfe6911d8c0d050c67b208cbcc008285e7"
+  },
+  {
+    "file": "images/articles/five-precepts-in-daily-life.svg",
+    "same": true,
+    "bytes": 1354,
+    "sha256": "70e4cf491c9f546c440b0a3c771ca2a2048419e94265f461c9602772f5713cbb"
+  },
+  {
+    "file": "images/articles/right-livelihood-modern-life.svg",
+    "same": true,
+    "bytes": 1165,
+    "sha256": "98bacfacb8e50517ae2322f18e47551d8d6ec0ef8c218da8905651d0d5a0850e"
+  },
+  {
+    "file": "images/articles/three-poisons-buddhism-explained.svg",
+    "same": true,
+    "bytes": 1572,
+    "sha256": "a3819670168978d51c88f6bbac6d7f05a0ff8af1930e8776f1ffe693995f6518"
+  },
+  {
+    "file": "images/articles/what-is-sangha-buddhist-community.svg",
+    "same": true,
+    "bytes": 1182,
+    "sha256": "44c524a7d9796d3e2c7e59d9e36f7b40f41b51bf4cf8c9367e469e0b8e7d37fe"
+  }
+]

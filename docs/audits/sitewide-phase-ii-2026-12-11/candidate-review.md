@@ -1,6 +1,6 @@
 # Echo Buddha Phase II candidate review
 
-The audit covered 380 generated HTML responses, including the custom 404, across 47 page templates and content variations. Two received dedicated redesigns, four substantial refinements and fifteen targeted improvements. The other twenty-six retained their existing presentation after review. The homepage belongs to the retained group. [Template dispositions and visual evidence](template-matrix.md)
+The audit covered 380 generated HTML responses, including the custom 404, across 47 page templates and content variations. Two received dedicated redesigns, four substantial refinements and fifteen targeted improvements. The other twenty-six retained their existing presentation after review. The homepage belongs to the retained group. Comparing the main content of all 380 pages found 108 with reader-facing layout or navigation changes and another 34 with a newly addressable sources heading. Those 34 retained their existing visual layout. [Main-body comparison](evidence/main-body-diff.json) [Template dispositions and visual evidence](template-matrix.md)
 
 ## Baseline and editorial integrity
 
@@ -39,6 +39,8 @@ The context review used the December 11 receipt and final report, production wor
 ## Candidate verification
 
 The deterministic gate passed 149 tests. The extended journeys passed 42 engine/scenario combinations alongside 18 reader journeys in installed Chrome. The Handbook suite covered 40 combinations, question validation covered 52 and the guide suite exercised eight guides at three sizes on three engines. All 47 template representatives passed thirteen viewport widths, doubled text at 320px, landscape, text spacing and WCAG-tagged axe checks. The all-route sweep found no horizontal overflow, page error or unexpected response. [Reading QA](evidence/reading-qa.json) · [Handbook](evidence/handbook-browser-results.json) · [Questions](evidence/buddhist-questions-browser-validation.json) · [Guides](evidence/guide-browsers.json) · [Tools](evidence/tools-browser.json)
+
+The paired performance study completed 180 cold samples. All fifteen routes had median performance of 100 on both mobile and desktop. The homepage transferred 124.1 KiB on mobile, the Right Speech article 84.8 KiB and the Four Noble Truths guide 60.5 KiB. [Performance results and budgets](performance.md)
 
 Keyboard and accessibility-tree checks covered navigation, consent, dialogs, headings and form labels. Native VoiceOver and real-phone coverage remain evidence limitations. Safari WebDriver requires the owner’s disabled remote-automation setting. The Mac’s USB inventory exposed no physical phone. [Accessibility scope](accessibility.md)
 
