@@ -1,0 +1,35 @@
+{
+  "baselineSha": "4bda5d64246c1ba7a2135abb1ebdb6d10efba97f",
+  "baselineProductionSha": "9aff983e747a53c75669cd0c4b2abe0c3ab23246",
+  "historicalInterventions": [
+    {
+      "id": "website-logo-2026-11-03",
+      "sha256": "0059cd02cc11471d5608ce2d00d47fca494d23ea8f1a89683512f29f9c5b50da"
+    },
+    {
+      "id": "buddhist-questions-q10-q12-2026-11-18",
+      "sha256": "6cb210d71c3a3c219294c1dff5fb50df2b136ad4605ab55199186fdac6458886"
+    },
+    {
+      "id": "handbook-part-three-2026-11-27",
+      "sha256": "704e993d6d865b4f7007e48fc272fe5091786ee8538b836daebcee22e47acc11"
+    },
+    {
+      "id": "november-manuscript-refined-candidate-2026-11-14",
+      "sha256": "f133032a82eb107c9650011b4b4dbbe492e97746d67809dacee861a64fd88585"
+    },
+    {
+      "id": "november-manuscript-final-fragment-fix-2026-11-14",
+      "sha256": "0ae1901eb695141c7017d65715d4a4c3b04e0cf5aa395d0c2fa278bede44e724"
+    }
+  ],
+  "sourceHashes": {
+    "src/components/Header.astro": "5fa7d6d863f6c2d1398586e4f1f2083503d7fbe046540ab994d75ce3335fdf92",
+    "src/data/buddhistQuestions.ts": "864bbf7be7f7f717212527f63f9998ff398b1bcdbf38f031aa6b4fd964c11498",
+    "src/data/learn.ts": "ac44b6d1a00be5d6711b2a2a48d3105601f7eb87b9f36b5089c199e181a994e4",
+    "src/data/quoteApplications.ts": "c4b7f288937f12bb1360dc79e3da9d3904eb36b7181f2a12bae5d4dbc21903a1",
+    "src/data/site.ts": "627268b9014a9f67d8789fdb5e2fb71b11213a15123ab605d80f0efb47f53f56",
+    "src/pages/articles/[slug].astro": "3f5ed09dca8660f7a8f0677d6a360d16238e928eaec0f3fcf7d68470a48cb825",
+    "src/pages/quotes/[category]/[story].astro": "70cf629afe316eb01ec816b1568404357f40f97fda5e5d9f62715ec2772e1af5"
+  }
+}

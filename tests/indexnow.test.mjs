@@ -6,7 +6,7 @@ import test from "node:test";
 import YAML from "yaml";
 import {
   ORIGIN, KEY, KEY_PATH, MANIFEST_PATH, ENDPOINT,
-  buildManifest, createPlan, preparePlan, sitemapUrls, submitPlan
+  buildManifest, createPlan, preparePlan, scopePlan, sitemapUrls, submitPlan
 } from "../scripts/indexnow.mjs";
 
 const home = `${ORIGIN}/`;
@@ -161,10 +161,22 @@ test("no-change plans perform no requests; endpoint failures are reported", asyn
   }
 });
 
+test("reviewed scope preserves the complete target and submits only approved changes", () => {
+  const target = manifest([[home], [article]]);
+  const plan = createPlan(target, null);
+  assert.deepEqual(scopePlan(plan, "").changes, []);
+  const scoped = scopePlan(plan, article);
+  assert.equal(scoped.target, target);
+  assert.deepEqual(scoped.changes, [{ url: article, kind: "added" }]);
+  assert.throws(() => scopePlan(plan, ORIGIN + "/other/"), /absent/);
+  assert.throws(() => scopePlan(plan, "https://example.org/"));
+});
+
 test("workflow plans before deploy and submits only after production smoke", () => {
   const workflow = YAML.parse(fs.readFileSync(".github/workflows/deploy-production.yml", "utf8"));
   const steps = workflow.jobs["deploy-production"].steps;
   const index = (pattern) => steps.findIndex((step) => pattern.test(step.run || ""));
+  assert.equal(steps[index(/indexnow.mjs plan/)].env.INDEXNOW_REVIEWED_URLS, "${{ inputs.indexnow_urls }}");
   assert.ok(index(/indexnow.mjs plan/) < index(/wrangler deploy/));
   assert.ok(index(/indexnow.mjs submit/) > index(/audit:production-smoke/));
   assert.equal(steps[index(/indexnow.mjs submit/)].if, undefined);

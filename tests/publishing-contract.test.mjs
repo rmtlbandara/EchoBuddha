@@ -19,12 +19,12 @@ test("representative source-led article reaches sitemap, search, schema and Inde
 
 test("substantively revised learning pages expose their actual modification dates", () => {
   const datedRoutes = {
-    "learn/buddhist-dictionary/compassion": "2026-10-27",
+    "learn/buddhist-dictionary/compassion": "2026-12-11",
     "learn/buddhist-dictionary/sati": "2026-11-14",
     "learn/buddhism-101/what-is-mindfulness": "2026-10-27",
     "meditation/5-minute-meditation-practice": "2026-11-14",
     "meditation/10-minute-meditation-practice": "2026-11-14",
-    "learn/buddhist-dictionary/karuna": "2026-11-10",
+    "learn/buddhist-dictionary/karuna": "2026-12-11",
     "learn/buddhist-dictionary/dukkha": "2026-11-10",
     "learn/buddhism-101/the-noble-eightfold-path-explained": "2026-11-11",
     "learn/buddhism-101/how-to-practice-buddhism-at-home": "2026-11-10",

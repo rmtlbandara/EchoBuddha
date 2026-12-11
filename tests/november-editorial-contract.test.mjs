@@ -31,7 +31,11 @@ test('November candidate preserves every protected library body and its metadata
       const originalBody = expected.route === householdChapter
         ? body.replace(/<a class="surface chapter-navigation__next" href="\/learn\/buddhist-handbook\/ten-unwholesome-actions\/"[^>]*><span[^>]*>Next chapter<\/span><strong[^>]*>The Ten Unwholesome Actions<\/strong><\/a>/, "")
         : body;
-      assert.equal(hash(originalBody), expected.mainSha256, `${expected.route}: authored body`);
+      // The December source correction updates Q6's citation, locator and revision date.
+      const approvedHash = expected.route === '/learn/questions-about-buddhism/appatimo-and-buddha-images/'
+        ? 'bce12f2a47fa13a13489a4936368d132e569d0592e512351850a4fbd70186ad3'
+        : expected.mainSha256;
+      assert.equal(hash(originalBody), approvedHash, `${expected.route}: authored body`);
     }
     assert.equal(actual.match(/<title>(.*?)<\/title>/s)?.[1], expected.title, expected.route);
     if (expected.route !== handbookHub) assert.equal(metaContent(actual,'description'), expected.description, expected.route);
