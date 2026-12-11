@@ -16,7 +16,7 @@ test("first-published Appreciative Joy date renders on main and category cards",
     const listingCards = cards(read(listing));
     const matches = listingCards.filter(card => card.includes(`href="${route}"`));
     assert.equal(matches.length, 1, listing);
-    assert.ok(listingCards[0].includes(`href="${route}"`), "Newest verified publication appears first: " + listing);
+    assert.ok(listingCards[0].includes(`href="${listing === "/articles/" ? "/learn/sutta-for-daily-life/giving-with-care-an-5-148/" : route}"`), "Newest verified publication appears first: " + listing);
     assert.match(matches[0], new RegExp(`<time datetime="${published}"[^>]*>${readable}</time>`), listing);
   }
 });
@@ -35,10 +35,10 @@ test("visible article publication date, semantic time, schema and social metadat
 
 test("every listing card preserves the publication date exposed by its article", () => {
   const listingCards = cards(read("/articles/"));
-  assert.equal(listingCards.length, 49);
+  assert.equal(listingCards.length, 50);
   let previous = "9999-12-31";
   for (const card of listingCards) {
-    const target = card.match(/href="(\/articles\/[^/]+\/)"/)?.[1];
+    const target = card.match(/href="(\/articles\/[^/]+\/|\/learn\/sutta-for-daily-life\/[^/]+\/)"/)?.[1];
     assert.ok(target, "A published article card must have a working detail target");
     const article = schemas(read(target)).find(item => [item["@type"]].flat().includes("Article"));
     assert.ok(article, target);
@@ -53,4 +53,17 @@ test("every listing card preserves the publication date exposed by its article",
       assert.equal(time, null, "Unknown historical dates must stay absent");
     }
   }
+});
+
+test("the immediate source study carries its actual date through discovery", () => {
+  const study = "/learn/sutta-for-daily-life/giving-with-care-an-5-148/";
+  const date = "2026-12-11";
+  const markup = read(study);
+  assert.ok(markup.includes(`property="article:published_time" content="${date}"`));
+  const item = JSON.parse(fs.readFileSync("dist/search-index.json", "utf8")).find(entry => entry.url === study);
+  assert.equal(item.date, date);
+  const sitemap = fs.readFileSync("dist/sitemap.xml", "utf8");
+  assert.ok(sitemap.includes(`<loc>https://echobuddha.com${study}</loc><lastmod>${date}</lastmod>`));
+  const list = schemas(read("/articles/")).find(entry => entry["@type"] === "ItemList");
+  assert.equal(list.itemListElement[0].url, "https://echobuddha.com" + study);
 });

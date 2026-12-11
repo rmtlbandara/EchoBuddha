@@ -87,6 +87,7 @@ const learningItems: SearchIndexItem[] = getAllLearningPages().map((page) => ({
   type: sectionTypes[page.section] ?? "Learning Page",
   excerpt: page.description,
   category: page.eyebrow,
+  date: page.publishedDate,
   section: sectionTypes[page.section] ?? "Learn",
   keywords: [
     page.title,

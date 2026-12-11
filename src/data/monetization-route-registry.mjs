@@ -1123,6 +1123,13 @@ export const MONETIZATION_ROUTE_REGISTRY = {
     "indexable": true,
     "reason": "INDEXABLE_SUBSTANTIVE_ROUTE_NOT_EXPLICITLY_APPROVED"
   },
+  "/learn/sutta-for-daily-life/giving-with-care-an-5-148/": {
+    "state": "HOLD_MANUAL_REVIEW",
+    "family": "LEARN_DETAIL",
+    "indexable": true,
+    "reason": "INDEXABLE_SUBSTANTIVE_ROUTE_NOT_EXPLICITLY_APPROVED"
+  },
+
   "/learn/sutta-for-daily-life/how-to-read-a-buddhist-sutta/": {
     "state": "HOLD_MANUAL_REVIEW",
     "family": "LEARN_DETAIL",

@@ -1,0 +1,18 @@
+{
+  "baselineSha": "3f06554b512993e6696c84e3cc33085810e6a828",
+  "baselineProductionSha": "4118fd437b27eced267671566e369225414c6f8b",
+  "historicalInterventions": [
+    {
+      "id": "immediate-publication-2026-12-11",
+      "sha256": "59786dcd97b6977dff80c3467b56b87ad92d61c20d0bc359f1c00427f24e078d"
+    },
+    {
+      "id": "website-logo-2026-11-03",
+      "sha256": "0059cd02cc11471d5608ce2d00d47fca494d23ea8f1a89683512f29f9c5b50da"
+    }
+  ],
+  "sourceHashes": {
+    "src/pages/articles/index.astro": "6f52e18abf3e75ea99bb1078adbd1bfef0c7dea95ab0ccd92c7e6d5a604cab55",
+    "src/components/Footer.astro": "934c0d2fa7f4ea39a80a09225c61bfc079fbfad9e7779d831a0049d9d8175e91"
+  }
+}

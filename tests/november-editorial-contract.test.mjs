@@ -50,7 +50,7 @@ test('November candidate preserves every protected library body and its metadata
 test('November inventory adds only the accepted finite routes and preserves existing index/canonical state', () => {
   const generated = fs.readdirSync('dist', {recursive:true}).filter(f=>String(f).endsWith('.html')).map(f=>'/'+String(f).replace(/index\.html$/,''));
   const before = new Set(previous.map(r=>r.route));
-  assert.deepEqual(generated.filter(r=>!before.has(r)).sort(), [...edition.indexableRoutes,...edition.userPermalinks,...q10q12Routes,...handbookPartThree].sort());
+  assert.deepEqual(generated.filter(r=>!before.has(r)).sort(), [...edition.indexableRoutes,...edition.userPermalinks,...q10q12Routes,...handbookPartThree,'/learn/sutta-for-daily-life/giving-with-care-an-5-148/'].sort());
   for (const expected of previous) {
     const actual = html(expected.route);
     if(expected.route !== '/404.html') assert.equal(canonicalHref(actual), expected.canonical, expected.route);
@@ -111,4 +111,16 @@ test('Editorial expansion preserves privacy, security and the disabled advertisi
     assert.doesNotMatch(text,/pagead2\.googlesyndication|adsbygoogle|<ins[^>]+class=["'][^"']*ad-slot/i,file);
   }
   assert.deepEqual([...mailto],['info@echobuddha.com']);
+});
+
+test('giving-with-care study retains its source, first publication date and discovery contract', () => {
+  const route = '/learn/sutta-for-daily-life/giving-with-care-an-5-148/';
+  const page = html(route);
+  assert.equal(canonicalHref(page), 'https://echobuddha.com' + route);
+  assert.ok(sitemap.has(route));
+  assert.equal(search.filter(item => item.url === route).length, 1);
+  assert.match(page, /"datePublished":"2026-12-11"/);
+  assert.match(page, /datetime="2026-12-11"/);
+  assert.match(page, /an05\.148\.than\.html/);
+  assert.match(page, /children’s books in Tamil/);
 });

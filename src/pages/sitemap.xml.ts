@@ -65,6 +65,8 @@ export const GET: APIRoute = () => {
     .map((article) => getArticleLastmod(article.slug, article.date))
     .sort()
     .at(-1);
+  const publishedStudies = getAllLearningPages().filter(page => page.section === "sutta-for-daily-life" && page.publishedDate);
+  const archiveLastmod = [latestArticleLastmod, ...publishedStudies.map(page => page.modifiedDate ?? page.publishedDate)].filter(Boolean).sort().at(-1);
   const articlePaths = fullArticles.map((article) => ({
     path: `/articles/${article.slug}/`,
     lastmod: getArticleLastmod(article.slug, article.date)
@@ -87,11 +89,12 @@ export const GET: APIRoute = () => {
       lastmod: quote.story?.updatedDate
     }));
   const learningSectionPaths: SitemapEntry[] = learningSections.map((section) => ({
-    path: section.href
+    path: section.href,
+    lastmod: section.items.map(page => page.publishedDate).filter(Boolean).sort().at(-1)
   }));
   const learningPagePaths: SitemapEntry[] = getAllLearningPages().map((page) => ({
     path: `/learn/${page.section}/${page.slug}/`,
-    lastmod: page.modifiedDate
+    lastmod: page.modifiedDate ?? page.publishedDate
   }));
   const buddhistQuestionPaths: SitemapEntry[] = buddhistQuestions.map((question) => ({
     path: getBuddhistQuestionPath(question),
@@ -107,7 +110,7 @@ export const GET: APIRoute = () => {
   }));
   const entries = asSitemapEntries([
     ...staticPaths.map((entry) =>
-      ["/", "/articles/"].includes(entry.path) && latestArticleLastmod
+      entry.path === "/articles/" ? { ...entry, lastmod: archiveLastmod } : entry.path === "/" && latestArticleLastmod
         ? { ...entry, lastmod: latestArticleLastmod }
         : entry
     ),

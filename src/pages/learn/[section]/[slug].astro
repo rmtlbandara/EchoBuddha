@@ -64,6 +64,7 @@ const articleJsonLd = [
     "@id": `${SITE.url}${canonicalPath}#article`,
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE.url}${canonicalPath}` },
     image: `${SITE.url}${shareImage.path}`,
+    datePublished: page.publishedDate,
     dateModified: modifiedDate,
     citation: sourceLinks.map((source) => source.href),
     headline: page.title,
@@ -101,6 +102,7 @@ const jsonLd = [...articleJsonLd, ...dictionaryJsonLd];
   description={page.description}
   canonicalPath={canonicalPath}
   type="article"
+  publishedDate={page.publishedDate}
   modifiedDate={modifiedDate}
   jsonLd={jsonLd}
 >
@@ -115,6 +117,7 @@ const jsonLd = [...articleJsonLd, ...dictionaryJsonLd];
         <h1>{page.title}</h1>
         <p class="lede">{page.intro}</p>
         <EditorialAttribution />
+        {page.publishedDate && <p class="muted">Published <time datetime={page.publishedDate}>{new Date(page.publishedDate + "T12:00:00Z").toLocaleDateString("en-US", { timeZone: "UTC", year: "numeric", month: "long", day: "numeric" })}</time> by Echo Buddha Editorial.</p>}
         {page.modifiedDate && <p class="muted">Updated <time datetime={page.modifiedDate}>{new Date(`${page.modifiedDate}T12:00:00Z`).toLocaleDateString("en-US", { timeZone: "UTC", year: "numeric", month: "long", day: "numeric" })}</time>. Source context and practical guidance revised by Echo Buddha Editorial.</p>}
       </div>
     </header>
