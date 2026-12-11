@@ -95,37 +95,30 @@ const jsonLd = [
 ---
 
 <Layout title={title} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd}>
-  <section class="page-hero">
-    <div class="container prose">
-      <span class="eyebrow">Structured learning</span>
-      <h1>Learn Buddhist Wisdom for Daily Life</h1>
-      <p class="lede">
-        Begin with the foundations, clarify unfamiliar terms, and move into source study when you are ready. Articles
-        explore situations; Learn keeps the teaching sequence clear.
-      </p>
-      <a class="button" href="/learn/buddhism-for-beginners/">Begin with Buddhism for Beginners</a>
+  <header class="library-entrance">
+    <div class="container library-spread">
+      <div>
+        <span class="eyebrow">Learning library</span>
+        <h1>Learn Buddhist Wisdom for Daily Life</h1>
+        <p class="lede">Start with one teaching, look up a term as you read, or follow a discourse back to its source.</p>
+        <a class="button" href="/learn/buddhism-for-beginners/">Begin with Buddhism for Beginners</a>
+      </div>
+      <nav class="library-directory" aria-label="Inside the learning library">
+        {learningGroups.map((group, index) => (
+          <a href={`#library-group-${index + 1}`}>{group.title}<span aria-hidden="true">↓</span></a>
+        ))}
+        <a href="#handbook-feature-heading">Buddhist Life &amp; Practice Handbook<span aria-hidden="true">↓</span></a>
+      </nav>
     </div>
-  </section>
+  </header>
 
   <section class="section section--tight">
     <div class="container">
-      <section class="handbook-feature surface" aria-labelledby="handbook-feature-heading">
-        <picture>
-          <source srcset="/images/handbook/refined/buddhist-life-practice-handbook-800.avif 800w, /images/handbook/refined/buddhist-life-practice-handbook.avif 1600w" sizes="(min-width: 900px) 42vw, 100vw" type="image/avif" />
-          <img src="/images/handbook/refined/buddhist-life-practice-handbook.webp" srcset="/images/handbook/refined/buddhist-life-practice-handbook-800.webp 800w, /images/handbook/refined/buddhist-life-practice-handbook.webp 1600w" sizes="(min-width: 900px) 42vw, 100vw" alt="A Bodhi tree, palm-leaf manuscript, alms bowl, and path toward a stupa at dawn" width="1600" height="900" loading="eager" decoding="async" fetchpriority="high" />
-        </picture>
-        <div>
-          <span class="eyebrow">{handbookCountLabel}</span>
-          <h2 id="handbook-feature-heading">Buddhist Life & Practice Handbook</h2>
-          <p>Begin with refuge, continue into lay practice, and study how the First Precept and the ten courses of action connect intention to daily choices.</p>
-          <a class="button" href={`${HANDBOOK_PATH}/`}>Open the Handbook</a>
-        </div>
-      </section>
       <span class="eyebrow">Choose your learning need</span>
       <h2>Four Ways Into the Learning Library</h2>
       <div class="learning-grid">
-        {learningGroups.map((group) => (
-          <section class="surface learning-group">
+        {learningGroups.map((group, index) => (
+          <section id={`library-group-${index + 1}`} class="surface learning-group">
             <span class="eyebrow">{group.eyebrow}</span>
             <h3>{group.title}</h3>
             <p>{group.description}</p>
@@ -135,7 +128,19 @@ const jsonLd = [
           </section>
         ))}
       </div>
-<div class="prose"><h2>{EDITION_COPY[127]}</h2><p>{EDITION_COPY[128]}</p><p>{EDITION_COPY[129]}</p><p><a href="/learn/buddhist-dictionary/dukkha/">Look up dukkha</a> · <a href="/learn/four-noble-truths/">Read the Four Noble Truths</a> · <a href="/learn/sutta-for-daily-life/how-to-read-a-buddhist-sutta/">Study a source</a></p></div>
+      <section class="handbook-feature surface" aria-labelledby="handbook-feature-heading">
+        <picture>
+          <source srcset="/images/handbook/refined/buddhist-life-practice-handbook-800.avif 800w, /images/handbook/refined/buddhist-life-practice-handbook.avif 1600w" sizes="(min-width: 900px) 42vw, 100vw" type="image/avif" />
+          <img src="/images/handbook/refined/buddhist-life-practice-handbook.webp" srcset="/images/handbook/refined/buddhist-life-practice-handbook-800.webp 800w, /images/handbook/refined/buddhist-life-practice-handbook.webp 1600w" sizes="(min-width: 900px) 42vw, 100vw" alt="A Bodhi tree, palm-leaf manuscript, alms bowl, and path toward a stupa at dawn" width="1600" height="900" loading="lazy" decoding="async" />
+        </picture>
+        <div>
+          <span class="eyebrow">{handbookCountLabel}</span>
+          <h2 id="handbook-feature-heading">Buddhist Life & Practice Handbook</h2>
+          <p>Begin with refuge, continue into lay practice, and study how the First Precept and the ten courses of action connect intention to daily choices.</p>
+          <a class="button" href={`${HANDBOOK_PATH}/`}>Open the Handbook</a>
+        </div>
+      </section>
+      <div class="prose"><h2>{EDITION_COPY[127]}</h2><p>{EDITION_COPY[128]}</p><p>{EDITION_COPY[129]}</p><p><a href="/learn/buddhist-dictionary/dukkha/">Look up dukkha</a> · <a href="/learn/four-noble-truths/">Read the Four Noble Truths</a> · <a href="/learn/sutta-for-daily-life/how-to-read-a-buddhist-sutta/">Study a source</a></p></div>
       <div class="search-entry surface">
         <div>
           <h2>Know What You Want?</h2>
@@ -200,6 +205,18 @@ const jsonLd = [
 </Layout>
 
 <style>
+  .library-entrance { background: #243e37; color: #fffdf8; padding-block: clamp(2rem, 5vw, 4.5rem); }
+  .library-spread { display: grid; gap: 1.25rem 4rem; align-items: center; }
+  .library-spread h1 { color: inherit; max-width: 16ch; }
+  .library-spread .eyebrow, .library-spread .lede { color: #ede8d9; }
+  .library-spread .button { background: #fffdf8; color: #243e37; }
+  .library-directory { border-top: 1px solid #84988a; }
+  .library-directory a { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; color: inherit; font-family: var(--font-serif); font-size: 1.12rem; padding-block: .65rem; border-bottom: 1px solid #84988a; text-decoration: none; }
+  .library-directory a:hover, .library-directory a:focus-visible { text-decoration: underline; }
+  .library-directory span { color: #e4cb94; }
+  .handbook-feature { margin-block: 2rem; }
+  @media (min-width: 780px) { .library-spread { grid-template-columns: 1.2fr 1fr; } }
+
   .learning-grid {
     display: grid;
     gap: 1rem;

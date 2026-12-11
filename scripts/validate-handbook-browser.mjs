@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { createRequire } from "node:module";
 import { chromium } from "playwright-core";
-import { HANDBOOK_PATH, getHandbookPath, handbookPages } from "../src/data/handbook.ts";
+import { HANDBOOK_PATH, getHandbookPath, handbookPages, handbookParts } from "../src/data/handbook.ts";
 
 const require = createRequire(import.meta.url);
 const origin = process.env.AUDIT_BASE_URL || "http://127.0.0.1:4321";
@@ -62,9 +62,11 @@ try {
       } else {
         assert.equal(await page.locator(".chapter-card").count(), handbookPages.length);
         await page.getByRole("link", { name: "Begin with the Buddha as refuge" }).focus();
-        await page.keyboard.press("Tab");
-        assert.equal(await page.getByRole("link", { name: "Explore Part III" }).evaluate((link) => document.activeElement === link), true);
-        assert.equal(await page.evaluate(() => document.activeElement?.matches(":focus-visible")), true);
+        for (const part of handbookParts) {
+          await page.keyboard.press("Tab");
+          const link = page.getByRole("navigation", { name: "Handbook contents" }).locator(`a[href="#${part.id}"]`);
+          assert.equal(await link.evaluate((element) => document.activeElement === element && element.matches(":focus-visible")), true);
+        }
         await page.keyboard.press("Enter");
         assert.equal(new URL(page.url()).hash, "#part-3");
         assert.equal(await page.locator("#part-3 .chapter-card").count(), ethics.length);

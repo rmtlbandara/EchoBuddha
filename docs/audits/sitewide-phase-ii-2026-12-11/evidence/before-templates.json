@@ -1,0 +1,722 @@
+[
+  {
+    "path": "/404.html",
+    "title": "Page Not Found",
+    "headings": [],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/about/",
+    "title": "About Echo Buddha",
+    "headings": [
+      "Purpose",
+      "Educational and Reflective Content",
+      "Editorial Approach",
+      "Publisher and Authorship",
+      "Transparency and Contact"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/articles/right-speech-buddhism/",
+    "title": "Right Speech in Buddhism: How to Speak with Kindness and Awareness",
+    "headings": [
+      "Key Takeaways",
+      "The Basic Teaching: Four Kinds of Speech to Abandon",
+      "The Four Filters of Right Speech",
+      "Two Source Tests That Should Not Be Flattened Into One",
+      "A Decision Guide: Speak, Pause or Choose Differently",
+      "What in This Guide Is Canonical and What Is Modern",
+      "Honesty Without Cruelty",
+      "Silence Can Also Be Speech Practice",
+      "Listening Is Part of Right Speech",
+      "Common Misunderstandings About Right Speech",
+      "How to Practice This in Daily Life",
+      "A Message-Repair Example",
+      "A Gentle Reflection on Words",
+      "Practice Today",
+      "Reflection Question",
+      "Related Buddhist Terms",
+      "Frequently Asked Questions",
+      "Sources and Context",
+      "Continue Learning",
+      "On This Page",
+      "Topics",
+      "Echo Buddha Editorial",
+      "Related Articles",
+      "Practice Quotes for Further Reflection"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/articles/category/buddhist-wisdom/",
+    "title": "Buddhist Wisdom Articles",
+    "headings": [
+      "Articles in this category",
+      "How to Use These Buddhist Wisdom Articles",
+      "Continue With Wisdom"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/articles/",
+    "title": "Articles and Blog",
+    "headings": [
+      "Article Topics",
+      "All Articles",
+      "Editorial Note",
+      "Articles are for the part that needs an example",
+      "Practical Buddhist Wisdom for Everyday Life"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/authors/echo-buddha-editorial/",
+    "title": "Echo Buddha Editorial",
+    "headings": [
+      "What This Byline Means",
+      "Editorial Responsibilities",
+      "Articles by Echo Buddha Editorial"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/buddhist-sources-and-citations/",
+    "title": "Buddhist Sources and Citations",
+    "headings": [
+      "How Sources Are Used",
+      "Source Hierarchy",
+      "Scripture, Commentary, Paraphrase, and Explanation",
+      "Translations and Copyright Care",
+      "Dhammapada and Popular Sayings",
+      "Corrections"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/contact/",
+    "title": "Contact Echo Buddha",
+    "headings": [
+      "Contact the publisher",
+      "Content Suggestions",
+      "Reporting a Correction"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/corrections/",
+    "title": "Corrections and Editorial Updates",
+    "headings": [
+      "Contact Echo Buddha",
+      "What Readers Can Report",
+      "How a Report Is Handled",
+      "Clarity Updates",
+      "Substantive Corrections",
+      "Published and Updated Dates",
+      "What Echo Buddha Does Not Claim"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/daily-reflections/a-promise-needs-an-answer/",
+    "title": "A Promise Needs an Answer",
+    "headings": [
+      "What This Reflection Notices",
+      "Practice for Today",
+      "A Question to Keep",
+      "Make It a Daily Practice",
+      "Practice Next"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/daily-reflections/",
+    "title": "Daily Buddhist Reflections for Mindful Living",
+    "headings": [
+      "Read, Practice, Return",
+      "Choose One Way to Return",
+      "Find a reflection without explaining yourself",
+      "Evergreen Daily Reflection Library",
+      "Related Sections"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/daily-reflections/today/",
+    "title": "Today's Buddhist Reflection Prompt",
+    "headings": [
+      "Selected Reflection",
+      "Use This as a Prompt"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/disclaimer/",
+    "title": "Disclaimer",
+    "headings": [
+      "Educational Content",
+      "Meditation and Wellbeing",
+      "No Professional Advice",
+      "External Resources",
+      "Corrections"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/editorial-policy/",
+    "title": "Editorial Policy",
+    "headings": [
+      "Trust and Governance",
+      "Content Purpose",
+      "Publisher Accountability and Byline",
+      "Originality",
+      "Quote Origins and Attribution",
+      "Writing and Review",
+      "Sources and Learning Context",
+      "Corrections Policy",
+      "Editorial Independence",
+      "Limitations"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/how-echo-buddha-creates-content/",
+    "title": "How Echo Buddha Creates Content",
+    "headings": [
+      "What Echo Buddha Is",
+      "Original Writing and Reflection",
+      "Review Before Publishing",
+      "Publication Workflow",
+      "Source-Aware Buddhist Writing",
+      "AI and Automation Boundaries",
+      "Who Is Responsible",
+      "Corrections and Updates"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/",
+    "title": "Buddhist Wisdom for Everyday Life",
+    "headings": [
+      "Choose Your Path",
+      "Start With the Foundations",
+      "Latest reading",
+      "Featured Guides",
+      "Buddhist Life & Practice Handbook",
+      "Pause With One Reflection",
+      "Questions About Buddhist Tradition",
+      "Why Readers Can Trust the Care Behind the Work"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/learn/buddhism-101/a-simple-daily-buddhist-practice/",
+    "title": "A Simple Daily Buddhist Practice",
+    "headings": [
+      "Key Takeaway",
+      "Why This Matters",
+      "Morning: Set an Intention",
+      "Daytime: Practice in Speech and Action",
+      "Evening: Reflect Without Harshness",
+      "A Helpful Clarification",
+      "Practice Today",
+      "Further Reading / Source Note",
+      "Related Learning Links"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/learn/buddhism-101/",
+    "title": "Buddhism 101",
+    "headings": [
+      "Check the distinction, not just the vocabulary",
+      "How to use Buddhism 101",
+      "A Gentle Path Through Buddhism 101"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/learn/buddhism-for-beginners/",
+    "title": "Buddhism for Beginners",
+    "headings": [
+      "What a Beginner Is Actually Learning to Do",
+      "Choose a First Step That Fits Your Question",
+      "A Simple 7-Day First Path",
+      "What This Page Does and Does Not Try to Do",
+      "Source and Interpretation Boundary"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/learn/buddhist-dictionary/metta/",
+    "title": "Metta",
+    "headings": [
+      "Meaning and Language",
+      "What Metta Is Not",
+      "How the Term Is Used in Practice",
+      "Related Terms",
+      "A Daily-Life Example",
+      "Reference Boundaries",
+      "Related Learning Links"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/learn/buddhist-dictionary/",
+    "title": "Buddhist Dictionary",
+    "headings": [
+      "Read a term in its setting",
+      "More than short definitions"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/learn/buddhist-handbook/taking-refuge-triple-gem/",
+    "title": "Taking Refuge in the Triple Gem",
+    "headings": [
+      "Key Takeaway",
+      "The Traditional Formula",
+      "What Each Refuge Contributes",
+      "How Refuge Helps Without Becoming Magical Thinking",
+      "A Simple Daily Refuge Practice",
+      "Formal Commitment and Everyday Evidence",
+      "How the Sources Fit",
+      "Related Learning"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/learn/buddhist-handbook/",
+    "title": "Buddhist Life & Practice Handbook",
+    "headings": [
+      "How the Parts Fit Together",
+      "Part I · The Triple Gem & Refuge",
+      "Part II · The Lay Buddhist Path",
+      "Part III · Buddhist Ethics & Wholesome Living",
+      "Choose Your Starting Point"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/learn/buddhist-resources/",
+    "title": "Buddhist Resources",
+    "headings": [
+      "A source is useful for a particular question",
+      "Buddhist Texts",
+      "Meditation Learning",
+      "Buddhist Dictionaries",
+      "Beginner Buddhism",
+      "Sri Lankan Buddhist Resources",
+      "Global Buddhist Resources",
+      "Echo Buddha Study Starting Points",
+      "Source and Attribution Standards"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/learn/dhammapada-reflections/avoid-evil-do-good-purify-the-mind/",
+    "title": "Avoid Evil, Do Good, Purify the Mind",
+    "headings": [
+      "Study Focus",
+      "Why This Passage Matters",
+      "Simple Explanation",
+      "Daily Life Meaning",
+      "Short Reflection Story",
+      "Interpretive Boundary",
+      "Modern Reflection",
+      "Study Question",
+      "Text and Source Notes",
+      "Related Learning Links"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/learn/dhammapada-reflections/",
+    "title": "Dhammapada Reflections",
+    "headings": [
+      "Four labels worth keeping separate",
+      "Read as reflection, not quotation collecting",
+      "Read With Source Awareness"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/learn/eightfold-path/",
+    "title": "The Noble Eightfold Path for Daily Life",
+    "headings": [
+      "One Path, Three Areas of Training",
+      "How right view develops",
+      "What “Right” Means Here",
+      "A Worked Example: Before Sending a Harsh Reply",
+      "A Focused Practice",
+      "How the Eight Factors Work Together",
+      "Source Notes",
+      "Continue Learning"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/learn/four-noble-truths/",
+    "title": "The Four Noble Truths: A Complete Study Guide",
+    "headings": [
+      "Read the guide",
+      "Why the truths matter",
+      "Four Truths, Four Different Tasks",
+      "Dukkha and the five aggregates",
+      "How craving becomes clinging",
+      "What ceases in Nibbāna?",
+      "How to develop the path",
+      "From understanding to realization",
+      "Source notes and further reading",
+      "Continue Learning"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/learn/",
+    "title": "Learn Buddhist Wisdom for Daily Life",
+    "headings": [
+      "Buddhist Life & Practice Handbook",
+      "Four Ways Into the Learning Library",
+      "One question, several kinds of reading",
+      "Know What You Want?",
+      "Specific Lessons Beyond the Starting Path",
+      "Learn, Then Test One Teaching in Life",
+      "Looking for Application Rather Than a Sequence?"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/learn/questions-about-buddhism/appatimo-and-buddha-images/",
+    "title": "Can Buddha Images Represent the Buddha If the Tathāgata Is Called Appaṭimo?",
+    "headings": [
+      "Key Takeaway",
+      "Short Answer",
+      "Read Appaṭimo in Its Sentence",
+      "What the Theravāda Commentary Adds",
+      "Representation Is Not Duplication",
+      "Why Buddha Images Can Look Different",
+      "What the Image Points Toward",
+      "Respect Is Directed Through the Representation",
+      "A Careful Conclusion",
+      "Sources and Context",
+      "Related Learning"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/learn/questions-about-buddhism/",
+    "title": "Questions About Buddhism",
+    "headings": [
+      "Deeper Questions About Buddhist Tradition"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/learn/sutta-for-daily-life/giving-with-care-an-5-148/",
+    "title": "Before you give, ask what the gift will ask of its recipient",
+    "headings": [
+      "Giving in AN 5.148",
+      "Find out what happens after yes",
+      "Make room for an inconvenient answer",
+      "Try it with one offer",
+      "Text and Source Notes",
+      "Related Learning Links"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/learn/sutta-for-daily-life/",
+    "title": "Sutta for Daily Life",
+    "headings": [
+      "Two discourses that ask different questions",
+      "Traditional themes in plain English",
+      "Read With Source Awareness"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/meditation/5-minute-meditation-practice/",
+    "title": "5-Minute Meditation Practice",
+    "headings": [
+      "Practice in Brief",
+      "Practice Safety",
+      "Purpose of This Practice",
+      "Step-by-Step Practice",
+      "The last minute: returning to the day",
+      "Common Mistakes",
+      "Safety Note",
+      "A Difficulty to Expect",
+      "Try One Session",
+      "After the Session",
+      "Practice Sources",
+      "Continue Practice"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/meditation/",
+    "title": "Beginner Meditation Guides and Mindfulness Practices",
+    "headings": [
+      "Match the method to the moment",
+      "Start, Choose a Method, or Get Help",
+      "Practice Gently",
+      "Meditation Is a Training, Not a Performance"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/meditation-guide/",
+    "title": "Meditation Guide for Beginners",
+    "headings": [
+      "In This Guide",
+      "Before You Begin Meditation",
+      "How to Meditate Step by Step",
+      "A Simple 10-Minute Meditation Practice",
+      "Common Meditation Challenges",
+      "Types of Meditation to Explore",
+      "How to Build a Daily Meditation Practice",
+      "Bringing Meditation Into Everyday Life",
+      "Further Reading / Source Note",
+      "Meditation Questions for Beginners",
+      "Start Here",
+      "Gentle Reminder"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/meditation-safety/",
+    "title": "Meditation Safety and Gentle Practice",
+    "headings": [
+      "Educational Practice, Not Treatment",
+      "Stop, Ground, or Adapt",
+      "Trauma Sensitivity and Overwhelm",
+      "When to Seek Support",
+      "How This Applies Across Echo Buddha"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/mindful-living/",
+    "title": "Mindful Living with Buddhist Wisdom",
+    "headings": [
+      "Find the decision that brought you here",
+      "Practice Areas",
+      "Begin With One Small Practice",
+      "Practical Reading"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/privacy-policy/",
+    "title": "Privacy Policy",
+    "headings": [
+      "Overview",
+      "Cookies and Analytics",
+      "Advertising and Google AdSense",
+      "Contact and Email",
+      "Third-Party Links",
+      "Your Choices",
+      "Contact"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/quote-attribution-policy/",
+    "title": "Quote Attribution Policy",
+    "headings": [
+      "Current Quote Status",
+      "Five Attribution Classes",
+      "Verified Quotes",
+      "Paraphrases and Reflections",
+      "Corrections"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/quotes/awareness/acceptance-before-next-step/",
+    "title": "Acceptance Mindfulness Quote: Naming the Moment Clearly",
+    "headings": [
+      "Origin and Practical Context",
+      "What Had Gone Unnoticed",
+      "Seeing the Pattern Clearly",
+      "Return to Direct Experience",
+      "Reflection Question",
+      "Source Note",
+      "Awareness",
+      "Related Awareness Quotes",
+      "Continue the Reflection"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/quotes/awareness/",
+    "title": "Original Awareness Quotes",
+    "headings": [
+      "How to Use These Awareness Quotes",
+      "Start With These Awareness Reflections",
+      "Practice With the Theme",
+      "Further Awareness Reflections",
+      "Related Reading",
+      "Explore More Quote Categories"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/quotes/",
+    "title": "Original Buddhist-Inspired Quotes",
+    "headings": [
+      "Begin the day by meeting one moment before you meet every plan.",
+      "Know What Kind of Quote You Are Reading",
+      "Editorial Starting Points",
+      "Choose a Theme",
+      "All Buddhist Quotes"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/search/",
+    "title": "Search Echo Buddha",
+    "headings": [
+      "Look for the teaching, term or problem",
+      "What would you like to explore?",
+      "No results found"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/start-here/",
+    "title": "Begin Your Buddhist Wisdom and Mindfulness Journey",
+    "headings": [
+      "What Would Help Today?",
+      "Ten minutes is enough to find your first direction",
+      "Four First Steps",
+      "Go Deeper Without Starting Over",
+      "Helpful Questions"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/terms-of-use/",
+    "title": "Terms of Use",
+    "headings": [
+      "Use of the Website",
+      "Content Ownership",
+      "No Guarantee",
+      "Changes",
+      "Contact"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  },
+  {
+    "path": "/tools/",
+    "title": "Buddhist Mindfulness Tools and Daily Practice Resources",
+    "headings": [
+      "A tool is a support, not the teaching",
+      "Daily Buddhist Reflection Tool",
+      "Random Buddhist Quote Tool",
+      "5-Minute Meditation Timer",
+      "Breathing Practice Timer",
+      "7-Day Mindfulness Challenge",
+      "Buddhist Terms Mini Glossary",
+      "Choose a Tool, Then Continue the Path",
+      "Use Tools Lightly",
+      "Guides for Everyday Practice"
+    ],
+    "violations": [],
+    "overflow": [],
+    "doubledOverflow": 0
+  }
+]

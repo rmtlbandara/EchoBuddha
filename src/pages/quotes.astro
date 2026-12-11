@@ -1,4 +1,5 @@
 ---
+import SectionLinks from "../components/SectionLinks.astro";
 import Layout from "../layouts/Layout.astro";
 import QuoteCard from "../components/QuoteCard.astro";
 import { SITE, getQuoteSlug, quoteCategories, quotes } from "../data/site";
@@ -89,6 +90,10 @@ const jsonLd = [
         Browse {quotes.length} short original Echo Buddha quotes inspired by Buddhist practice. These are editorial
         reflections for mindful reading, not direct Buddha quotes or scripture translations.
       </p>
+      <SectionLinks label="Browse original quotes" links={[
+        { label: "Choose a theme", href: "#quote-themes" },
+        { label: "Search the collection", href: "#quote-filter" },
+      ]} />
     </div>
   </section>
   <section class="section section--tight">
@@ -135,7 +140,7 @@ const jsonLd = [
       </section>
       <div class="category-heading">
         <span class="eyebrow">Browse by category</span>
-        <h2>Choose a Theme</h2>
+        <h2 id="quote-themes">Choose a Theme</h2>
       </div>
       <nav class="category-grid" aria-label="Buddhist quote categories">
         {quoteCategories.map((category) => (

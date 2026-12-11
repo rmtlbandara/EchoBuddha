@@ -1,4 +1,5 @@
 ---
+import SectionLinks from "../components/SectionLinks.astro";
 import { EDITION_COPY } from "../data/novemberEdition";
 import Layout from "../layouts/Layout.astro";
 import LearningCard from "../components/LearningCard.astro";
@@ -128,6 +129,14 @@ const jsonLd = [
         Simple static tools for daily Buddhist-inspired reflection, quotes, meditation timing, breathing practice, and
         beginner mindfulness. Everything works in your browser without login or a database.
       </p>
+      <SectionLinks label="Choose a practice tool" links={[
+        { label: "Meditation timer", href: "#timer-heading" },
+        { label: "Breathing timer", href: "#breathing-heading" },
+        { label: "Seven-day practice", href: "#challenge-heading" },
+        { label: "Daily reflection", href: "#reflection-tool-heading" },
+        { label: "Quote", href: "#quote-tool-heading" },
+        { label: "Glossary", href: "#glossary-heading" },
+      ]} />
     </div>
   </section>
 
@@ -337,7 +346,8 @@ const jsonLd = [
 
   const renderGlossary = () => {
     // Match the main search contract while keeping the original display spelling.
-    const normalize = (value) => value.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").trim();
+    const normalize = (value) => value.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
+      .replace(/\bdharma\b/g, "dhamma").replace(/\bkamma\b/g, "karma").replace(/\bnirvana\b/g, "nibbana").trim();
     const query = normalize(glossarySearch?.value || "");
     const allMatches = glossaryItems.filter((item) => !query || normalize(`${item.term} ${item.meaning}`).includes(query));
     const matches = allMatches.slice(0, 12);

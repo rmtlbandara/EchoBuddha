@@ -14,9 +14,10 @@ export function getStaticPaths() {
 
 const { section } = Astro.props;
 const canonicalPath = section.href;
-const dictionaryLetters = section.slug === "buddhist-dictionary"
-  ? [...new Set(section.items.map((item) => item.title[0].toUpperCase()))].sort()
+const dictionaryItems = section.slug === "buddhist-dictionary"
+  ? [...section.items].sort((a, b) => a.title.localeCompare(b.title, "en"))
   : [];
+const dictionaryLetters = [...new Set(dictionaryItems.map((item) => item.title[0].toUpperCase()))];
 const editionSection = ({ "buddhism-101": [132, 133, 134], "buddhist-dictionary": [136, 137, 138], "dhammapada-reflections": [140, 141, 142, 143], "sutta-for-daily-life": [145, 146, 147, 148] } as Record<string, number[]>)[section.slug];
 const sectionGuidance = {
   "buddhism-101": {
@@ -216,13 +217,56 @@ const jsonLd = [
       <span class="eyebrow">{section.eyebrow}</span>
       <h1>{section.title}</h1>
       <p class="lede">{section.intro}</p>
+      {section.slug === "buddhist-dictionary"
+        ? <a href="#dictionary-filter">Find a term</a>
+        : section.slug === "buddhism-101"
+          ? <a href="#learning-order-heading">Follow the suggested learning order</a>
+          : <a href="#collection">Browse the studies</a>}
     </div>
   </section>
+
+  {section.slug === "buddhist-dictionary" && (
+    <section class="section section--tight">
+      <div class="container" data-filter-root>
+          <div class="surface filter-panel">
+            <label for="dictionary-filter">Search Buddhist terms</label>
+            <div class="filter-controls">
+              <input
+                id="dictionary-filter"
+                type="search"
+                data-filter-input
+                autocomplete="off"
+                placeholder="Search anicca, dukkha, metta, mindfulness, karma..."
+              />
+              <button type="button" data-filter-clear>Clear</button>
+            </div>
+            <nav data-filter-letters class="letter-list" aria-label="Dictionary letters represented in this glossary">
+              {dictionaryLetters.map((letter) => <a href={`#letter-${letter}`}>{letter}</a>)}
+            </nav>
+            <p class="filter-empty" data-filter-empty hidden>No terms found. Try anicca, metta, karma, or mindfulness.</p>
+          </div>
+          <p class="source-helper">{dictionarySourceNote}</p>
+        {dictionaryLetters.map((letter) => (
+          <section class="dictionary-letter" data-filter-group aria-labelledby={`letter-${letter}`}>
+            <h2 id={`letter-${letter}`}>{letter}</h2>
+            <dl>
+              {dictionaryItems.filter((item) => item.title[0].toUpperCase() === letter).map((item) => (
+                <div data-filter-item data-filter-text={`${item.title} ${item.description} ${item.terms?.join(" ") ?? ""}`}>
+                  <dt><a href={`/learn/${section.slug}/${item.slug}/`}>{item.title}</a></dt>
+                  <dd>{item.description}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        ))}
+      </div>
+    </section>
+  )}
 
   <section class="section section--tight"><div class="container prose"><h2>{EDITION_COPY[editionSection[0]]}</h2>{editionSection.slice(1).map(i => <p>{EDITION_COPY[i]}</p>)}{section.slug === "sutta-for-daily-life" && <p><a href="/learn/sutta-for-daily-life/five-remembrances-an-5-57/">Read AN 5.57</a> · <a href="/learn/sutta-for-daily-life/two-arrows-sn-36-6/">Read SN 36.6</a></p>}</div></section>
 
   <section class="section section--tight">
-    <div class="container" data-filter-root={section.slug === "buddhist-dictionary" ? "" : undefined}>
+    <div class="container">
       {sectionGuidance && (
         <div class="surface guidance-card">
           <div>
@@ -248,28 +292,6 @@ const jsonLd = [
             ))}
           </ol>
         </section>
-      )}
-      {section.slug === "buddhist-dictionary" && (
-        <>
-          <div class="surface filter-panel">
-            <label for="dictionary-filter">Search Buddhist terms</label>
-            <div class="filter-controls">
-              <input
-                id="dictionary-filter"
-                type="search"
-                data-filter-input
-                autocomplete="off"
-                placeholder="Search anicca, dukkha, metta, mindfulness, karma..."
-              />
-              <button type="button" data-filter-clear>Clear</button>
-            </div>
-            <nav class="letter-list" aria-label="Dictionary letters represented in this glossary">
-              {dictionaryLetters.map((letter) => <span>{letter}</span>)}
-            </nav>
-            <p class="filter-empty" data-filter-empty hidden>No terms found. Try anicca, metta, karma, or mindfulness.</p>
-          </div>
-          <p class="source-helper">{dictionarySourceNote}</p>
-        </>
       )}
       {sourceLinksBySection.length > 0 && (
         <section class="source-panel" aria-label={`${section.title} sources`}>
@@ -302,28 +324,25 @@ const jsonLd = [
           </p>
         </section>
       )}
-      <div class="grid grid--3">
+      {section.slug !== "buddhist-dictionary" && <div class="grid grid--3" id="collection">
         {section.items.map((item) => (
-          <div
-            data-filter-item={section.slug === "buddhist-dictionary" ? "" : undefined}
-            data-filter-text={section.slug === "buddhist-dictionary" ? `${item.title} ${item.description} ${item.terms?.join(" ") ?? ""}` : undefined}
-          >
-            <LearningCard
-              item={{
-                label: item.title,
-                href: `/learn/${section.slug}/${item.slug}/`,
-                description: item.description
-              }}
-            />
-          </div>
+          <LearningCard item={{ label: item.title, href: `/learn/${section.slug}/${item.slug}/`, description: item.description }} />
         ))}
-      </div>
+      </div>}
     </div>
   </section>
 
 </Layout>
 
 <style>
+  .dictionary-letter { display: grid; gap: .35rem 1.5rem; padding-block: 1.25rem; border-top: 1px solid var(--color-line); }
+  .dictionary-letter[hidden] { display: none; }
+  .dictionary-letter h2 { margin: 0; color: var(--color-green); }
+  .dictionary-letter dl { margin: 0; max-width: 70ch; }
+  .dictionary-letter dt { font: 700 1.25rem var(--font-serif); }
+  .dictionary-letter dd { margin: .25rem 0 .8rem; }
+  @media (min-width: 640px) { .dictionary-letter { grid-template-columns: 4rem 1fr; } }
+
   .back-link {
     display: block;
     font-size: 0.9rem;
@@ -529,7 +548,9 @@ const jsonLd = [
     gap: 0.45rem;
   }
 
-  .letter-list span {
+  .letter-list[hidden] { display: none; }
+
+  .letter-list a {
     background: var(--color-green-soft);
     border-radius: var(--radius);
     color: var(--color-green);

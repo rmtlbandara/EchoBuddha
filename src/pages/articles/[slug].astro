@@ -1,4 +1,5 @@
 ---
+import ReadingContents from "../../components/ReadingContents.astro";
 import Layout from "../../layouts/Layout.astro";
 import ArticleCard from "../../components/ArticleCard.astro";
 import ArticleShare from "../../components/ArticleShare.astro";
@@ -58,7 +59,6 @@ const sectionsWithIds = article.content.map((section) => ({
   id: section.heading ? slugify(section.heading) : ""
 }));
 const tableOfContents = sectionsWithIds.filter((section) => section.heading);
-const headingAlreadyNumbered = (heading: string) => /^\s*\d+(?:\.\d+)*[.)]?\s+/.test(heading);
 const selectedRelatedArticles = (article.relatedSlugs ?? [])
   .map((slug) => fullArticles.find((item) => item.slug === slug))
   .filter(Boolean);
@@ -471,6 +471,10 @@ const jsonLd = [
           </ul>
         </aside>}
 
+        <ReadingContents label="On this page" links={[
+          ...tableOfContents.map((section) => ({ label: section.heading!, href: `#${section.id}` })),
+          ...(seoDetails.faqs.length ? [{ label: "Frequently asked questions", href: "#article-faq-heading" }] : [])
+        ]} />
         {sectionsWithIds.map((section, index) => (
           <>
             {section.heading && <h2 id={section.id}>{section.heading}</h2>}
@@ -570,19 +574,6 @@ const jsonLd = [
         )}
       </div>
       <aside>
-        {tableOfContents.length > 0 && (
-          <nav class="surface article-toc" aria-label="Article contents">
-            <h2>On This Page</h2>
-            <ol>
-              {tableOfContents.map((section) => (
-                <li class:list={{ "already-numbered": headingAlreadyNumbered(section.heading ?? "") }}>
-                  <a href={`#${section.id}`}>{section.heading}</a>
-                </li>
-              ))}
-              {seoDetails.faqs.length > 0 && <li><a href="#article-faq-heading">Frequently Asked Questions</a></li>}
-            </ol>
-          </nav>
-        )}
         <div class="surface article-tags">
           <h2>Topics</h2>
           <ul>
@@ -705,33 +696,6 @@ const jsonLd = [
 
   .key-takeaways ul {
     margin-bottom: 0;
-  }
-
-  .article-toc {
-    margin-bottom: 1rem;
-    padding: 1.25rem;
-  }
-
-  .article-toc h2 {
-    font-size: 1.35rem;
-  }
-
-  .article-toc ol {
-    font-size: 0.9rem;
-    margin: 0;
-    padding-left: 1.2rem;
-  }
-
-  .article-toc li + li {
-    margin-top: 0.5rem;
-  }
-
-  .article-toc li.already-numbered {
-    list-style: none;
-  }
-
-  .article-toc a {
-    color: var(--color-brown);
   }
 
   .article-tags {

@@ -1,4 +1,5 @@
 ---
+import SectionLinks from "../../components/SectionLinks.astro";
 import Layout from "../../layouts/Layout.astro";
 import { SITE } from "../../data/site";
 import { getBreadcrumbJsonLd, questionsAboutBuddhism } from "../../data/learn";
@@ -27,11 +28,16 @@ const jsonLd = [
         Clear, gentle answers for readers beginning Buddhist study or exploring Buddhist-inspired mindfulness and
         daily practice.
       </p>
+      <SectionLinks label="Find an answer" links={[
+        { label: "Beginner questions", href: "#beginner-questions" },
+        { label: "Questions on texts and tradition", href: "#deeper-questions-heading" },
+      ]} />
     </div>
   </section>
 
   <section class="section section--tight">
     <div class="container prose">
+      <h2 id="beginner-questions">Beginner questions</h2>
       <div class="faq-list">
         {questionsAboutBuddhism.map((item) => (
           <details class="surface">

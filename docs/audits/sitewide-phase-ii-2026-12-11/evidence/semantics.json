@@ -1,0 +1,1152 @@
+[
+  {
+    "path": "/404.html",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: \"404\"",
+      "  - heading \"Page Not Found\" [level=1]",
+      "  - paragraph: The page may have moved or the address may be incomplete. Search for the topic, begin again with Start Here, or choose one of the main paths below.",
+      "  - navigation \"Helpful links\":",
+      "    - link \"Home\":",
+      "      - /url: /",
+      "    - link \"Search\":"
+    ]
+  },
+  {
+    "path": "/about/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: About",
+      "  - heading \"About Echo Buddha\" [level=1]",
+      "  - paragraph: Echo Buddha is a quiet online space for original Buddhist-inspired quotes, articles, and meditation guidance.",
+      "  - heading \"Purpose\" [level=2]",
+      "  - paragraph: The project is designed for readers who want simple, respectful reflections on mindfulness, compassion, patience, and daily practice. The content is educational and introductory, written in plain language for a broad audience.",
+      "  - paragraph: \"Echo Buddha is especially helpful for beginners who want to understand Buddhist ideas slowly: what the Buddha taught, how meditation is practiced, what terms such as karma or metta mean, and how these themes can support kinder speech and steadier attention in ordinary life.\"",
+      "  - paragraph: Echo Buddha does not claim to replace traditional teachers, Buddhist communities, or careful study. It offers a gentle starting point and encourages readers to approach the teachings with humility."
+    ]
+  },
+  {
+    "path": "/articles/right-speech-buddhism/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - article:",
+      "    - navigation \"Breadcrumb\":",
+      "      - list:",
+      "        - listitem:",
+      "          - link \"Home\":",
+      "            - /url: /",
+      "          - text: /"
+    ]
+  },
+  {
+    "path": "/articles/category/buddhist-wisdom/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - link \"All Articles\":",
+      "    - /url: /articles/",
+      "  - text: Article Category",
+      "  - heading \"Buddhist Wisdom Articles\" [level=1]",
+      "  - paragraph: Examine teachings such as impermanence, dukkha and ethical responsibility. These articles work through interpretations and explain where a common shortcut can lead to misunderstanding.",
+      "  - paragraph: 20 articles",
+      "  - heading \"Articles in this category\" [level=2]"
+    ]
+  },
+  {
+    "path": "/articles/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search",
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: Articles",
+      "  - heading \"Articles and Blog\" [level=1]",
+      "  - paragraph: Original educational writing on meditation, Buddhist wisdom, and practical ways to meet daily life with care.",
+      "  - navigation \"Browse the article library\":",
+      "    - link \"Search articles\":",
+      "      - /url: \"#article-filter\"",
+      "    - link \"Latest articles and studies\":"
+    ]
+  },
+  {
+    "path": "/authors/echo-buddha-editorial/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: Editorial profile",
+      "  - heading \"Echo Buddha Editorial\" [level=1]",
+      "  - paragraph: The organizational publication byline used for original articles, quote reflections, and meditation guidance published by Echo Buddha.",
+      "  - heading \"What This Byline Means\" [level=2]",
+      "  - paragraph:",
+      "    - text: “Echo Buddha Editorial” is a publication label, not the name of a person, a claim that a multi-person editorial team exists, or a professional credential. It identifies material published under the Echo Buddha name. Echo Buddha remains responsible for publication decisions and corrections through its public contact at",
+      "    - link \"info@echobuddha.com\":"
+    ]
+  },
+  {
+    "path": "/buddhist-sources-and-citations/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - link \"Editorial Policy\":",
+      "    - /url: /editorial-policy/",
+      "  - text: Sources and citations",
+      "  - heading \"Buddhist Sources and Citations\" [level=1]",
+      "  - paragraph: Echo Buddha uses source context to help readers understand where a teaching comes from, while keeping original explanation, paraphrase, scripture, and commentary clearly separated.",
+      "  - heading \"How Sources Are Used\" [level=2]",
+      "  - paragraph: Echo Buddha gives beginner-friendly explanations in original language. When a page discusses a traditional Buddhist teaching, source notes and further reading links may point to reputable translations, Buddhist study resources, recognized institutions, teachers, or practice communities."
+    ]
+  },
+  {
+    "path": "/contact/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: Contact",
+      "  - heading \"Contact Echo Buddha\" [level=1]",
+      "  - paragraph: Contact Echo Buddha about published content, thoughtful suggestions, corrections, or problems using the website.",
+      "  - article:",
+      "    - heading \"Contact the publisher\" [level=2]",
+      "    - paragraph: Email for general and editorial questions, corrections, source or copyright concerns, accessibility, privacy, and help using the website.",
+      "    - paragraph:"
+    ]
+  },
+  {
+    "path": "/corrections/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - link \"Editorial Policy\":",
+      "    - /url: /editorial-policy/",
+      "  - text: Corrections",
+      "  - heading \"Corrections and Editorial Updates\" [level=1]",
+      "  - paragraph: Readers can help Echo Buddha stay clear, careful, and useful by reporting source, quote, typo, safety, or clarity concerns.",
+      "  - text: Report an issue",
+      "  - heading \"Contact Echo Buddha\" [level=2]"
+    ]
+  },
+  {
+    "path": "/daily-reflections/a-promise-needs-an-answer/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - article:",
+      "    - navigation \"Breadcrumb\":",
+      "      - list:",
+      "        - listitem:",
+      "          - link \"Home\":",
+      "            - /url: /",
+      "          - text: /"
+    ]
+  },
+  {
+    "path": "/daily-reflections/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: Daily reflections",
+      "  - heading \"Daily Buddhist Reflections for Mindful Living\" [level=1]",
+      "  - paragraph: A quiet daily companion for Buddhist-inspired reflection. Each prompt includes a short teaching, plain meaning, practice for today, journal question, and links for deeper learning.",
+      "  - link \"Read Today's Reflection\":",
+      "    - /url: /daily-reflections/today/",
+      "  - link \"Open practice tools\":",
+      "    - /url: /tools/"
+    ]
+  },
+  {
+    "path": "/daily-reflections/today/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - link \"Daily Reflections\":",
+      "    - /url: /daily-reflections/",
+      "  - text: Today",
+      "  - heading \"Today's Buddhist Reflection Prompt\" [level=1]",
+      "  - paragraph: A reflection is selected for each UTC calendar day. Everyone viewing the page during that UTC day sees the same selection, though the changeover time varies by local time zone. You can browse the complete library whenever you prefer to choose a reflection yourself.",
+      "  - paragraph: Friday, 11 December 2026 · UTC",
+      "  - status: \"Selected: Soften the Inner Argument\""
+    ]
+  },
+  {
+    "path": "/disclaimer/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: Disclaimer",
+      "  - heading \"Disclaimer\" [level=1]",
+      "  - paragraph: Echo Buddha is an educational website and should be read as a general reflective resource.",
+      "  - heading \"Educational Content\" [level=2]",
+      "  - paragraph: Articles and quotes are written as original, introductory reflections inspired by Buddhist themes. They are not a substitute for direct instruction from qualified teachers or careful study of Buddhist traditions.",
+      "  - paragraph: Buddhist teachings are summarized in plain language for general readers. Readers are encouraged to compare important teachings with reputable translations, qualified teachers, temples, and practice communities.",
+      "  - heading \"Meditation and Wellbeing\" [level=2]"
+    ]
+  },
+  {
+    "path": "/editorial-policy/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: Editorial standards",
+      "  - heading \"Editorial Policy\" [level=1]",
+      "  - paragraph: How Echo Buddha creates, reviews, and corrects its educational content.",
+      "  - heading \"Trust and Governance\" [level=2]",
+      "  - paragraph: These pages explain how Echo Buddha protects Buddhist source clarity, quote integrity, meditation safety, and correction pathways before broader content expansion.",
+      "  - link \"How Echo Buddha Creates Content Original writing, review boundaries, automation limits, and what the site does not claim.\":",
+      "    - /url: /how-echo-buddha-creates-content/"
+    ]
+  },
+  {
+    "path": "/how-echo-buddha-creates-content/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - link \"Editorial Policy\":",
+      "    - /url: /editorial-policy/",
+      "  - text: Trust and governance",
+      "  - heading \"How Echo Buddha Creates Content\" [level=1]",
+      "  - paragraph: Echo Buddha publishes original educational writing and reflective practice support for ordinary life, with extra care around Buddhist sources, quote origins, and meditation safety.",
+      "  - heading \"What Echo Buddha Is\" [level=2]",
+      "  - paragraph: Echo Buddha is an educational and reflective website. It offers plain-English Buddhist-inspired articles, quote meanings, meditation guidance, dictionary entries, Dhammapada reflections, and daily practice prompts for general readers."
+    ]
+  },
+  {
+    "path": "/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: A reader’s guide to Buddhism",
+      "  - heading \"Buddhist Wisdom for Everyday Life\" [level=1]",
+      "  - paragraph: Begin with the Buddha’s teachings, find a meditation you can try today, or follow a study guide back to its sources.",
+      "  - link \"Start learning\":",
+      "    - /url: /start-here/",
+      "  - link \"Try beginner meditation\":",
+      "    - /url: /meditation/meditation-for-beginners/"
+    ]
+  },
+  {
+    "path": "/learn/buddhism-101/a-simple-daily-buddhist-practice/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - article:",
+      "    - navigation \"Breadcrumb\":",
+      "      - list:",
+      "        - listitem:",
+      "          - link \"Home\":",
+      "            - /url: /",
+      "          - text: /"
+    ]
+  },
+  {
+    "path": "/learn/buddhism-101/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - link \"Learn\":",
+      "    - /url: /learn/",
+      "  - text: Start Here",
+      "  - heading \"Buddhism 101\" [level=1]",
+      "  - paragraph: Start here for simple explanations of foundational Buddhist ideas and how they connect with ordinary life.",
+      "  - link \"Follow the suggested learning order\":",
+      "    - /url: \"#learning-order-heading\""
+    ]
+  },
+  {
+    "path": "/learn/buddhism-for-beginners/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [
+      {
+        "caption": true,
+        "headers": 7
+      }
+    ],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - link \"Learn\":",
+      "    - /url: /learn/",
+      "  - text: Beginner hub",
+      "  - heading \"Buddhism for Beginners\" [level=1]",
+      "  - paragraph: \"Buddhism is a path of understanding suffering, reducing harm, training attention, and cultivating wisdom and compassion. Begin here slowly: learn one teaching, test it in one ordinary moment, then continue.\"",
+      "  - navigation \"Begin studying\":",
+      "    - link \"Read the first lesson\":"
+    ]
+  },
+  {
+    "path": "/learn/buddhist-dictionary/metta/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - article:",
+      "    - navigation \"Breadcrumb\":",
+      "      - list:",
+      "        - listitem:",
+      "          - link \"Home\":",
+      "            - /url: /",
+      "          - text: /"
+    ]
+  },
+  {
+    "path": "/learn/buddhist-dictionary/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search",
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - link \"Learn\":",
+      "    - /url: /learn/",
+      "  - text: Glossary",
+      "  - heading \"Buddhist Dictionary\" [level=1]",
+      "  - paragraph: Explore Buddhist terms through clear meanings, daily-life examples, and related teachings.",
+      "  - link \"Find a term\":",
+      "    - /url: \"#dictionary-filter\""
+    ]
+  },
+  {
+    "path": "/learn/buddhist-handbook/taking-refuge-triple-gem/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - article:",
+      "    - navigation \"Breadcrumb\":",
+      "      - list:",
+      "        - listitem:",
+      "          - link \"Home\":",
+      "            - /url: /",
+      "          - text: /"
+    ]
+  },
+  {
+    "path": "/learn/buddhist-handbook/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - navigation \"Breadcrumb\":",
+      "    - list:",
+      "      - listitem:",
+      "        - link \"Home\":",
+      "          - /url: /",
+      "        - text: /",
+      "      - listitem:"
+    ]
+  },
+  {
+    "path": "/learn/buddhist-resources/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - link \"Learn\":",
+      "    - /url: /learn/",
+      "  - text: Further Reading",
+      "  - heading \"Buddhist Resources\" [level=1]",
+      "  - paragraph: A small, curated list of trusted Buddhist learning resources. External links open in a new tab and are shared for education, not endorsement of every view or page on those sites.",
+      "  - paragraph:",
+      "    - text: Echo Buddha includes selected resources for further learning. External resources are provided for educational convenience and may represent different Buddhist traditions, translation choices, or editorial approaches. Read"
+    ]
+  },
+  {
+    "path": "/learn/dhammapada-reflections/avoid-evil-do-good-purify-the-mind/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - article:",
+      "    - navigation \"Breadcrumb\":",
+      "      - list:",
+      "        - listitem:",
+      "          - link \"Home\":",
+      "            - /url: /",
+      "          - text: /"
+    ]
+  },
+  {
+    "path": "/learn/dhammapada-reflections/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - link \"Learn\":",
+      "    - /url: /learn/",
+      "  - text: Reflections",
+      "  - heading \"Dhammapada Reflections\" [level=1]",
+      "  - paragraph: Explore Dhammapada themes through original paraphrase and modern fictional illustrations, with links for reading the source texts.",
+      "  - link \"Browse the studies\":",
+      "    - /url: \"#collection\""
+    ]
+  },
+  {
+    "path": "/learn/eightfold-path/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [
+      {
+        "caption": true,
+        "headers": 6
+      }
+    ],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - article:",
+      "    - link \"Learn\":",
+      "      - /url: /learn/",
+      "    - text: Core practice hub",
+      "    - heading \"The Noble Eightfold Path for Daily Life\" [level=1]",
+      "    - paragraph: The Noble Eightfold Path is a practical training in wisdom, ethical conduct, mindfulness, and meditation. It becomes real through speech, work, effort, attention, and daily choices.",
+      "    - paragraph:"
+    ]
+  },
+  {
+    "path": "/learn/four-noble-truths/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [
+      {
+        "caption": true,
+        "headers": 8
+      }
+    ],
+    "langParts": [
+      "pi"
+    ],
+    "mainTreeStart": [
+      "- main:",
+      "  - article:",
+      "    - link \"Learn\":",
+      "      - /url: /learn/",
+      "    - 'heading \"The Four Noble Truths: A Complete Study Guide\" [level=1]'",
+      "    - paragraph: What hurts? What keeps it going? What would it mean for its cause to end? How can a person train toward that end? The Four Noble Truths connect those questions to four different tasks.",
+      "    - paragraph:",
+      "      - text: Prepared by"
+    ]
+  },
+  {
+    "path": "/learn/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: Learning library",
+      "  - heading \"Learn Buddhist Wisdom for Daily Life\" [level=1]",
+      "  - paragraph: Start with one teaching, look up a term as you read, or follow a discourse back to its source.",
+      "  - link \"Begin with Buddhism for Beginners\":",
+      "    - /url: /learn/buddhism-for-beginners/",
+      "  - navigation \"Inside the learning library\":",
+      "    - link \"New to Buddhism\":"
+    ]
+  },
+  {
+    "path": "/learn/questions-about-buddhism/appatimo-and-buddha-images/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - article:",
+      "    - navigation \"Breadcrumb\":",
+      "      - list:",
+      "        - listitem:",
+      "          - link \"Home\":",
+      "            - /url: /",
+      "          - text: /"
+    ]
+  },
+  {
+    "path": "/learn/questions-about-buddhism/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - link \"Learn\":",
+      "    - /url: /learn/",
+      "  - text: Beginner Questions",
+      "  - heading \"Questions About Buddhism\" [level=1]",
+      "  - paragraph: Clear, gentle answers for readers beginning Buddhist study or exploring Buddhist-inspired mindfulness and daily practice.",
+      "  - navigation \"Find an answer\":",
+      "    - link \"Beginner questions\":"
+    ]
+  },
+  {
+    "path": "/learn/sutta-for-daily-life/giving-with-care-an-5-148/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - article:",
+      "    - navigation \"Breadcrumb\":",
+      "      - list:",
+      "        - listitem:",
+      "          - link \"Home\":",
+      "            - /url: /",
+      "          - text: /"
+    ]
+  },
+  {
+    "path": "/learn/sutta-for-daily-life/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - link \"Learn\":",
+      "    - /url: /learn/",
+      "  - text: Teachings",
+      "  - heading \"Sutta for Daily Life\" [level=1]",
+      "  - paragraph: Learn how traditional Buddhist teachings can support wise thinking, speech, patience, and meditation today.",
+      "  - link \"Browse the studies\":",
+      "    - /url: \"#collection\""
+    ]
+  },
+  {
+    "path": "/meditation/5-minute-meditation-practice/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - article:",
+      "    - navigation \"Breadcrumb\":",
+      "      - list:",
+      "        - listitem:",
+      "          - link \"Home\":",
+      "            - /url: /",
+      "          - text: /"
+    ]
+  },
+  {
+    "path": "/meditation/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: Practice",
+      "  - heading \"Beginner Meditation Guides and Mindfulness Practices\" [level=1]",
+      "  - paragraph: Choose a practice by experience, method, or difficulty. Each guide explains what to do without demanding a special result.",
+      "  - link \"Start with beginner meditation\":",
+      "    - /url: /meditation/meditation-for-beginners/",
+      "  - text: Find a suitable practice",
+      "  - heading \"Start, Choose a Method, or Get Help\" [level=2]"
+    ]
+  },
+  {
+    "path": "/meditation-guide/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: Meditation",
+      "  - heading \"Meditation Guide for Beginners\" [level=1]",
+      "  - paragraph: Learn how to begin a simple mindfulness meditation practice with clear instructions for posture, breathing, distractions, timing, and bringing awareness into daily life.",
+      "  - paragraph: Meditation is the practice of training attention and becoming more familiar with the activity of the mind. In Buddhist traditions, meditation supports clarity, compassion, concentration, and insight. It is not a test of how peaceful you can appear, and it does not require a completely silent mind.",
+      "  - paragraph: This guide begins with mindfulness of breathing, a simple practice that can be done on a chair or cushion. You do not need special clothing, equipment, beliefs, or previous experience. Ten unhurried minutes and a willingness to begin are enough.",
+      "  - paragraph:",
+      "    - text: If you have never meditated before, use"
+    ]
+  },
+  {
+    "path": "/meditation-safety/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - link \"Editorial Policy\":",
+      "    - /url: /editorial-policy/",
+      "  - text: Meditation safety",
+      "  - heading \"Meditation Safety and Gentle Practice\" [level=1]",
+      "  - paragraph: Echo Buddha meditation content is educational and reflective. It should support gentle practice without promising cure, treatment, guaranteed calm, guaranteed sleep, or any medical outcome.",
+      "  - heading \"Educational Practice, Not Treatment\" [level=2]",
+      "  - paragraph: Meditation can be meaningful for many people, but experiences vary. Echo Buddha does not provide diagnosis, therapy, crisis support, or individualized medical or mental health advice."
+    ]
+  },
+  {
+    "path": "/mindful-living/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: Mindful living",
+      "  - heading \"Mindful Living with Buddhist Wisdom\" [level=1]",
+      "  - paragraph: \"Buddhist practice becomes useful when it enters ordinary life: the message before you send it, the pause before anger speaks, the work done with honesty, and the kindness that includes boundaries.\"",
+      "  - heading \"Find the decision that brought you here\" [level=2]",
+      "  - paragraph: Follow the situation that is closest to your own. Each route connects an everyday question with relevant teaching and application pages.",
+      "  - list:",
+      "    - listitem:"
+    ]
+  },
+  {
+    "path": "/privacy-policy/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: Policy",
+      "  - heading \"Privacy Policy\" [level=1]",
+      "  - paragraph: \"Last updated: November 11, 2026\"",
+      "  - heading \"Overview\" [level=2]",
+      "  - paragraph: Echo Buddha is an educational website. This policy explains the types of information that may be collected when visitors use the site and how future services may affect privacy.",
+      "  - heading \"Cookies and Analytics\" [level=2]",
+      "  - paragraph: Echo Buddha uses Google Analytics only after you choose to accept optional analytics. Until then, the site does not load the Google Analytics script or send standard analytics page-view events. If accepted, Google Analytics may use cookies or related technologies to understand general website usage, such as page views, approximate device information, and navigation patterns."
+    ]
+  },
+  {
+    "path": "/quote-attribution-policy/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - link \"Editorial Policy\":",
+      "    - /url: /editorial-policy/",
+      "  - text: Quote integrity",
+      "  - heading \"Quote Attribution Policy\" [level=1]",
+      "  - paragraph: Echo Buddha protects quote integrity by treating current quote pages as original Echo Buddha reflections unless another source is clearly verified and labeled.",
+      "  - heading \"Current Quote Status\" [level=2]",
+      "  - paragraph: Current Echo Buddha quote categories and quote stories are original Echo Buddha editorial reflections unless a page clearly says otherwise. They are inspired by Buddhist practice themes, but they are not direct scripture translations or verified historical sayings."
+    ]
+  },
+  {
+    "path": "/quotes/awareness/acceptance-before-next-step/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - article:",
+      "    - navigation \"Breadcrumb\":",
+      "      - list:",
+      "        - listitem:",
+      "          - link \"Home\":",
+      "            - /url: /",
+      "          - text: /"
+    ]
+  },
+  {
+    "path": "/quotes/awareness/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - navigation \"Breadcrumb\":",
+      "    - list:",
+      "      - listitem:",
+      "        - link \"Home\":",
+      "          - /url: /",
+      "        - text: /",
+      "      - listitem:"
+    ]
+  },
+  {
+    "path": "/quotes/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search",
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: Quotes",
+      "  - heading \"Original Buddhist-Inspired Quotes\" [level=1]",
+      "  - paragraph: Browse 155 short original Echo Buddha quotes inspired by Buddhist practice. These are editorial reflections for mindful reading, not direct Buddha quotes or scripture translations.",
+      "  - navigation \"Browse original quotes\":",
+      "    - link \"Choose a theme\":",
+      "      - /url: \"#quote-themes\"",
+      "    - link \"Search the collection\":"
+    ]
+  },
+  {
+    "path": "/search/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search",
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: Search",
+      "  - heading \"Search Echo Buddha\" [level=1]",
+      "  - paragraph: Find Buddhist terms, articles, quotes, meditation guides, Dhammapada reflections, sutta notes, and beginner learning pages across Echo Buddha.",
+      "  - search:",
+      "    - text: Search Echo Buddha",
+      "    - searchbox \"Search Echo Buddha\"",
+      "    - button \"Search\""
+    ]
+  },
+  {
+    "path": "/start-here/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: New to Echo Buddha",
+      "  - heading \"Begin Your Buddhist Wisdom and Mindfulness Journey\" [level=1]",
+      "  - paragraph: You do not need to understand every section of the site. Choose the reason you came, take one useful step, and return when you are ready.",
+      "  - navigation \"Choose a first step\":",
+      "    - link \"Start learning about Buddhism\":",
+      "      - /url: /learn/buddhism-for-beginners/",
+      "    - link \"Choose a meditation\":"
+    ]
+  },
+  {
+    "path": "/terms-of-use/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: Terms",
+      "  - heading \"Terms of Use\" [level=1]",
+      "  - paragraph: \"Last updated: November 11, 2026\"",
+      "  - heading \"Use of the Website\" [level=2]",
+      "  - paragraph: By using Echo Buddha, you agree to use the website respectfully and lawfully. The content is provided for general educational and reflective purposes.",
+      "  - heading \"Content Ownership\" [level=2]",
+      "  - paragraph: Unless otherwise stated, articles, quotes, design, and original materials on this site belong to Echo Buddha. You may share short excerpts with clear attribution and a link back to the original page."
+    ]
+  },
+  {
+    "path": "/tools/",
+    "lang": "en",
+    "main": 1,
+    "h1": 1,
+    "media": 0,
+    "passwordOrPayment": 0,
+    "unnamedImages": 0,
+    "formTypes": [
+      "search",
+      "search"
+    ],
+    "tableHeaders": [],
+    "langParts": [],
+    "mainTreeStart": [
+      "- main:",
+      "  - text: Practice tools",
+      "  - heading \"Buddhist Mindfulness Tools and Daily Practice Resources\" [level=1]",
+      "  - paragraph: Simple static tools for daily Buddhist-inspired reflection, quotes, meditation timing, breathing practice, and beginner mindfulness. Everything works in your browser without login or a database.",
+      "  - navigation \"Choose a practice tool\":",
+      "    - link \"Meditation timer\":",
+      "      - /url: \"#timer-heading\"",
+      "    - link \"Breathing timer\":"
+    ]
+  }
+]

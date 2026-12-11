@@ -2486,6 +2486,153 @@
         "manifestFiles": 881,
         "indexNowSubmitted": 2
       }
+    },
+    {
+      "id": "sitewide-phase-ii-2026-12-11",
+      "status": "AUTHORIZED_RELEASE_CANDIDATE",
+      "authorizedBy": "Echo Buddha owner, December 11 Phase II master execution directive",
+      "authorizedOn": "2026-12-11",
+      "baselineSha": "ef4b850e531344eac05f28c2f089150385fc143d",
+      "baselineProductionSha": "2380bff54a2d6164d5f12827f5f77d07b1e5e376",
+      "baselineEvidence": "docs/audits/sitewide-phase-ii-2026-12-11/PRE_RELEASE_BASELINE.json",
+      "baselineEvidenceSha256": "85aa77585dbca21a472bbfb9d212736561351697479301790ed48b71ddca7d6d",
+      "publicRouteRemovals": 0,
+      "indexStateChanges": 0,
+      "ownerChanges": 0,
+      "canonicalChanges": 0,
+      "scope": "Task-based learning library, alphabetical reference, training groups and study navigation, article and chapter contents, practice, question, quote and search discovery, build dependency remediation.",
+      "affectedRoutes": [
+        "/start-here/",
+        "/learn/ and learning, reference, handbook and question routes",
+        "/articles/ individual reading routes",
+        "/meditation/ and five-minute practice",
+        "/quotes/",
+        "/tools/",
+        "/search/",
+        "Site search overlay and collection filters"
+      ],
+      "approvedApplicationFiles": {
+        "package-lock.json": "247960d6c7b79a3017a49ee91e52797a8a0a4c5fe94519e8a088192a920b587b",
+        "package.json": "9ff129b57240197e115b8e9f72ff007fc148b01f0225b47fe1a8ae73fe344387",
+        "public/search.js": "6a639333f7735a6093f93308740c459c75f50acc44f047329b106db28562c350",
+        "src/components/ReadingContents.astro": "d8042fb8ecc564c3ac34b45ac7f96ffa67b8bddff3f6aad8b066fa5010257035",
+        "src/components/SectionLinks.astro": "e40f0ebb496d09a73ff3b63b1343eec45a9c35a6c4ec2fb43a79bbf72a721dbc",
+        "src/pages/articles/[slug].astro": "27e7203e093ddba3744046693ed22099a9a6542080cb3696c812744918d1cce2",
+        "src/pages/learn/[section]/[slug].astro": "a48578fc027b6234dff0ce5b280baa24ad480f3f44fe369c9d03fb1bcd116753",
+        "src/pages/learn/[section]/index.astro": "e6c05053f584d375dd896601a9603bcaba1908ffc0db1ac05fa05c949b037c2c",
+        "src/pages/learn/buddhism-for-beginners.astro": "0cbd88fd28ce26103bcc36ef1115f9fb78267612ddcaf7a1240cbdf5df93a1f0",
+        "src/pages/learn/buddhist-handbook/[slug].astro": "50e8b61f7dc6f40c4c7c5d96a147e9e1a01b69a5c52297c2a9a0e0e44de2e8b0",
+        "src/pages/learn/buddhist-handbook/index.astro": "75aa06495b48aadf474e4d090508d0b848d13f0f947cfabeb73eba078361a181",
+        "src/pages/learn/eightfold-path.astro": "30970511961b391b6d0e68a12e36ae7d06ad80c1db33d27633f0ef1deae8ab71",
+        "src/pages/learn/four-noble-truths.astro": "6e53eee5841be0c4f23dfe89f58e251a3b70a79431e933fe93090cb5f47821ae",
+        "src/pages/learn/index.astro": "d14aee82f25f8bcdb6e03b01ffb7b3bda613ce41024c202ffb6c698ba97aeeca",
+        "src/pages/learn/questions-about-buddhism.astro": "ada134f474a92214e3a05a922af03550655137a01e7eea9caceaa7646f68ecf2",
+        "src/pages/learn/questions-about-buddhism/[slug].astro": "46aaf2ea2b58da05fc7747693db7933e52d62e2e608c752b5bf8e28e26dbff8a",
+        "src/pages/meditation/[slug].astro": "7ee6eadc35bdddcba4c9fa864bac781c1d0f455d507600b4768b629757330ba4",
+        "src/pages/meditation/index.astro": "d671bebf6e13f1d40d11a8da1bcad2f7cb28d192e1146dc32c61d328c7a65f39",
+        "src/pages/quotes.astro": "592a3c37b763cb7da80153196062ad59b09ffddd2a03e574ef12a68c2857c08a",
+        "src/pages/search.astro": "7fb0db44e7153ee33bb604dc7e22993d617536bd4447337bafd589abb6fe6b8d",
+        "src/pages/start-here.astro": "f31df09e640d1d7f496a8a3e1830729ade1375db19602fe5dd95210ed2f986ed",
+        "src/pages/tools.astro": "86d2cdc83f03399c5a80e8718415e3105a606da8b9835b360a504ae5edc9055c"
+      },
+      "supersedesFiles": [
+        {
+          "file": "package-lock.json",
+          "interventionId": "four-noble-truths-2026-12-01",
+          "previousSha256": "be6a69497b6a1715ca00838c4e826cf15c67279f562ccfbd8f394400e9582f03"
+        },
+        {
+          "file": "package.json",
+          "interventionId": "four-noble-truths-2026-12-01",
+          "previousSha256": "ebd251037cd8b2536a6de990703c09999ec50127eab398969c228fb1d63f9059"
+        },
+        {
+          "file": "public/search.js",
+          "interventionId": "reader-experience-2026-12-11",
+          "previousSha256": "e56dbf457296ea835271b4807d4922b1b5f4b0f7c3c8ab9ce9082fecbf431408"
+        },
+        {
+          "file": "src/pages/articles/[slug].astro",
+          "interventionId": "reader-value-2026-12-10",
+          "previousSha256": "c993daa6da001be82c8a13eb377f93ce4c0a8464fd35b652d5eaf5f60546682f"
+        },
+        {
+          "file": "src/pages/learn/[section]/[slug].astro",
+          "interventionId": "immediate-publication-2026-12-11",
+          "previousSha256": "6bf4a4c53e9ae131bc8b8c4f175c7bb8a7004d0ee7c703651fc81cee34fca742"
+        },
+        {
+          "file": "src/pages/learn/[section]/index.astro",
+          "interventionId": "november-manuscript-refined-candidate-2026-11-14",
+          "previousSha256": "a2ad54db5608b12c52744bad14d1d0f41c132228d7aac5ee1200ded81ce50fc0"
+        },
+        {
+          "file": "src/pages/learn/buddhism-for-beginners.astro",
+          "interventionId": "production-transformation-2026-10-23",
+          "previousSha256": "8ad243a180472b6245d25a5ea5469b605b67c7ed86558e2799693e14db3b57c4"
+        },
+        {
+          "file": "src/pages/learn/buddhist-handbook/[slug].astro",
+          "interventionId": "handbook-part-three-2026-11-27",
+          "previousSha256": "8f0575986f5c090df14c76887a17ef5e2029acca5b291e1c4fb0b714eede2d1c"
+        },
+        {
+          "file": "src/pages/learn/buddhist-handbook/index.astro",
+          "interventionId": "handbook-part-three-2026-11-27",
+          "previousSha256": "b4cd2e5dad3807554ef6dfda751ca15483c2b59cd181ff1f0c71ebc5a8edb9d8"
+        },
+        {
+          "file": "src/pages/learn/eightfold-path.astro",
+          "interventionId": "four-noble-truths-2026-12-01",
+          "previousSha256": "b4aeb0d6de87facc68afe70176282755727c65f93c3baf6f2a5a5d0de0b53a3a"
+        },
+        {
+          "file": "src/pages/learn/four-noble-truths.astro",
+          "interventionId": "reader-experience-2026-12-11",
+          "previousSha256": "073b260542d0b7468f23a51ce6e2f3a8080b4efa3bca97f833d85be5955ccce1"
+        },
+        {
+          "file": "src/pages/learn/index.astro",
+          "interventionId": "handbook-part-three-2026-11-27",
+          "previousSha256": "484e852a76190548e3133e6b19458edc1ba29bb85961b2cbe91c873dcc61ca30"
+        },
+        {
+          "file": "src/pages/learn/questions-about-buddhism/[slug].astro",
+          "interventionId": "q8-kathavatthu-emphasis-fix-2026-11-02",
+          "previousSha256": "a0d74cc9232e81d8928215a0f815600d4ab0655e24d7bf62299a4eec0f63276b"
+        },
+        {
+          "file": "src/pages/meditation/[slug].astro",
+          "interventionId": "adsense-final-readiness-2026-11-11",
+          "previousSha256": "729b853264b57c212f90119a84a1eeb5679f70ca96eae6a32e3dfdeabf4406c1"
+        },
+        {
+          "file": "src/pages/meditation/index.astro",
+          "interventionId": "november-manuscript-refined-candidate-2026-11-14",
+          "previousSha256": "c7e593736fd35f547dd7e4a43e8a249d756970a2c66970f35d3532fa28b54c89"
+        },
+        {
+          "file": "src/pages/quotes.astro",
+          "interventionId": "november-manuscript-refined-candidate-2026-11-14",
+          "previousSha256": "1d13bc03719e9fa46b7bc1a901e61447227640349d9e1e2f33634180f3d7b255"
+        },
+        {
+          "file": "src/pages/search.astro",
+          "interventionId": "reader-experience-2026-12-11",
+          "previousSha256": "80aeb64ecea9a4bdc861f2ac08c8ea5eee0423d5a69d30e6401a4e71a5fe14d6"
+        },
+        {
+          "file": "src/pages/start-here.astro",
+          "interventionId": "november-manuscript-refined-candidate-2026-11-14",
+          "previousSha256": "fb41963a211f07b0bd7372fca173ca40d84c097a46f1c1401a295de033912ed9"
+        },
+        {
+          "file": "src/pages/tools.astro",
+          "interventionId": "reader-experience-2026-12-11",
+          "previousSha256": "aee5a5f53dd8c8edb111f009733a63da991d3c6c20da1a92a1e0aa02e98d415d"
+        }
+      ],
+      "measurementImpact": "Website navigation and presentation change. Begin the next comparison after confirmed deployment and finalized data."
     }
   ]
 }

@@ -1,4 +1,5 @@
 ---
+import SectionLinks from "../components/SectionLinks.astro";
 import { EDITION_COPY } from "../data/novemberEdition";
 import Layout from "../layouts/Layout.astro";
 import DailyReflectionCard from "../components/DailyReflectionCard.astro";
@@ -93,7 +94,11 @@ const jsonLd = [
         You do not need to understand every section of the site. Choose the reason you came, take one useful step,
         and return when you are ready.
       </p>
-      <a class="button" href="/learn/buddhism-for-beginners/">Start learning about Buddhism</a>
+      <SectionLinks label="Choose a first step" links={[
+        { label: "Start learning about Buddhism", href: "/learn/buddhism-for-beginners/" },
+        { label: "Choose a meditation", href: "/meditation/" },
+        { label: "Read today’s reflection", href: "/daily-reflections/today/" },
+      ]} />
     </div>
   </section>
 

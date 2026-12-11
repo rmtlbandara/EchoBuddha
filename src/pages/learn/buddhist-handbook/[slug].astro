@@ -1,4 +1,5 @@
 ---
+import ReadingContents from "../../../components/ReadingContents.astro";
 import Layout from "../../../layouts/Layout.astro";
 import Breadcrumbs from "../../../components/Breadcrumbs.astro";
 import EditorialStandardsLinks from "../../../components/EditorialStandardsLinks.astro";
@@ -89,6 +90,11 @@ const jsonLd = [
           <h2 id="key-takeaway-heading">{page.takeawayHeading ?? "Key Takeaway"}</h2>
           <p>{page.takeaway}</p>
         </aside>
+
+        <ReadingContents label="In this chapter" links={[
+          ...page.sections.map((section, index) => ({ label: section.heading, href: `#section-${index + 1}` })),
+          { label: "How the sources fit", href: "#sources-context-heading" }
+        ]} />
 
         {page.sections.map((section, index) => (
           <section aria-labelledby={`section-${index + 1}`}>
