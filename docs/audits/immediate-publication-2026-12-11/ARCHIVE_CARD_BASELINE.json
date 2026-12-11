@@ -1,0 +1,18 @@
+{
+  "baselineSha": "ebb4d43b550838d1745c479fd86e2aea4a5a9575",
+  "baselineProductionSha": "ebb4d43b550838d1745c479fd86e2aea4a5a9575",
+  "historicalInterventions": [
+    {
+      "id": "november-manuscript-refined-candidate-2026-11-14",
+      "sha256": "f133032a82eb107c9650011b4b4dbbe492e97746d67809dacee861a64fd88585"
+    },
+    {
+      "id": "immediate-publication-archive-reflow-2026-12-11",
+      "sha256": "b8e537354d2cdeee3c711e9902cb4d4c8ceacd00d54d233294c41ad236b9d053"
+    }
+  ],
+  "sourceHashes": {
+    "src/components/ArticleCard.astro": "55f34270854bf7f71fe923c0f0492cfedc92ffaf0ac9eecd0c6fb1765b66d04e",
+    "src/pages/articles/index.astro": "dfd4a681fc2798531941c20321bd9d422054e28a62b0e6b3228b31c5ccd8aa96"
+  }
+}

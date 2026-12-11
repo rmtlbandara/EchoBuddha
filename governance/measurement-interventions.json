@@ -2333,6 +2333,41 @@
         }
       ],
       "measurementImpact": "Narrow responsive corrections with no added events or eligibility changes."
+    },
+    {
+      "id": "study-archive-card-2026-12-11",
+      "status": "AUTHORIZED_RELEASE_CANDIDATE",
+      "authorizedBy": "Echo Buddha owner, request to format the study card like the other article cards",
+      "authorizedOn": "2026-12-11",
+      "baselineSha": "ebb4d43b550838d1745c479fd86e2aea4a5a9575",
+      "baselineProductionSha": "ebb4d43b550838d1745c479fd86e2aea4a5a9575",
+      "baselineEvidence": "docs/audits/immediate-publication-2026-12-11/ARCHIVE_CARD_BASELINE.json",
+      "baselineEvidenceSha256": "abbe7db830ab7b96a6586bca264c7fbd9a21376f2718a33528c3c341da2e95c9",
+      "publicRouteRemovals": 0,
+      "indexStateChanges": 0,
+      "ownerChanges": 0,
+      "canonicalChanges": 0,
+      "scope": "Render the existing published study with the shared article card.",
+      "affectedRoutes": [
+        "/articles/"
+      ],
+      "approvedApplicationFiles": {
+        "src/components/ArticleCard.astro": "7dbc67e83e889c2f3245b6e1e116016152dd18deb5d74604ab1ecc2fb07db591",
+        "src/pages/articles/index.astro": "bb10cb1f2aae0899bff44e72c06ed44b819212fed8a98d96e3bd699b5508eb5d"
+      },
+      "supersedesFiles": [
+        {
+          "file": "src/components/ArticleCard.astro",
+          "interventionId": "november-manuscript-refined-candidate-2026-11-14",
+          "previousSha256": "55f34270854bf7f71fe923c0f0492cfedc92ffaf0ac9eecd0c6fb1765b66d04e"
+        },
+        {
+          "file": "src/pages/articles/index.astro",
+          "interventionId": "immediate-publication-archive-reflow-2026-12-11",
+          "previousSha256": "dfd4a681fc2798531941c20321bd9d422054e28a62b0e6b3228b31c5ccd8aa96"
+        }
+      ],
+      "measurementImpact": "Existing archive placement, canonical and tracking are preserved."
     }
   ]
 }

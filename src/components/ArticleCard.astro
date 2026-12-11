@@ -2,56 +2,71 @@
 import ArticleShare from "./ArticleShare.astro";
 import ArticleImage from "./ArticleImage.astro";
 import { SITE, getArticleCategory, getArticleReadTime, type Article } from "../data/site";
+import type { LearningPage } from "../data/learn";
+import { getShareImage } from "../data/brand";
+import { countReadableWords, getReadTimeFromWordCount } from "../utils/publicationMetadata";
 
-type Props = {
-  article: Article;
+type Props = ({ article: Article; study?: never } | { study: LearningPage; article?: never }) & {
   showThumbnail?: boolean;
   showShare?: boolean;
 };
 
-const { article, showThumbnail = true, showShare = true } = Astro.props;
-const articleHref = article.content.length > 0 ? `/articles/${article.slug}/` : "";
+const { article, study, showThumbnail = true, showShare = true } = Astro.props;
+const { title, description } = article ?? study;
+const articleHref = study
+  ? `/learn/${study.section}/${study.slug}/`
+  : article.content.length > 0 ? `/articles/${article.slug}/` : "";
 const articleUrl = articleHref ? new URL(articleHref, SITE.url).toString() : SITE.url;
-const thumbnailUrl = article.thumbnail ? new URL(article.thumbnail, SITE.url).toString() : "";
-const category = getArticleCategory(article.category);
-const readTime = getArticleReadTime(article);
-const formattedDate = article.date ? new Intl.DateTimeFormat("en", {
-  month: "long",
-  day: "numeric",
-  year: "numeric"
-}).format(new Date(`${article.date}T00:00:00Z`)) : undefined;
+const studyImage = study && getShareImage(articleHref);
+const thumbnail = studyImage ? studyImage.path : article?.thumbnail;
+const thumbnailUrl = thumbnail ? new URL(thumbnail, SITE.url).toString() : "";
+const categoryName = study ? study.eyebrow : article.category;
+const categoryHref = study
+  ? `/learn/${study.section}/`
+  : `/articles/category/${getArticleCategory(article.category).slug}/`;
+const readTime = study
+  ? getReadTimeFromWordCount(countReadableWords([
+      study.intro, ...study.sections.flatMap(section => [section.heading, ...section.paragraphs]),
+      study.takeaway, study.practice
+    ].join(" ")))
+  : getArticleReadTime(article);
+const date = study ? study.publishedDate : article.date;
+const formattedDate = date && new Intl.DateTimeFormat("en", {
+  month: "long", day: "numeric", year: "numeric", timeZone: "UTC"
+}).format(new Date(`${date}T00:00:00Z`));
 ---
 
 <article class="article-card surface">
   {articleHref ? (
-    <a class="article-art" href={articleHref} aria-label={`Read ${article.title}`}>
-      {showThumbnail && (
-        <ArticleImage src={article.thumbnail} alt={article.imageAlt} />
+    <a class="article-art" href={articleHref} aria-label={`Read ${title}`}>
+      {showThumbnail && studyImage && (
+        <img src={studyImage.path} width={studyImage.width} height={studyImage.height} alt={studyImage.alt} loading="lazy" decoding="async" />
       )}
+      {showThumbnail && article && <ArticleImage src={article.thumbnail} alt={article.imageAlt} />}
     </a>
   ) : (
     <div class="article-art">
-      {showThumbnail && (
+      {showThumbnail && article && (
         <ArticleImage src={article.thumbnail} alt={article.imageAlt} />
       )}
     </div>
   )}
   <div class="article-body">
     <p class="article-kicker">
-      <a href={`/articles/category/${category.slug}/`}>{article.category}</a>
+      <a href={categoryHref}>{categoryName}</a>
     </p>
     <h3>
-      {articleHref ? <a href={articleHref}>{article.title}</a> : article.title}
+      {articleHref ? <a href={articleHref}>{title}</a> : title}
     </h3>
-    <p>{article.description}</p>
+    <p>{description}</p>
     <div class="article-details">
-      {article.date && <time datetime={article.date}>{formattedDate}</time>}
+      {date && <time datetime={date}>{formattedDate}</time>}
       <span>{readTime}</span>
       {!articleHref && <span>Preview</span>}
       {articleHref && showShare && (
         <ArticleShare
-          title={article.title}
-          description={article.description}
+          title={title}
+          description={description}
           url={articleUrl}
           image={thumbnailUrl}
           variant="card"

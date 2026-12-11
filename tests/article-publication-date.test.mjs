@@ -57,6 +57,10 @@ test("every listing card preserves the publication date exposed by its article",
 
 test("the immediate source study carries its actual date through discovery", () => {
   const study = "/learn/sutta-for-daily-life/giving-with-care-an-5-148/";
+  const [card] = cards(read("/articles/"));
+  assert.ok(card.includes(`class="article-art" href="${study}"`), "Study thumbnail opens the canonical page");
+  assert.match(card, /class="article-details"[^>]*>[\s\S]*?\d+ min read/);
+  assert.ok(card.includes(`data-copy-url="https://echobuddha.com${study}"`));
   const date = "2026-12-11";
   const markup = read(study);
   assert.ok(markup.includes(`property="article:published_time" content="${date}"`));
