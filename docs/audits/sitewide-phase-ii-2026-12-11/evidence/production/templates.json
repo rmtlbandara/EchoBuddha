@@ -1,0 +1,289 @@
+{
+  "sha": "1781d6fe3879680933f46adffac87090f25094c9",
+  "results": [
+    {
+      "path": "/missing-audit-url/",
+      "status": 404,
+      "h1": "Page Not Found",
+      "overflow": []
+    },
+    {
+      "path": "/about/",
+      "status": 200,
+      "h1": "About Echo Buddha",
+      "overflow": []
+    },
+    {
+      "path": "/articles/right-speech-buddhism/",
+      "status": 200,
+      "h1": "Right Speech in Buddhism: How to Speak with Kindness and Awareness",
+      "overflow": []
+    },
+    {
+      "path": "/articles/category/buddhist-wisdom/",
+      "status": 200,
+      "h1": "Buddhist Wisdom Articles",
+      "overflow": []
+    },
+    {
+      "path": "/articles/",
+      "status": 200,
+      "h1": "Articles and Blog",
+      "overflow": []
+    },
+    {
+      "path": "/authors/echo-buddha-editorial/",
+      "status": 200,
+      "h1": "Echo Buddha Editorial",
+      "overflow": []
+    },
+    {
+      "path": "/buddhist-sources-and-citations/",
+      "status": 200,
+      "h1": "Buddhist Sources and Citations",
+      "overflow": []
+    },
+    {
+      "path": "/contact/",
+      "status": 200,
+      "h1": "Contact Echo Buddha",
+      "overflow": []
+    },
+    {
+      "path": "/corrections/",
+      "status": 200,
+      "h1": "Corrections and Editorial Updates",
+      "overflow": []
+    },
+    {
+      "path": "/daily-reflections/a-promise-needs-an-answer/",
+      "status": 200,
+      "h1": "A Promise Needs an Answer",
+      "overflow": []
+    },
+    {
+      "path": "/daily-reflections/",
+      "status": 200,
+      "h1": "Daily Buddhist Reflections for Mindful Living",
+      "overflow": []
+    },
+    {
+      "path": "/daily-reflections/today/",
+      "status": 200,
+      "h1": "Today's Buddhist Reflection Prompt",
+      "overflow": []
+    },
+    {
+      "path": "/disclaimer/",
+      "status": 200,
+      "h1": "Disclaimer",
+      "overflow": []
+    },
+    {
+      "path": "/editorial-policy/",
+      "status": 200,
+      "h1": "Editorial Policy",
+      "overflow": []
+    },
+    {
+      "path": "/how-echo-buddha-creates-content/",
+      "status": 200,
+      "h1": "How Echo Buddha Creates Content",
+      "overflow": []
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "h1": "Buddhist Wisdom for Everyday Life",
+      "overflow": []
+    },
+    {
+      "path": "/learn/buddhism-101/a-simple-daily-buddhist-practice/",
+      "status": 200,
+      "h1": "A Simple Daily Buddhist Practice",
+      "overflow": []
+    },
+    {
+      "path": "/learn/buddhism-101/",
+      "status": 200,
+      "h1": "Buddhism 101",
+      "overflow": []
+    },
+    {
+      "path": "/learn/buddhism-for-beginners/",
+      "status": 200,
+      "h1": "Buddhism for Beginners",
+      "overflow": []
+    },
+    {
+      "path": "/learn/buddhist-dictionary/metta/",
+      "status": 200,
+      "h1": "Metta",
+      "overflow": []
+    },
+    {
+      "path": "/learn/buddhist-dictionary/",
+      "status": 200,
+      "h1": "Buddhist Dictionary",
+      "overflow": []
+    },
+    {
+      "path": "/learn/buddhist-handbook/taking-refuge-triple-gem/",
+      "status": 200,
+      "h1": "Taking Refuge in the Triple Gem",
+      "overflow": []
+    },
+    {
+      "path": "/learn/buddhist-handbook/",
+      "status": 200,
+      "h1": "Buddhist Life & Practice Handbook",
+      "overflow": []
+    },
+    {
+      "path": "/learn/buddhist-resources/",
+      "status": 200,
+      "h1": "Buddhist Resources",
+      "overflow": []
+    },
+    {
+      "path": "/learn/dhammapada-reflections/avoid-evil-do-good-purify-the-mind/",
+      "status": 200,
+      "h1": "Avoid Evil, Do Good, Purify the Mind",
+      "overflow": []
+    },
+    {
+      "path": "/learn/dhammapada-reflections/",
+      "status": 200,
+      "h1": "Dhammapada Reflections",
+      "overflow": []
+    },
+    {
+      "path": "/learn/eightfold-path/",
+      "status": 200,
+      "h1": "The Noble Eightfold Path for Daily Life",
+      "overflow": []
+    },
+    {
+      "path": "/learn/four-noble-truths/",
+      "status": 200,
+      "h1": "The Four Noble Truths: A Complete Study Guide",
+      "overflow": []
+    },
+    {
+      "path": "/learn/",
+      "status": 200,
+      "h1": "Learn Buddhist Wisdom for Daily Life",
+      "overflow": []
+    },
+    {
+      "path": "/learn/questions-about-buddhism/appatimo-and-buddha-images/",
+      "status": 200,
+      "h1": "Can Buddha Images Represent the Buddha If the Tathāgata Is Called Appaṭimo?",
+      "overflow": []
+    },
+    {
+      "path": "/learn/questions-about-buddhism/",
+      "status": 200,
+      "h1": "Questions About Buddhism",
+      "overflow": []
+    },
+    {
+      "path": "/learn/sutta-for-daily-life/giving-with-care-an-5-148/",
+      "status": 200,
+      "h1": "Before you give, ask what the gift will ask of its recipient",
+      "overflow": []
+    },
+    {
+      "path": "/learn/sutta-for-daily-life/",
+      "status": 200,
+      "h1": "Sutta for Daily Life",
+      "overflow": []
+    },
+    {
+      "path": "/meditation/5-minute-meditation-practice/",
+      "status": 200,
+      "h1": "5-Minute Meditation Practice",
+      "overflow": []
+    },
+    {
+      "path": "/meditation/",
+      "status": 200,
+      "h1": "Beginner Meditation Guides and Mindfulness Practices",
+      "overflow": []
+    },
+    {
+      "path": "/meditation-guide/",
+      "status": 200,
+      "h1": "Meditation Guide for Beginners",
+      "overflow": []
+    },
+    {
+      "path": "/meditation-safety/",
+      "status": 200,
+      "h1": "Meditation Safety and Gentle Practice",
+      "overflow": []
+    },
+    {
+      "path": "/mindful-living/",
+      "status": 200,
+      "h1": "Mindful Living with Buddhist Wisdom",
+      "overflow": []
+    },
+    {
+      "path": "/privacy-policy/",
+      "status": 200,
+      "h1": "Privacy Policy",
+      "overflow": []
+    },
+    {
+      "path": "/quote-attribution-policy/",
+      "status": 200,
+      "h1": "Quote Attribution Policy",
+      "overflow": []
+    },
+    {
+      "path": "/quotes/awareness/acceptance-before-next-step/",
+      "status": 200,
+      "h1": "Acceptance Mindfulness Quote: Naming the Moment Clearly",
+      "overflow": []
+    },
+    {
+      "path": "/quotes/awareness/",
+      "status": 200,
+      "h1": "Original Awareness Quotes",
+      "overflow": []
+    },
+    {
+      "path": "/quotes/",
+      "status": 200,
+      "h1": "Original Buddhist-Inspired Quotes",
+      "overflow": []
+    },
+    {
+      "path": "/search/",
+      "status": 200,
+      "h1": "Search Echo Buddha",
+      "overflow": []
+    },
+    {
+      "path": "/start-here/",
+      "status": 200,
+      "h1": "Begin Your Buddhist Wisdom and Mindfulness Journey",
+      "overflow": []
+    },
+    {
+      "path": "/terms-of-use/",
+      "status": 200,
+      "h1": "Terms of Use",
+      "overflow": []
+    },
+    {
+      "path": "/tools/",
+      "status": 200,
+      "h1": "Buddhist Mindfulness Tools and Daily Practice Resources",
+      "overflow": []
+    }
+  ],
+  "errors": [],
+  "resources": []
+}

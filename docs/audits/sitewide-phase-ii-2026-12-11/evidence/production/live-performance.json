@@ -1,0 +1,146 @@
+[
+  {
+    "path": "/",
+    "form": "mobile",
+    "fetchTime": "2026-12-11T15:05:22.536Z",
+    "lighthouseVersion": "13.5.0",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcpMs": 1729,
+    "cls": 0,
+    "tbtMs": 0,
+    "transferBytes": 135091,
+    "externalScriptBytes": 4397,
+    "requests": 11
+  },
+  {
+    "path": "/",
+    "form": "desktop",
+    "fetchTime": "2026-12-11T15:05:34.707Z",
+    "lighthouseVersion": "13.5.0",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcpMs": 468,
+    "cls": 0,
+    "tbtMs": 0,
+    "transferBytes": 168610,
+    "externalScriptBytes": 4396,
+    "requests": 13
+  },
+  {
+    "path": "/learn/",
+    "form": "mobile",
+    "fetchTime": "2026-12-11T15:05:46.533Z",
+    "lighthouseVersion": "13.5.0",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcpMs": 1670,
+    "cls": 0,
+    "tbtMs": 0,
+    "transferBytes": 112658,
+    "externalScriptBytes": 4434,
+    "requests": 9
+  },
+  {
+    "path": "/learn/",
+    "form": "desktop",
+    "fetchTime": "2026-12-11T15:05:58.402Z",
+    "lighthouseVersion": "13.5.0",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcpMs": 455,
+    "cls": 0,
+    "tbtMs": 0,
+    "transferBytes": 112607,
+    "externalScriptBytes": 4391,
+    "requests": 9
+  },
+  {
+    "path": "/learn/buddhist-dictionary/",
+    "form": "mobile",
+    "fetchTime": "2026-12-11T15:06:10.003Z",
+    "lighthouseVersion": "13.5.0",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcpMs": 1710,
+    "cls": 0.001734273664773513,
+    "tbtMs": 0,
+    "transferBytes": 60784,
+    "externalScriptBytes": 4398,
+    "requests": 8
+  },
+  {
+    "path": "/learn/buddhist-dictionary/",
+    "form": "desktop",
+    "fetchTime": "2026-12-11T15:06:21.790Z",
+    "lighthouseVersion": "13.5.0",
+    "scores": {
+      "performance": 96,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcpMs": 1053,
+    "cls": 0,
+    "tbtMs": 0,
+    "transferBytes": 60835,
+    "externalScriptBytes": 4395,
+    "requests": 8
+  },
+  {
+    "path": "/articles/",
+    "form": "mobile",
+    "fetchTime": "2026-12-11T15:06:34.788Z",
+    "lighthouseVersion": "13.5.0",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcpMs": 1748,
+    "cls": 0,
+    "tbtMs": 0,
+    "transferBytes": 210053,
+    "externalScriptBytes": 4394,
+    "requests": 12
+  },
+  {
+    "path": "/articles/",
+    "form": "desktop",
+    "fetchTime": "2026-12-11T15:06:47.372Z",
+    "lighthouseVersion": "13.5.0",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcpMs": 523,
+    "cls": 0,
+    "tbtMs": 0,
+    "transferBytes": 236053,
+    "externalScriptBytes": 4392,
+    "requests": 19
+  }
+]

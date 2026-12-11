@@ -1,0 +1,17 @@
+{
+  "release": {
+    "schemaVersion": 1,
+    "sha": "1781d6fe3879680933f46adffac87090f25094c9",
+    "ref": "refs/heads/main",
+    "builtAt": "2026-12-11T15:02:33.886Z"
+  },
+  "artifact": "4f1b2dd1d4f96a84124c9ec4457a2ec944cbafb5607027c88fd087e8b273dcaa",
+  "manifestFiles": 883,
+  "configFiles": 2,
+  "checked": 881,
+  "exact": 880,
+  "html": 380,
+  "htmlExact": 380,
+  "edgeRobots": true,
+  "issues": []
+}

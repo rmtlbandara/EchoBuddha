@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "status": "PASS_PRODUCTION_DEPLOYED_EXTERNAL_OUTCOMES_PENDING",
+  "sha": "1781d6fe3879680933f46adffac87090f25094c9",
+  "sourcePullRequest": 134,
+  "sourceBranch": "codex/archive-cards-and-footer",
+  "sourcePrHeadSha": "c2c932b8436da56ab3ae43cf8bf3f1f411594b34",
+  "sourcePrRunId": 48807584384,
+  "exactMainRunId": 48808821529,
+  "githubRunId": 48808875607,
+  "githubDeploymentId": 8474676394,
+  "githubSuccessStatusId": 24570961728,
+  "cloudflareDeploymentId": "36e9ee89-1bd8-4e70-b1e2-3601b7b5d665",
+  "cloudflareVersionId": "39eecd2c-6b0f-4584-a165-0382d056dcd5",
+  "trafficPercent": 100,
+  "deployedAt": "2026-12-11T15:03:50.990157Z",
+  "builtAt": "2026-12-11T15:02:33.886Z",
+  "publicParity": {
+    "release": {
+      "schemaVersion": 1,
+      "sha": "1781d6fe3879680933f46adffac87090f25094c9",
+      "ref": "refs/heads/main",
+      "builtAt": "2026-12-11T15:02:33.886Z"
+    },
+    "artifact": "4f1b2dd1d4f96a84124c9ec4457a2ec944cbafb5607027c88fd087e8b273dcaa",
+    "manifestFiles": 883,
+    "configFiles": 2,
+    "checked": 881,
+    "exact": 880,
+    "html": 380,
+    "htmlExact": 380,
+    "edgeRobots": true,
+    "issues": []
+  },
+  "smoke": {
+    "passed": 15,
+    "failed": 0,
+    "independentRunId": 48809283798,
+    "independentPassed": 15,
+    "independentFailed": 0
+  },
+  "indexNow": {
+    "status": "SUBMITTED",
+    "httpStatus": 200,
+    "submitted": 1,
+    "manifestVerificationAttempts": 1,
+    "checkedAt": "2026-12-11T15:03:57.257Z",
+    "indexingGuaranteed": false,
+    "urls": [
+      {
+        "url": "https://echobuddha.com/articles/",
+        "kind": "updated"
+      }
+    ]
+  },
+  "rollback": {
+    "sha": "051eee103e4457fd1296ac8e41e9a581595ca1e4",
+    "cloudflareVersionId": "749f7d1d-a68e-4f43-8adf-b117bb70d691"
+  },
+  "measurement": {
+    "timeZone": "America/Los_Angeles",
+    "excludedDeploymentDay": "2026-12-11",
+    "stablePostWindowStart": "2026-12-12",
+    "stablePostWindowEnd": "2027-01-08",
+    "earliestFinalReview": "2027-01-11"
+  }
+}
