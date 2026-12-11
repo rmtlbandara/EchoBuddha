@@ -8,6 +8,11 @@ on:
         required: true
         type: string
 
+      indexnow_urls:
+        description: Reviewed canonical URLs to notify, separated by spaces (blank skips notification)
+        required: false
+        type: string
+
 permissions:
   contents: read
 
@@ -113,6 +118,8 @@ jobs:
         run: node scripts/verify-release-manifest.mjs .release
 
       - name: Plan IndexNow notifications against current production
+        env:
+          INDEXNOW_REVIEWED_URLS: ${{ inputs.indexnow_urls }}
         run: node scripts/indexnow.mjs plan .release/dist .artifacts/indexnow/plan.json
 
       - name: Deploy exact artifact to Cloudflare

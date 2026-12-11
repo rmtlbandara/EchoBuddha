@@ -89,6 +89,17 @@ export function createPlan(target, previous) {
   return { schemaVersion: 1, origin: ORIGIN, bootstrap: !previous, target, changes };
 }
 
+export function scopePlan(plan, reviewedUrls) {
+  const urls = reviewedUrls.trim().split(/\s+/).filter(Boolean);
+  const changed = new Set(plan.changes.map(({ url }) => url));
+  for (const url of urls) {
+    validateUrl(url);
+    assert.ok(changed.has(url), `Reviewed URL is absent from the release changes: ${url}`);
+  }
+  const approved = new Set(urls);
+  return { ...plan, changes: plan.changes.filter(({ url }) => approved.has(url)) };
+}
+
 export async function preparePlan(target, fetcher = fetch) {
   const response = await get(`${ORIGIN}${MANIFEST_PATH}`, fetcher);
   if (response.status === 404) return createPlan(target, null);
@@ -190,7 +201,9 @@ if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.ar
     console.log(`IndexNow ownership proof and manifest built for ${buildManifest(input).pages.length} sitemap URLs.`);
   } else if (command === "plan" && input && output) {
     const target = JSON.parse(fs.readFileSync(path.join(input, MANIFEST_PATH.slice(1)), "utf8"));
-    const plan = await preparePlan(target);
+    const fullPlan = await preparePlan(target);
+    const scope = process.env.INDEXNOW_REVIEWED_URLS;
+    const plan = scope === undefined ? fullPlan : scopePlan(fullPlan, scope);
     writeJson(output, plan);
     console.log(`IndexNow plan: ${plan.changes.length} changed URLs; bootstrap=${plan.bootstrap}. No submissions sent.`);
   } else if (command === "submit" && input && output) {
