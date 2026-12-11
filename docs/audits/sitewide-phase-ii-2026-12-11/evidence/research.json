@@ -1,0 +1,215 @@
+[
+  {
+    "name": "WCAG reflow",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html",
+    "headings": [
+      "Understanding SC 1.4.10\nReflow (Level AA)",
+      "In Brief",
+      "Success Criterion (SC)",
+      "Intent",
+      "Basic text reflow",
+      "Reflowing websites and web applications"
+    ],
+    "title": "Understanding Success Criterion 1.4.10: Reflow | WAI | W3C"
+  },
+  {
+    "name": "WAI page structures",
+    "url": "https://www.w3.org/WAI/tutorials/page-structure/",
+    "headings": [
+      "Page Structure Tutorial",
+      "Why is this important?",
+      "Help improve this page"
+    ],
+    "title": "Page Structure Tutorial | Web Accessibility Initiative (WAI) | W3C"
+  },
+  {
+    "name": "Astro islands",
+    "url": "https://docs.astro.build/en/concepts/islands/",
+    "headings": [
+      "Islands architecture",
+      "A brief history",
+      "What is an island?",
+      "Island components",
+      "Client islands",
+      "Server islands"
+    ],
+    "title": "Islands architecture | Docs"
+  },
+  {
+    "name": "Web Vitals",
+    "url": "https://web.dev/articles/vitals",
+    "headings": [
+      "Web Vitals ",
+      "Overview",
+      "Core Web Vitals",
+      "Other Web Vitals",
+      "Changes to Web Vitals"
+    ],
+    "title": "Web Vitals  |  Articles  |  web.dev"
+  },
+  {
+    "name": "Lighthouse",
+    "url": "https://developer.chrome.com/docs/lighthouse/overview",
+    "headings": [
+      "Introduction to Lighthouse ",
+      "Get started",
+      "Share and view reports online",
+      "Lighthouse extensibility",
+      "Integrate Lighthouse",
+      "Contribute to Lighthouse"
+    ],
+    "title": "Introduction to Lighthouse  |  Chrome for Developers"
+  },
+  {
+    "name": "Native disclosure",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details",
+    "headings": [
+      "<details> HTML details disclosure element",
+      "In this article",
+      "Try it",
+      "Attributes",
+      "Usage notes",
+      "Examples"
+    ],
+    "title": "<details> HTML details disclosure element - HTML | MDN"
+  },
+  {
+    "name": "Link text",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable",
+    "headings": [
+      "Link best practices for Google",
+      "Make your links crawlable",
+      "Anchor text placement",
+      "Write good anchor text",
+      "Internal links: cross-reference your own content",
+      "External links: link to other sites"
+    ],
+    "title": "SEO Link Best Practices for Google | Google Search Central  |  Documentation  |  Google for Developers"
+  },
+  {
+    "name": "AdSense readiness",
+    "url": "https://support.google.com/adsense/answer/7299563",
+    "headings": [
+      "Before you sign up",
+      "Make sure your site's pages are ready for AdSense",
+      "What's special about your pages?",
+      "Do your pages have clear, easy-to-use navigation?",
+      "Do your pages have unique and interesting content?",
+      "Ready for AdSense?"
+    ],
+    "title": "Make sure your site's pages are ready for AdSense - Google AdSense Help"
+  },
+  {
+    "name": "Bing Webmaster",
+    "url": "https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a",
+    "headings": [],
+    "title": "Help - Bing Webmaster Tools"
+  },
+  {
+    "name": "Workers versions",
+    "url": "https://developers.cloudflare.com/workers/configuration/versions-and-deployments/",
+    "headings": [
+      "Versions & deployments",
+      "Versions",
+      "Deployments",
+      "Default behavior",
+      "View versions and deployments",
+      "Next steps"
+    ],
+    "title": "Versions & deployments · Cloudflare Workers docs"
+  },
+  {
+    "name": "Information scent",
+    "url": "https://www.nngroup.com/articles/information-scent/",
+    "headings": [
+      "Information Scent: How Users Decide Where to Go Next",
+      "In This Article:",
+      "What Is Information Scent?",
+      "What Makes Up Information Scent",
+      "Social Foraging: Word of Mouth and Recommendations from Others",
+      "Why Click Bait Doesn’t Work in the Long Run"
+    ],
+    "title": "Information Scent: How Users Decide Where to Go Next - NN/G"
+  },
+  {
+    "name": "Discourse",
+    "url": "https://suttacentral.net/sn45.8/en/sujato",
+    "headings": [],
+    "title": "sutta—SuttaCentral"
+  },
+  {
+    "name": "Access to Insight",
+    "url": "https://www.accesstoinsight.org/glossary.html",
+    "headings": [],
+    "title": "A Glossary of Pali and Buddhist Terms"
+  },
+  {
+    "name": "BPS",
+    "url": "https://www.bps.lk/",
+    "headings": [],
+    "title": "Buddhist Publication Society Inc. - For authentic literature on Theravada Buddhism"
+  },
+  {
+    "name": "Dhammatalks",
+    "url": "https://www.dhammatalks.org/",
+    "headings": [
+      "Welcome.",
+      "Search",
+      "What’s New",
+      "The Gift of Dhamma",
+      "About",
+      "For Beginners"
+    ],
+    "title": "Home | dhammatalks.org"
+  },
+  {
+    "name": "Plum Village",
+    "url": "https://plumvillage.org/",
+    "headings": [
+      "What is happening",
+      "Mindfulness and Celebration",
+      "Sangha Stories / Love is Liberation",
+      "Retreats / We Are Here for You",
+      "Engaged Buddhism / The Order of Interbeing",
+      "Upcoming Retreats"
+    ],
+    "title": "The Plum Village Tradition of Zen Master Thich Nhat Hanh"
+  },
+  {
+    "name": "Tricycle",
+    "url": "https://tricycle.org/beginners/",
+    "headings": [
+      "Buddhism for Beginners",
+      "SUBSCRIBE TODAY",
+      "WEEKLY NEWSLETTER",
+      "DONATE NOW"
+    ],
+    "title": "Buddhism for Beginners: A Free Offering from Tricycle"
+  },
+  {
+    "name": "Lion’s Roar",
+    "url": "https://www.lionsroar.com/",
+    "headings": [
+      "Explore Lion’s Roar",
+      "MEDITATION",
+      "MINDFUL LIVING",
+      "BUDDHIST TEACHINGS",
+      "HEART ADVICE",
+      "Two Quietly Powerful Practices"
+    ],
+    "title": "Home | Lion’s Roar"
+  },
+  {
+    "name": "GOV.UK directory",
+    "url": "https://www.gov.uk/browse",
+    "headings": [
+      "Services and information",
+      "Benefits",
+      "Births, deaths, marriages and care",
+      "Business and self-employed",
+      "Childcare and parenting",
+      "Citizenship and living in the UK"
+    ],
+    "title": "Services and information - GOV.UK"
+  }
+]

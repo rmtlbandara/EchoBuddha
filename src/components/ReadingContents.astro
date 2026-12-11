@@ -1,0 +1,38 @@
+---
+interface Props {
+  label: string;
+  links: { href: string; label: string }[];
+}
+const { label, links } = Astro.props;
+---
+{links.length > 0 && (
+  <details class="reading-contents">
+    <summary>{label}</summary>
+    <nav aria-label={label}>
+      <ol>
+        {links.map((link) => (
+          <li class:list={{ "already-numbered": /^\s*\d+(?:\.\d+)*[.)]?\s+/.test(link.label) }}>
+            <a href={link.href}>{link.label}</a>
+          </li>
+        ))}
+      </ol>
+    </nav>
+  </details>
+)}
+<style>
+  .reading-contents {
+    margin-block: 1rem 1.4rem;
+    border-block: 1px solid var(--color-line);
+  }
+  summary {
+    padding-block: .8rem;
+    font-family: var(--font-serif);
+    font-size: 1.18rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .already-numbered { list-style: none; }
+  ol { margin: 0 0 1rem; padding-inline-start: 1.4rem; }
+  li + li { margin-block-start: .45rem; }
+  a { text-underline-offset: .18em; }
+</style>

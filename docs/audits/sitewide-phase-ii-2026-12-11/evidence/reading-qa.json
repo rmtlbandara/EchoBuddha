@@ -1,0 +1,33 @@
+{
+  "routes": 380,
+  "overflow": [],
+  "emptyAlts": [],
+  "pageErrors": [],
+  "statusErrors": [],
+  "textSpacing": [],
+  "landscape": [],
+  "fonts": [
+    {
+      "face": "Georgia",
+      "available": true,
+      "glyphRun": 1100.40234375,
+      "headingHeight": 37.109375
+    },
+    {
+      "face": "Palatino",
+      "available": true,
+      "glyphRun": 1110.5625,
+      "headingHeight": 37.109375
+    },
+    {
+      "face": "Times New Roman",
+      "available": true,
+      "glyphRun": 998.33203125,
+      "headingHeight": 37.109375
+    }
+  ],
+  "states": [
+    "Active Learn in mobile menu",
+    "Keyboard search overlay with mett\u0101 results"
+  ]
+}

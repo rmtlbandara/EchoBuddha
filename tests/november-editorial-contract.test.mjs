@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import { mainContent, metaContent, canonicalHref } from '../scripts/content-audit-lib.mjs';
+import { resolveInterventions } from '../scripts/measurement-interventions.mjs';
+const interventions = resolveInterventions(JSON.parse(fs.readFileSync('governance/measurement-interventions.json')), fs.readFileSync);
 const dir = 'docs/audits/editorial-implementation-2026-11-13';
 const baseline = JSON.parse(fs.readFileSync(`${dir}/PRE_RELEASE_BASELINE.json`));
 const previous = JSON.parse(fs.readFileSync(`${dir}/baseline-routes.json`));
@@ -27,7 +29,14 @@ test('November candidate preserves every protected library body and its metadata
   for (const expected of baseline.protectedRoutes) {
     const actual = html(expected.route);
     if (![questionHub, q9Route, handbookHub].includes(expected.route)) {
-      const body = mainContent(actual);
+      // Preserve the full historical body hash after removing only the Phase II
+      // navigation insertion in these two protected templates.
+      let body = mainContent(actual);
+      if (expected.route.startsWith(handbookHub)) {
+        body = body.replace(/<details class="reading-contents"[^>]*>[\s\S]*?<\/details>/, '');
+      } else if (expected.route.startsWith(questionHub)) {
+        body = body.replace(/<nav class="section-links" aria-label="Read this answer"[^>]*>[\s\S]*?<\/nav>/, '');
+      }
       const originalBody = expected.route === householdChapter
         ? body.replace(/<a class="surface chapter-navigation__next" href="\/learn\/buddhist-handbook\/ten-unwholesome-actions\/"[^>]*><span[^>]*>Next chapter<\/span><strong[^>]*>The Ten Unwholesome Actions<\/strong><\/a>/, "")
         : body;
@@ -43,7 +52,7 @@ test('November candidate preserves every protected library body and its metadata
     assert.equal(/noindex/.test(metaContent(actual,'robots')), expected.noindex, expected.route);
   }
   for (const file of ['src/pages/learn/questions-about-buddhism.astro','src/pages/learn/questions-about-buddhism/[slug].astro']) {
-    assert.equal(hash(fs.readFileSync(file)), baseline.fileHashes[file], file);
+    assert.equal(hash(fs.readFileSync(file)), interventions.get(file)?.hash ?? baseline.fileHashes[file], file);
   }
 });
 

@@ -1,4 +1,5 @@
 ---
+import SectionLinks from "../../../components/SectionLinks.astro";
 import Layout from "../../../layouts/Layout.astro";
 import Breadcrumbs from "../../../components/Breadcrumbs.astro";
 import EditorialStandardsLinks from "../../../components/EditorialStandardsLinks.astro";
@@ -73,6 +74,10 @@ const jsonLd = [
         <span class="eyebrow">{question.eyebrow}</span>
         <h1>{question.title}</h1>
         <p class="lede">{question.intro}</p>
+      <SectionLinks label="Read this answer" links={[
+        { label: "Short answer", href: "#short-answer-heading" },
+        { label: "Sources and context", href: "#sources-context-heading" },
+      ]} />
         <div class="article-meta question-meta">
           <span>By <a href="/authors/echo-buddha-editorial/" rel="author">{SITE.author}</a></span>
           <span>Published <time datetime={question.publishedDate}>{formatPublicationDate(question.publishedDate)}</time></span>

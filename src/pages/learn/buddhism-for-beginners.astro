@@ -1,4 +1,5 @@
 ---
+import SectionLinks from "../../components/SectionLinks.astro";
 import TopicGuide from "../../components/TopicGuide.astro";
 import { getTopicGuide } from "../../data/topicGuides";
 import { getShareImage } from "../../data/brand";
@@ -104,6 +105,10 @@ const jsonLd = [
         Buddhism is a path of understanding suffering, reducing harm, training attention, and cultivating wisdom and
         compassion. Begin here slowly: learn one teaching, test it in one ordinary moment, then continue.
       </p>
+      <SectionLinks label="Begin studying" links={[
+        { label: "Read the first lesson", href: "/learn/buddhism-101/who-was-the-buddha/" },
+        { label: "Follow the seven-day path", href: "#first-week" },
+      ]} />
       <p class="page-role-note">
         This is the main beginner learning hub. <a href="/start-here/">Start Here</a> is the orientation page for
         choosing a path through the site; this page is the study hub for Buddhist basics.
@@ -151,7 +156,7 @@ const jsonLd = [
       <div class="section-heading">
         <div>
           <span class="eyebrow">First week</span>
-          <h2>A Simple 7-Day First Path</h2>
+          <h2 id="first-week">A Simple 7-Day First Path</h2>
         </div>
         <a href="/start-here/">Need orientation?</a>
       </div>

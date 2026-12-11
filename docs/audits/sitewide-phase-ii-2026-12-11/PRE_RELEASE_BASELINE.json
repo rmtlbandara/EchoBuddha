@@ -1,0 +1,66 @@
+{
+  "baselineSha": "ef4b850e531344eac05f28c2f089150385fc143d",
+  "baselineProductionSha": "2380bff54a2d6164d5f12827f5f77d07b1e5e376",
+  "cloudflareVersion": "5ee48ad8-817a-461d-8eeb-f0cb56ac8c18",
+  "sitemapCount": 182,
+  "historicalInterventions": [
+    {
+      "id": "four-noble-truths-2026-12-01",
+      "sha256": "c8ba63a9c8c4ac645be91ebec47d3f71f642dc8cc4055cb23f5d0eb099441581"
+    },
+    {
+      "id": "reader-experience-2026-12-11",
+      "sha256": "614889c047987654a869ca8b2c9b43ae5703336945cc9946b6064aae8ca7f7a9"
+    },
+    {
+      "id": "reader-value-2026-12-10",
+      "sha256": "bc099f8acb39e9d3923112868f86519bb33d75cb01f2b1a806310c8a7e175fc5"
+    },
+    {
+      "id": "immediate-publication-2026-12-11",
+      "sha256": "59786dcd97b6977dff80c3467b56b87ad92d61c20d0bc359f1c00427f24e078d"
+    },
+    {
+      "id": "november-manuscript-refined-candidate-2026-11-14",
+      "sha256": "f133032a82eb107c9650011b4b4dbbe492e97746d67809dacee861a64fd88585"
+    },
+    {
+      "id": "production-transformation-2026-10-23",
+      "sha256": "69fa88765a6cbbef30a2fc91193697f1fdec16e5ce42aeb8d4784b5cc125250f"
+    },
+    {
+      "id": "handbook-part-three-2026-11-27",
+      "sha256": "704e993d6d865b4f7007e48fc272fe5091786ee8538b836daebcee22e47acc11"
+    },
+    {
+      "id": "q8-kathavatthu-emphasis-fix-2026-11-02",
+      "sha256": "7124856a53202589b47c3d51f884c6136bc3a54d05a24296086e85ffa0a5e41a"
+    },
+    {
+      "id": "adsense-final-readiness-2026-11-11",
+      "sha256": "03a0591ea5b2c48f1c575f56aff84bd73ff92948f4aa82da7620b19dda3fd0c9"
+    }
+  ],
+  "sourceHashes": {
+    "package-lock.json": "be6a69497b6a1715ca00838c4e826cf15c67279f562ccfbd8f394400e9582f03",
+    "package.json": "ebd251037cd8b2536a6de990703c09999ec50127eab398969c228fb1d63f9059",
+    "public/search.js": "e56dbf457296ea835271b4807d4922b1b5f4b0f7c3c8ab9ce9082fecbf431408",
+    "src/pages/articles/[slug].astro": "c993daa6da001be82c8a13eb377f93ce4c0a8464fd35b652d5eaf5f60546682f",
+    "src/pages/learn/[section]/[slug].astro": "6bf4a4c53e9ae131bc8b8c4f175c7bb8a7004d0ee7c703651fc81cee34fca742",
+    "src/pages/learn/[section]/index.astro": "a2ad54db5608b12c52744bad14d1d0f41c132228d7aac5ee1200ded81ce50fc0",
+    "src/pages/learn/buddhism-for-beginners.astro": "8ad243a180472b6245d25a5ea5469b605b67c7ed86558e2799693e14db3b57c4",
+    "src/pages/learn/buddhist-handbook/[slug].astro": "8f0575986f5c090df14c76887a17ef5e2029acca5b291e1c4fb0b714eede2d1c",
+    "src/pages/learn/buddhist-handbook/index.astro": "b4cd2e5dad3807554ef6dfda751ca15483c2b59cd181ff1f0c71ebc5a8edb9d8",
+    "src/pages/learn/eightfold-path.astro": "b4aeb0d6de87facc68afe70176282755727c65f93c3baf6f2a5a5d0de0b53a3a",
+    "src/pages/learn/four-noble-truths.astro": "073b260542d0b7468f23a51ce6e2f3a8080b4efa3bca97f833d85be5955ccce1",
+    "src/pages/learn/index.astro": "484e852a76190548e3133e6b19458edc1ba29bb85961b2cbe91c873dcc61ca30",
+    "src/pages/learn/questions-about-buddhism.astro": "9979d522fc0733cfbc4ab3723ee8ac0f0b6e25524bef427c09f2d53292084742",
+    "src/pages/learn/questions-about-buddhism/[slug].astro": "a0d74cc9232e81d8928215a0f815600d4ab0655e24d7bf62299a4eec0f63276b",
+    "src/pages/meditation/[slug].astro": "729b853264b57c212f90119a84a1eeb5679f70ca96eae6a32e3dfdeabf4406c1",
+    "src/pages/meditation/index.astro": "c7e593736fd35f547dd7e4a43e8a249d756970a2c66970f35d3532fa28b54c89",
+    "src/pages/quotes.astro": "1d13bc03719e9fa46b7bc1a901e61447227640349d9e1e2f33634180f3d7b255",
+    "src/pages/search.astro": "80aeb64ecea9a4bdc861f2ac08c8ea5eee0423d5a69d30e6401a4e71a5fe14d6",
+    "src/pages/start-here.astro": "fb41963a211f07b0bd7372fca173ca40d84c097a46f1c1401a295de033912ed9",
+    "src/pages/tools.astro": "aee5a5f53dd8c8edb111f009733a63da991d3c6c20da1a92a1e0aa02e98d415d"
+  }
+}

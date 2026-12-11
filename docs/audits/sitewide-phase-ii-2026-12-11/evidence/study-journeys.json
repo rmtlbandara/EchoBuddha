@@ -1,0 +1,296 @@
+[
+  {
+    "engine": "chrome",
+    "path": "/learn/",
+    "action": "Open the source directory, then the sutta catalog",
+    "final": "/learn/sutta-for-daily-life/#collection",
+    "result": "PASS"
+  },
+  {
+    "engine": "chrome",
+    "path": "/learn/four-noble-truths/",
+    "action": "Read six lessons in order and return to contents",
+    "final": "/learn/four-noble-truths/#study-contents",
+    "result": "PASS"
+  },
+  {
+    "engine": "chrome",
+    "path": "/learn/eightfold-path/",
+    "action": "Choose Right Speech within ethical conduct",
+    "final": "/articles/right-speech-buddhism/",
+    "result": "PASS"
+  },
+  {
+    "engine": "chrome",
+    "path": "/articles/right-speech-buddhism/",
+    "action": "Expand contents by keyboard and open a real section",
+    "final": "/articles/right-speech-buddhism/#the-basic-teaching-four-kinds-of-speech-to-abandon",
+    "result": "PASS"
+  },
+  {
+    "engine": "chrome",
+    "path": "/learn/buddhist-handbook/taking-refuge-triple-gem/",
+    "action": "Expand contents by keyboard and open a real section",
+    "final": "/learn/buddhist-handbook/taking-refuge-triple-gem/#section-1",
+    "result": "PASS"
+  },
+  {
+    "engine": "chrome",
+    "path": "/learn/buddhist-handbook/taking-refuge-triple-gem/",
+    "action": "Return to the part contents",
+    "final": "/learn/buddhist-handbook/#part-1",
+    "result": "PASS"
+  },
+  {
+    "engine": "chrome",
+    "path": "/learn/buddhist-dictionary/",
+    "action": "Browse M, filter spelling variants, recover from an empty result",
+    "final": "/learn/buddhist-dictionary/#letter-M",
+    "result": "PASS"
+  },
+  {
+    "engine": "chrome",
+    "path": "/meditation/5-minute-meditation-practice/",
+    "action": "Read safety, then open the five-minute timer",
+    "final": "/tools/#timer-heading",
+    "result": "PASS"
+  },
+  {
+    "engine": "chrome",
+    "path": "/articles/",
+    "action": "Open a category and its last article",
+    "final": "/articles/compassion-as-a-daily-discipline/",
+    "result": "PASS"
+  },
+  {
+    "engine": "chrome",
+    "path": "/learn/questions-about-buddhism/",
+    "action": "Open a long answer and its source section",
+    "final": "/learn/questions-about-buddhism/did-buddha-order-buddha-images/#sources-context-heading",
+    "result": "PASS"
+  },
+  {
+    "engine": "chrome",
+    "path": "/learn/sutta-for-daily-life/giving-with-care-an-5-148/",
+    "action": "Locate the supporting discourse link",
+    "final": "/learn/sutta-for-daily-life/giving-with-care-an-5-148/#reading-references",
+    "result": "PASS"
+  },
+  {
+    "engine": "chrome",
+    "path": "/quotes/",
+    "action": "Choose a theme and open an attributed original reflection",
+    "final": "/quotes/practice/right-intention-turns-the-heart/",
+    "result": "PASS"
+  },
+  {
+    "engine": "chrome",
+    "path": "/tools/",
+    "action": "Open every tool from the index and operate reflection, quote, breathing and glossary controls",
+    "final": "/tools/#glossary-heading",
+    "result": "PASS"
+  },
+  {
+    "engine": "chrome",
+    "path": "/daily-reflections/today/",
+    "action": "Keep the selected permalink synchronized across UTC midnight",
+    "final": "/daily-reflections/today/",
+    "result": "PASS"
+  },
+  {
+    "engine": "firefox",
+    "path": "/learn/",
+    "action": "Open the source directory, then the sutta catalog",
+    "final": "/learn/sutta-for-daily-life/#collection",
+    "result": "PASS"
+  },
+  {
+    "engine": "firefox",
+    "path": "/learn/four-noble-truths/",
+    "action": "Read six lessons in order and return to contents",
+    "final": "/learn/four-noble-truths/#study-contents",
+    "result": "PASS"
+  },
+  {
+    "engine": "firefox",
+    "path": "/learn/eightfold-path/",
+    "action": "Choose Right Speech within ethical conduct",
+    "final": "/articles/right-speech-buddhism/",
+    "result": "PASS"
+  },
+  {
+    "engine": "firefox",
+    "path": "/articles/right-speech-buddhism/",
+    "action": "Expand contents by keyboard and open a real section",
+    "final": "/articles/right-speech-buddhism/#the-basic-teaching-four-kinds-of-speech-to-abandon",
+    "result": "PASS"
+  },
+  {
+    "engine": "firefox",
+    "path": "/learn/buddhist-handbook/taking-refuge-triple-gem/",
+    "action": "Expand contents by keyboard and open a real section",
+    "final": "/learn/buddhist-handbook/taking-refuge-triple-gem/#section-1",
+    "result": "PASS"
+  },
+  {
+    "engine": "firefox",
+    "path": "/learn/buddhist-handbook/taking-refuge-triple-gem/",
+    "action": "Return to the part contents",
+    "final": "/learn/buddhist-handbook/#part-1",
+    "result": "PASS"
+  },
+  {
+    "engine": "firefox",
+    "path": "/learn/buddhist-dictionary/",
+    "action": "Browse M, filter spelling variants, recover from an empty result",
+    "final": "/learn/buddhist-dictionary/#letter-M",
+    "result": "PASS"
+  },
+  {
+    "engine": "firefox",
+    "path": "/meditation/5-minute-meditation-practice/",
+    "action": "Read safety, then open the five-minute timer",
+    "final": "/tools/#timer-heading",
+    "result": "PASS"
+  },
+  {
+    "engine": "firefox",
+    "path": "/articles/",
+    "action": "Open a category and its last article",
+    "final": "/articles/compassion-as-a-daily-discipline/",
+    "result": "PASS"
+  },
+  {
+    "engine": "firefox",
+    "path": "/learn/questions-about-buddhism/",
+    "action": "Open a long answer and its source section",
+    "final": "/learn/questions-about-buddhism/did-buddha-order-buddha-images/#sources-context-heading",
+    "result": "PASS"
+  },
+  {
+    "engine": "firefox",
+    "path": "/learn/sutta-for-daily-life/giving-with-care-an-5-148/",
+    "action": "Locate the supporting discourse link",
+    "final": "/learn/sutta-for-daily-life/giving-with-care-an-5-148/#reading-references",
+    "result": "PASS"
+  },
+  {
+    "engine": "firefox",
+    "path": "/quotes/",
+    "action": "Choose a theme and open an attributed original reflection",
+    "final": "/quotes/practice/right-intention-turns-the-heart/",
+    "result": "PASS"
+  },
+  {
+    "engine": "firefox",
+    "path": "/tools/",
+    "action": "Open every tool from the index and operate reflection, quote, breathing and glossary controls",
+    "final": "/tools/#glossary-heading",
+    "result": "PASS"
+  },
+  {
+    "engine": "firefox",
+    "path": "/daily-reflections/today/",
+    "action": "Keep the selected permalink synchronized across UTC midnight",
+    "final": "/daily-reflections/today/",
+    "result": "PASS"
+  },
+  {
+    "engine": "webkit",
+    "path": "/learn/",
+    "action": "Open the source directory, then the sutta catalog",
+    "final": "/learn/sutta-for-daily-life/#collection",
+    "result": "PASS"
+  },
+  {
+    "engine": "webkit",
+    "path": "/learn/four-noble-truths/",
+    "action": "Read six lessons in order and return to contents",
+    "final": "/learn/four-noble-truths/#study-contents",
+    "result": "PASS"
+  },
+  {
+    "engine": "webkit",
+    "path": "/learn/eightfold-path/",
+    "action": "Choose Right Speech within ethical conduct",
+    "final": "/articles/right-speech-buddhism/",
+    "result": "PASS"
+  },
+  {
+    "engine": "webkit",
+    "path": "/articles/right-speech-buddhism/",
+    "action": "Expand contents by keyboard and open a real section",
+    "final": "/articles/right-speech-buddhism/#the-basic-teaching-four-kinds-of-speech-to-abandon",
+    "result": "PASS"
+  },
+  {
+    "engine": "webkit",
+    "path": "/learn/buddhist-handbook/taking-refuge-triple-gem/",
+    "action": "Expand contents by keyboard and open a real section",
+    "final": "/learn/buddhist-handbook/taking-refuge-triple-gem/#section-1",
+    "result": "PASS"
+  },
+  {
+    "engine": "webkit",
+    "path": "/learn/buddhist-handbook/taking-refuge-triple-gem/",
+    "action": "Return to the part contents",
+    "final": "/learn/buddhist-handbook/#part-1",
+    "result": "PASS"
+  },
+  {
+    "engine": "webkit",
+    "path": "/learn/buddhist-dictionary/",
+    "action": "Browse M, filter spelling variants, recover from an empty result",
+    "final": "/learn/buddhist-dictionary/#letter-M",
+    "result": "PASS"
+  },
+  {
+    "engine": "webkit",
+    "path": "/meditation/5-minute-meditation-practice/",
+    "action": "Read safety, then open the five-minute timer",
+    "final": "/tools/#timer-heading",
+    "result": "PASS"
+  },
+  {
+    "engine": "webkit",
+    "path": "/articles/",
+    "action": "Open a category and its last article",
+    "final": "/articles/compassion-as-a-daily-discipline/",
+    "result": "PASS"
+  },
+  {
+    "engine": "webkit",
+    "path": "/learn/questions-about-buddhism/",
+    "action": "Open a long answer and its source section",
+    "final": "/learn/questions-about-buddhism/did-buddha-order-buddha-images/#sources-context-heading",
+    "result": "PASS"
+  },
+  {
+    "engine": "webkit",
+    "path": "/learn/sutta-for-daily-life/giving-with-care-an-5-148/",
+    "action": "Locate the supporting discourse link",
+    "final": "/learn/sutta-for-daily-life/giving-with-care-an-5-148/#reading-references",
+    "result": "PASS"
+  },
+  {
+    "engine": "webkit",
+    "path": "/quotes/",
+    "action": "Choose a theme and open an attributed original reflection",
+    "final": "/quotes/practice/right-intention-turns-the-heart/",
+    "result": "PASS"
+  },
+  {
+    "engine": "webkit",
+    "path": "/tools/",
+    "action": "Open every tool from the index and operate reflection, quote, breathing and glossary controls",
+    "final": "/tools/#glossary-heading",
+    "result": "PASS"
+  },
+  {
+    "engine": "webkit",
+    "path": "/daily-reflections/today/",
+    "action": "Keep the selected permalink synchronized across UTC midnight",
+    "final": "/daily-reflections/today/",
+    "result": "PASS"
+  }
+]

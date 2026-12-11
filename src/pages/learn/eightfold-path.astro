@@ -4,7 +4,6 @@ import { getTopicGuide } from "../../data/topicGuides";
 import { getShareImage } from "../../data/brand";
 import "../../styles/study-guide-reflow.css";
 import Layout from "../../layouts/Layout.astro";
-import LearningCard from "../../components/LearningCard.astro";
 import ArticleCard from "../../components/ArticleCard.astro";
 import EditorialAttribution from "../../components/EditorialAttribution.astro";
 import { SITE, fullArticles } from "../../data/site";
@@ -27,17 +26,17 @@ const pathFactors = [
 const trainingGroups = [
   {
     label: "Wisdom",
-    factors: "Right view and right intention",
+    items: pathFactors.slice(0, 2),
     description: "Understand suffering and its causes, then orient the mind toward letting go, goodwill, and non-harming."
   },
   {
     label: "Ethical conduct",
-    factors: "Right speech, right action, and right livelihood",
+    items: pathFactors.slice(2, 5),
     description: "Train the outward choices that protect life, trust, relationships, and the conditions needed for a less burdened mind."
   },
   {
     label: "Cultivation of mind",
-    factors: "Right effort, right mindfulness, and right concentration",
+    items: pathFactors.slice(5),
     description: "Prevent and release unhelpful states, cultivate helpful ones, remember the field of experience, and develop steadiness."
   }
 ];
@@ -111,29 +110,27 @@ const jsonLd = [
 
     <section class="section section--tight">
       <div class="container">
-        <div class="grid grid--2">
-          {pathFactors.map((item) => <LearningCard item={item} />)}
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-band">
-      <div class="container prose">
         <h2>One Path, Three Areas of Training</h2>
         <p>
           A common teaching arrangement groups the factors as wisdom, ethical conduct, and cultivation of mind. The
           grouping is a study aid, not a sequence in which ethics can be skipped until meditation is mastered. Conduct
           affects the mind; view affects conduct; attention helps us notice both.
         </p>
-        <div class="training-groups">
+        <div class="training-atlas">
           {trainingGroups.map((group) => (
-            <div>
+            <section>
               <h3>{group.label}</h3>
-              <strong>{group.factors}</strong>
               <p>{group.description}</p>
-            </div>
+              <ul>{group.items.map((factor) => (
+                <li><a href={factor.href}>{factor.label}</a><p>{factor.description}</p></li>
+              ))}</ul>
+            </section>
           ))}
         </div>
+      </div>
+    </section>
+    <section class="section section-band">
+      <div class="container prose">
         <h2 id="right-view">How right view develops</h2>
         <p>In SN 45.8, right view means understanding dukkha, its origin, its cessation, and the path. Those four objects give the other seven factors a direction. Read the <a href="/learn/four-noble-truths/#realization">three rounds of understanding</a> alongside the factor list. Knowing which way to go and having reached the end of the journey are different accomplishments.</p>
         <p>MN 117 makes a finer distinction. One kind of right view recognizes that generosity matters and that intentional actions bear fruit. The discourse calls this meritorious while still connected with conditions for future existence. Another kind is the wisdom of one developing the noble path. Translators call it <em>supramundane</em> or <em>transcendent</em>. Here the term describes the character of insight during the path, rather than a place one could visit.</p>
@@ -196,6 +193,14 @@ const jsonLd = [
 </Layout>
 
 <style>
+  .training-atlas { display: grid; gap: 1.5rem; margin-top: 1.5rem; }
+  .training-atlas section { padding-top: .9rem; border-top: 3px solid var(--color-green); }
+  .training-atlas ul { list-style: none; padding: 0; }
+  .training-atlas li { border-top: 1px solid var(--color-line); padding-block: .6rem; }
+  .training-atlas li a { font-family: var(--font-serif); font-weight: 700; font-size: 1.16rem; }
+  .training-atlas li p { margin: .25rem 0 0; }
+  @media (min-width: 800px) { .training-atlas { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
   .back-link {
     display: block;
     font-size: 0.9rem;
@@ -227,29 +232,4 @@ const jsonLd = [
     margin-top: 0.15rem;
   }
 
-  .training-groups {
-    display: grid;
-    gap: 0.9rem;
-    margin-block: 1.5rem;
-  }
-
-  .training-groups > div {
-    border-left: 3px solid var(--color-gold);
-    padding-left: 1rem;
-  }
-
-  .training-groups h3 {
-    margin-bottom: 0.2rem;
-  }
-
-  .training-groups strong {
-    color: var(--color-green);
-    display: block;
-    font-size: 0.92rem;
-    margin-bottom: 0.35rem;
-  }
-
-  .training-groups p {
-    margin: 0;
-  }
 </style>

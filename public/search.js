@@ -11,7 +11,7 @@
     "'": "&#39;"
   })[char]);
 
-  const searchableText = (value) => normalize(value).replace(/\bdharma\b/g, "dhamma").replace(/\bkamma\b/g, "karma");
+  const searchableText = (value) => normalize(value).replace(/\bdharma\b/g, "dhamma").replace(/\bkamma\b/g, "karma").replace(/\bnirvana\b/g, "nibbana");
 
   function loadIndex() {
     if (!indexPromise) {
@@ -264,15 +264,20 @@
     const clear = root.querySelector("[data-filter-clear]");
     if (!input || !items.length) return;
 
+    const groups = [...root.querySelectorAll("[data-filter-group]")];
+    const letters = root.querySelector("[data-filter-letters]");
+
     function filter() {
-      const query = normalize(input.value).trim();
+      const query = searchableText(input.value).trim();
       let visibleCount = 0;
       for (const item of items) {
-        const haystack = normalize(item.dataset.filterText || item.textContent);
+        const haystack = searchableText(item.dataset.filterText || item.textContent);
         const visible = !query || haystack.includes(query);
         item.hidden = !visible;
         if (visible) visibleCount += 1;
       }
+      for (const group of groups) group.hidden = !group.querySelector("[data-filter-item]:not([hidden])");
+      if (letters) letters.hidden = Boolean(query);
       setVisible(empty, visibleCount === 0);
     }
 

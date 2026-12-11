@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-12-11T14:01:57.762Z",
+  "origin": "https://echobuddha.com",
+  "sitemap": 182,
+  "sitemap200": 182,
+  "uniqueTitles": 182,
+  "uniqueDescriptions": 182,
+  "svgPreviews": 0,
+  "canonicalFailures": 0,
+  "h1Failures": 0,
+  "noindexInSitemap": 0,
+  "html": 379,
+  "pagesWithTables": 8,
+  "under500MainWords": 48,
+  "undatedLearningArticles": 14,
+  "resources": {
+    "/sitemap.xml": {
+      "status": 200,
+      "sha256": "d82e06d5acca5b93d64cc098fb753074ef6f0128bd0ae10efd5ee8b0f956f43e"
+    },
+    "/robots.txt": {
+      "status": 200,
+      "sha256": "392793712f2231d308ba20cd9c1efc59b45154799db549a5601ca5439617aa3b"
+    },
+    "/indexnow-manifest.json": {
+      "status": 200,
+      "sha256": "044310e94cbaaa5e79f84f2b96e21dde2747ff08e358c7cdda33682e34a106ac"
+    },
+    "/search-index.json": {
+      "status": 200,
+      "sha256": "d9ec1a377a8f67387a8eb636e499823859168c20133fc6b48c21e6ed263ca7f8"
+    }
+  }
+}

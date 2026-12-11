@@ -1,0 +1,28 @@
+---
+interface Props {
+  label: string;
+  links: { href: string; label: string }[];
+}
+const { label, links } = Astro.props;
+---
+<nav class="section-links" aria-label={label}>
+  {links.map((link) => <a href={link.href}>{link.label}</a>)}
+</nav>
+
+<style>
+  .section-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem 1.15rem;
+    margin-block: 1rem 0;
+    border-block-start: 1px solid var(--color-line);
+    padding-block-start: .45rem;
+  }
+  .section-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.5rem;
+    font-weight: 700;
+    text-underline-offset: .22em;
+  }
+</style>

@@ -1,0 +1,252 @@
+{
+  "origin": "http://127.0.0.1:4492",
+  "checks": [
+    {
+      "route": "/learn/buddhist-handbook/",
+      "width": 320,
+      "status": 200,
+      "image": "/images/handbook/refined/buddhist-life-practice-handbook-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/",
+      "width": 320,
+      "textSizePercent": 200,
+      "reflow": true
+    },
+    {
+      "route": "/learn/buddhist-handbook/ten-unwholesome-actions/",
+      "width": 320,
+      "status": 200,
+      "image": "/images/handbook/refined/ten-unwholesome-actions-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/ten-unwholesome-actions/",
+      "width": 320,
+      "textSizePercent": 200,
+      "reflow": true
+    },
+    {
+      "route": "/learn/buddhist-handbook/non-harming-first-precept/",
+      "width": 320,
+      "status": 200,
+      "image": "/images/handbook/refined/non-harming-first-precept-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/non-harming-first-precept/",
+      "width": 320,
+      "textSizePercent": 200,
+      "reflow": true
+    },
+    {
+      "route": "/learn/buddhist-handbook/kamma-responsibility-and-results/",
+      "width": 320,
+      "status": 200,
+      "image": "/images/handbook/refined/kamma-responsibility-and-results-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/kamma-responsibility-and-results/",
+      "width": 320,
+      "textSizePercent": 200,
+      "reflow": true
+    },
+    {
+      "route": "/learn/buddhist-handbook/",
+      "width": 390,
+      "status": 200,
+      "image": "/images/handbook/refined/buddhist-life-practice-handbook-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/",
+      "width": 390,
+      "textSizePercent": 200,
+      "reflow": true
+    },
+    {
+      "route": "/learn/buddhist-handbook/ten-unwholesome-actions/",
+      "width": 390,
+      "status": 200,
+      "image": "/images/handbook/refined/ten-unwholesome-actions-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/ten-unwholesome-actions/",
+      "width": 390,
+      "textSizePercent": 200,
+      "reflow": true
+    },
+    {
+      "route": "/learn/buddhist-handbook/non-harming-first-precept/",
+      "width": 390,
+      "status": 200,
+      "image": "/images/handbook/refined/non-harming-first-precept-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/non-harming-first-precept/",
+      "width": 390,
+      "textSizePercent": 200,
+      "reflow": true
+    },
+    {
+      "route": "/learn/buddhist-handbook/kamma-responsibility-and-results/",
+      "width": 390,
+      "status": 200,
+      "image": "/images/handbook/refined/kamma-responsibility-and-results-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/kamma-responsibility-and-results/",
+      "width": 390,
+      "textSizePercent": 200,
+      "reflow": true
+    },
+    {
+      "route": "/learn/buddhist-handbook/",
+      "width": 768,
+      "status": 200,
+      "image": "/images/handbook/refined/buddhist-life-practice-handbook-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/ten-unwholesome-actions/",
+      "width": 768,
+      "status": 200,
+      "image": "/images/handbook/refined/ten-unwholesome-actions-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/non-harming-first-precept/",
+      "width": 768,
+      "status": 200,
+      "image": "/images/handbook/refined/non-harming-first-precept-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/kamma-responsibility-and-results/",
+      "width": 768,
+      "status": 200,
+      "image": "/images/handbook/refined/kamma-responsibility-and-results-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/",
+      "width": 1280,
+      "status": 200,
+      "image": "/images/handbook/refined/buddhist-life-practice-handbook-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/",
+      "width": 1280,
+      "textSizePercent": 200,
+      "reflow": true
+    },
+    {
+      "route": "/learn/buddhist-handbook/ten-unwholesome-actions/",
+      "width": 1280,
+      "status": 200,
+      "image": "/images/handbook/refined/ten-unwholesome-actions-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/ten-unwholesome-actions/",
+      "width": 1280,
+      "textSizePercent": 200,
+      "reflow": true
+    },
+    {
+      "route": "/learn/buddhist-handbook/non-harming-first-precept/",
+      "width": 1280,
+      "status": 200,
+      "image": "/images/handbook/refined/non-harming-first-precept-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/non-harming-first-precept/",
+      "width": 1280,
+      "textSizePercent": 200,
+      "reflow": true
+    },
+    {
+      "route": "/learn/buddhist-handbook/kamma-responsibility-and-results/",
+      "width": 1280,
+      "status": 200,
+      "image": "/images/handbook/refined/kamma-responsibility-and-results-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/kamma-responsibility-and-results/",
+      "width": 1280,
+      "textSizePercent": 200,
+      "reflow": true
+    },
+    {
+      "route": "/learn/buddhist-handbook/",
+      "width": 1440,
+      "status": 200,
+      "image": "/images/handbook/refined/buddhist-life-practice-handbook-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/ten-unwholesome-actions/",
+      "width": 1440,
+      "status": 200,
+      "image": "/images/handbook/refined/ten-unwholesome-actions-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/non-harming-first-precept/",
+      "width": 1440,
+      "status": 200,
+      "image": "/images/handbook/refined/non-harming-first-precept-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "route": "/learn/buddhist-handbook/kamma-responsibility-and-results/",
+      "width": 1440,
+      "status": 200,
+      "image": "/images/handbook/refined/kamma-responsibility-and-results-800.avif",
+      "axeViolations": 0
+    },
+    {
+      "query": "ten unwholesome actions",
+      "result": "/learn/buddhist-handbook/ten-unwholesome-actions/"
+    },
+    {
+      "query": "pāṇātipāta",
+      "result": "/learn/buddhist-handbook/non-harming-first-precept/"
+    },
+    {
+      "query": "panatipata",
+      "result": "/learn/buddhist-handbook/non-harming-first-precept/"
+    },
+    {
+      "query": "vipāka",
+      "result": "/learn/buddhist-handbook/kamma-responsibility-and-results/"
+    },
+    {
+      "query": "vipaka",
+      "result": "/learn/buddhist-handbook/kamma-responsibility-and-results/"
+    },
+    {
+      "route": "/learn/buddhist-handbook/ten-unwholesome-actions/",
+      "javaScriptEnabled": false,
+      "readingAvailable": true
+    },
+    {
+      "route": "/learn/buddhist-handbook/non-harming-first-precept/",
+      "javaScriptEnabled": false,
+      "readingAvailable": true
+    },
+    {
+      "route": "/learn/buddhist-handbook/kamma-responsibility-and-results/",
+      "javaScriptEnabled": false,
+      "readingAvailable": true
+    }
+  ]
+}

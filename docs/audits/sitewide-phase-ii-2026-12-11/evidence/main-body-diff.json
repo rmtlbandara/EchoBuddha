@@ -1,0 +1,284 @@
+[
+  {
+    "source": "src/pages/404.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/about.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/articles/[slug].astro",
+    "variation": "",
+    "total": 49,
+    "changedMainBodies": 49
+  },
+  {
+    "source": "src/pages/articles/category/[category].astro",
+    "variation": "",
+    "total": 5,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/articles/index.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/authors/echo-buddha-editorial.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/buddhist-sources-and-citations.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/contact.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/corrections.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/daily-reflections/[slug].astro",
+    "variation": "",
+    "total": 40,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/daily-reflections/index.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/daily-reflections/today.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/disclaimer.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/editorial-policy.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/how-echo-buddha-creates-content.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/index.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/learn/[section]/[slug].astro",
+    "variation": "buddhism-101",
+    "total": 19,
+    "changedMainBodies": 19
+  },
+  {
+    "source": "src/pages/learn/[section]/index.astro",
+    "variation": "buddhism-101",
+    "total": 1,
+    "changedMainBodies": 1
+  },
+  {
+    "source": "src/pages/learn/buddhism-for-beginners.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 1
+  },
+  {
+    "source": "src/pages/learn/[section]/[slug].astro",
+    "variation": "buddhist-dictionary",
+    "total": 15,
+    "changedMainBodies": 15
+  },
+  {
+    "source": "src/pages/learn/[section]/index.astro",
+    "variation": "buddhist-dictionary",
+    "total": 1,
+    "changedMainBodies": 1
+  },
+  {
+    "source": "src/pages/learn/buddhist-handbook/[slug].astro",
+    "variation": "",
+    "total": 15,
+    "changedMainBodies": 15
+  },
+  {
+    "source": "src/pages/learn/buddhist-handbook/index.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 1
+  },
+  {
+    "source": "src/pages/learn/buddhist-resources.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/learn/[section]/[slug].astro",
+    "variation": "dhammapada-reflections",
+    "total": 5,
+    "changedMainBodies": 5
+  },
+  {
+    "source": "src/pages/learn/[section]/index.astro",
+    "variation": "dhammapada-reflections",
+    "total": 1,
+    "changedMainBodies": 1
+  },
+  {
+    "source": "src/pages/learn/eightfold-path.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 1
+  },
+  {
+    "source": "src/pages/learn/four-noble-truths.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 1
+  },
+  {
+    "source": "src/pages/learn/index.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 1
+  },
+  {
+    "source": "src/pages/learn/questions-about-buddhism/[slug].astro",
+    "variation": "",
+    "total": 12,
+    "changedMainBodies": 12
+  },
+  {
+    "source": "src/pages/learn/questions-about-buddhism.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 1
+  },
+  {
+    "source": "src/pages/learn/[section]/[slug].astro",
+    "variation": "sutta-for-daily-life",
+    "total": 11,
+    "changedMainBodies": 11
+  },
+  {
+    "source": "src/pages/learn/[section]/index.astro",
+    "variation": "sutta-for-daily-life",
+    "total": 1,
+    "changedMainBodies": 1
+  },
+  {
+    "source": "src/pages/meditation/[slug].astro",
+    "variation": "",
+    "total": 9,
+    "changedMainBodies": 1
+  },
+  {
+    "source": "src/pages/meditation/index.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 1
+  },
+  {
+    "source": "src/pages/meditation-guide.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/meditation-safety.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/mindful-living.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/privacy-policy.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/quote-attribution-policy.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/quotes/[category]/[story].astro",
+    "variation": "",
+    "total": 155,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/quotes/[category].astro",
+    "variation": "",
+    "total": 10,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/quotes.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 1
+  },
+  {
+    "source": "src/pages/search.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 1
+  },
+  {
+    "source": "src/pages/start-here.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 1
+  },
+  {
+    "source": "src/pages/terms-of-use.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 0
+  },
+  {
+    "source": "src/pages/tools.astro",
+    "variation": "",
+    "total": 1,
+    "changedMainBodies": 1
+  }
+]

@@ -93,6 +93,7 @@ const jsonLd = [
     <div class="section section--tight">
       <nav class="container prose study-nav" aria-labelledby="study-contents">
         <h2 id="study-contents">Read the guide</h2>
+        <p>Follow the six lessons in order, or return to the question you are studying.</p>
         <ol>{chapters.map(([id, label]) => <li><a href={`#${id}`}>{label}</a></li>)}</ol>
       </nav>
     </div>
@@ -100,6 +101,7 @@ const jsonLd = [
     <div class="section section-band">
       <div class="container prose study-body">
         <section aria-labelledby="foundations">
+          <div class="lesson-position"><span>Lesson 1 of {chapters.length}</span><a href="#study-contents">Guide contents</a></div>
           <h2 id="foundations">Why the truths matter</h2>
           <p>In the traditional account of the Buddha’s first discourse, five ascetics hear him teach at the Deer Park near Vārāṇasī. They have reason to wonder what kind of practice he proposes. He has left behind both indulgence and the attempt to free himself by inflicting pain. He introduces the Eightfold Path before naming the four truths. The listener learns from the outset that something can be done about suffering. <a href="https://suttacentral.net/sn56.11/en/sujato">Read SN 56.11.</a></p>
           <TopicGuide route={canonicalPath} />
@@ -109,6 +111,7 @@ const jsonLd = [
           <a class="lesson-next" href="#dukkha">Next lesson · Dukkha and the five aggregates <span aria-hidden="true">→</span></a>
         </section>
         <section aria-labelledby="dukkha">
+          <div class="lesson-position"><span>Lesson 2 of {chapters.length}</span><a href="#study-contents">Guide contents</a></div>
           <h2 id="dukkha">Dukkha and the five aggregates</h2>
           <p>The first truth names birth, aging, death, separation from loved ones, encounters with what we dread, and the frustration of being unable to have things our way. Sāriputta makes the last point vivid. An aging person may wish to be exempt from aging. The wish cannot confer that exemption. The Pāli word <em>dukkha</em> covers evident pain and the deeper unreliability of what we depend on. <a href="https://suttacentral.net/mn141/en/sujato">Read MN 141, especially sections 10–20.</a></p>
           <h3>Three ways to recognize dukkha</h3>
@@ -125,6 +128,7 @@ const jsonLd = [
           <a class="lesson-next" href="#origin">Next lesson · How craving becomes clinging <span aria-hidden="true">→</span></a>
         </section>
         <section aria-labelledby="origin">
+          <div class="lesson-position"><span>Lesson 3 of {chapters.length}</span><a href="#study-contents">Guide contents</a></div>
           <h2 id="origin">How craving becomes clinging</h2>
           <p>The second truth, <em>samudaya</em> or origin, identifies <em>taṇhā</em> as the craving that sustains renewed existence. SN 56.11 distinguishes craving for sensual pleasure, for becoming, and for non-becoming. A hunger for a pleasing experience, a determination to secure a lasting identity, and a longing for one’s very existence to be erased have different objects. Each invests relief in having reality turn out a particular way.</p>
           <p><em>Upādāna</em>, clinging or grasping, gives that thirst a hold. In SN 12.2 feeling conditions craving, craving conditions clinging, and clinging conditions becoming. The discourse carries the sequence through birth, aging, and death. It names four objects of grasping, including pleasures, views, rules and observances, and doctrines about a self. <a href="https://suttacentral.net/sn12.2/en/sujato">Read SN 12.2, sections 5–8.</a></p>
@@ -134,6 +138,7 @@ const jsonLd = [
           <a class="lesson-next" href="#cessation">Next lesson · What ceases in Nibbāna? <span aria-hidden="true">→</span></a>
         </section>
         <section aria-labelledby="cessation">
+          <div class="lesson-position"><span>Lesson 4 of {chapters.length}</span><a href="#study-contents">Guide contents</a></div>
           <h2 id="cessation">What ceases in Nibbāna?</h2>
           <p>The third truth, <em>nirodha</em>, points to the complete relinquishing of the craving named in the second. It helps to ask exactly what has ended. A pleasant afternoon depends on the weather, one’s health, and countless other conditions. A quiet hour can end in fresh irritation. The Buddhist term <em>Nibbāna</em> (Sanskrit <em>Nirvāṇa</em>) points to liberation through the ending of greed, hatred, and delusion. Traveling to a more fortunate realm would still leave birth and death to be faced.</p>
           <p>Iti 44 makes a distinction that matters whenever someone asks whether an awakened person still feels pain. An arahant who is alive still sees, hears, and feels pleasure and pain. This is the Nibbāna element “with residue.” The text also speaks of the element “without residue” at the end of that life, when there is no further becoming. The residue in the first case does not imply a remainder of greed. <a href="https://suttacentral.net/iti44/en/sujato">Read Iti 44.</a></p>
@@ -141,12 +146,14 @@ const jsonLd = [
           <a class="lesson-next" href="#path">Next lesson · How to develop the path <span aria-hidden="true">→</span></a>
         </section>
         <section aria-labelledby="path">
+          <div class="lesson-position"><span>Lesson 5 of {chapters.length}</span><a href="#study-contents">Guide contents</a></div>
           <h2 id="path">How to develop the path</h2>
           <p>The fourth truth, <em>magga</em>, identifies eight interdependent factors. Right view and intention train discernment. Right speech, action, and livelihood train conduct. Right effort, mindfulness, and concentration train the mind. In MN 44, Dhammadinnā gives this grouping in answer to a precise question about how the eight fit into three. It lets a reader ask what a narrow practice might be leaving out.</p>
           <p>Return to the difficult conversation. A pause may help you notice anger. What you do with that pause involves more than attention. Intention bears on whether you wish the other person well. Speech bears on whether the answer is truthful or cruel. Effort bears on which response you encourage. These are entry points into a sustained training whose aim is freedom from dukkha. <a href="/learn/eightfold-path/">Explore the eight factors and their relationship to awakening.</a></p>
           <a class="lesson-next" href="#realization">Next lesson · From understanding to realization <span aria-hidden="true">→</span></a>
         </section>
         <section aria-labelledby="realization">
+          <div class="lesson-position"><span>Lesson 6 of {chapters.length}</span><a href="#study-contents">Guide contents</a></div>
           <h2 id="realization">From understanding to realization</h2>
           <p>SN 56.11 describes three rounds for each truth. First comes recognition of the truth. Next comes knowledge of its task. Finally comes knowledge that the task is complete. Applied to the origin, the sequence moves from recognizing craving, to understanding that it calls for abandonment, to knowing it has been abandoned. Apply the same three questions to the other truths, keeping their distinct verbs. Four truths considered in three rounds give the twelve aspects.</p>
           <p>It is possible to explain the twelve aspects accurately and still cling fiercely to a view. The discourse presents completion as the basis on which the Buddha declared his awakening. For a reader, a more modest question can reveal something important. When you notice yourself wanting the last word, can you leave the sentence unsaid and listen?</p>
@@ -186,6 +193,9 @@ const jsonLd = [
 </Layout>
 
 <style>
+  .lesson-position { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.2rem; border-top: 1px solid var(--color-line); padding-top: 1rem; margin-bottom: .55rem; font-size: .95rem; }
+  .lesson-position span { color: var(--color-green); font-weight: 700; }
+
   .lesson-next { display: inline-block; padding-block: .65rem; font-weight: 700; }
   .back-link {
     display: block;
