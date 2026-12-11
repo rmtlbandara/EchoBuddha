@@ -1,0 +1,77 @@
+{
+  "steps": [
+    {
+      "name": "Begin learning",
+      "pass": true
+    },
+    {
+      "name": "Open six-lesson guide",
+      "pass": true
+    },
+    {
+      "name": "Contents to first lesson to second lesson",
+      "pass": true
+    },
+    {
+      "name": "Eightfold Path companion",
+      "pass": true
+    },
+    {
+      "name": "Handbook sequential chapters",
+      "pass": true
+    },
+    {
+      "name": "Meditation and safety",
+      "pass": true
+    },
+    {
+      "name": "Latest publication",
+      "pass": true
+    },
+    {
+      "name": "Article to foundational guide",
+      "pass": true
+    },
+    {
+      "name": "Search results and equivalent terms",
+      "pass": true
+    },
+    {
+      "name": "No-results recovery",
+      "pass": true
+    },
+    {
+      "name": "Search recovers after temporary index failure",
+      "pass": true
+    },
+    {
+      "name": "Timer pause, resume, background time and completion",
+      "pass": true
+    },
+    {
+      "name": "Daily selection and full reflection",
+      "pass": true
+    },
+    {
+      "name": "Mobile navigation, focus restoration and active item",
+      "pass": true
+    },
+    {
+      "name": "Skip link and keyboard search dialog",
+      "pass": true
+    },
+    {
+      "name": "Editorial, sources and corrections",
+      "pass": true
+    },
+    {
+      "name": "404 recovery",
+      "pass": true
+    },
+    {
+      "name": "JavaScript disabled",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

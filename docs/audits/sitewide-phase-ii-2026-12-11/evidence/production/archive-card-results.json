@@ -1,0 +1,62 @@
+[
+  {
+    "width": 320,
+    "query": "",
+    "visible": 50,
+    "heightSpread": 0
+  },
+  {
+    "width": 320,
+    "query": "meditation",
+    "visible": 15,
+    "heightSpread": 0
+  },
+  {
+    "width": 390,
+    "query": "",
+    "visible": 50,
+    "heightSpread": 0
+  },
+  {
+    "width": 390,
+    "query": "meditation",
+    "visible": 15,
+    "heightSpread": 0
+  },
+  {
+    "width": 720,
+    "query": "",
+    "visible": 50,
+    "heightSpread": 0
+  },
+  {
+    "width": 720,
+    "query": "meditation",
+    "visible": 15,
+    "heightSpread": 0
+  },
+  {
+    "width": 1024,
+    "query": "",
+    "visible": 50,
+    "heightSpread": 0
+  },
+  {
+    "width": 1024,
+    "query": "meditation",
+    "visible": 15,
+    "heightSpread": 0
+  },
+  {
+    "width": 1440,
+    "query": "",
+    "visible": 50,
+    "heightSpread": 0
+  },
+  {
+    "width": 1440,
+    "query": "meditation",
+    "visible": 15,
+    "heightSpread": 0
+  }
+]

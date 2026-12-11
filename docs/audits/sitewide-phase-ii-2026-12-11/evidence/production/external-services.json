@@ -1,0 +1,48 @@
+{
+  "observationDate": "2026-12-11",
+  "origin": "https://echobuddha.com",
+  "searchConsole": {
+    "scope": "domain property",
+    "indexedPages": 131,
+    "excludedPages": 259,
+    "submittedSitemapStatus": "Success",
+    "processedUrls": 181,
+    "liveSitemapUrls": 182,
+    "inspectedIndexedUrls": [
+      "/learn/",
+      "/learn/buddhist-dictionary/",
+      "/articles/"
+    ],
+    "acceptedPriorityCrawlRequests": [
+      "/learn/",
+      "/learn/buddhist-dictionary/"
+    ],
+    "coreWebVitals": "Insufficient field data over the last 90 days on both device classes."
+  },
+  "bing": {
+    "apexSubmitted": "Success",
+    "wwwDiscovered": "Success",
+    "urlsPerRecord": 181,
+    "warnings": 0
+  },
+  "ga4": {
+    "authenticatedProperty": "EchoBuddha",
+    "testEvidence": "consent-browser-results.json"
+  },
+  "adsense": {
+    "site": "echobuddha.com",
+    "review": "Getting ready",
+    "adsTxt": "Authorized"
+  },
+  "archive": {
+    "visiblePublicationCards": 50,
+    "desktopHeightSpreadCssPx": 0,
+    "footerLabels": [
+      "Pinterest",
+      "YouTube",
+      "Facebook",
+      "Medium"
+    ],
+    "givingStudyImage": "/images/studies/sorting-donated-books.webp"
+  }
+}

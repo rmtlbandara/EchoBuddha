@@ -2713,6 +2713,36 @@
       ],
       "baselineEvidence": "docs/audits/sitewide-phase-ii-2026-12-11/archive-follow-up-baseline.json",
       "baselineEvidenceSha256": "24f9952ced4c3278dcde1e4e03e10bbb850e572d4384b574fe484a348409b5ea"
+    },
+    {
+      "id": "archive-cards-footer-production-2026-12-11",
+      "status": "DEPLOYED",
+      "authorizedBy": "Echo Buddha owner, December 11 Phase II production release and archive follow-up",
+      "authorizedOn": "2026-12-11",
+      "baselineSha": "1781d6fe3879680933f46adffac87090f25094c9",
+      "baselineEvidence": "docs/deployments/receipts/2026-12-11-archive-cards-footer.json",
+      "baselineEvidenceSha256": "e25cc8fc75191942f197eb3ab8af49ca30b906d416302beba1e7a11b1ea5f4f0",
+      "publicRouteRemovals": 0,
+      "indexStateChanges": 0,
+      "ownerChanges": 0,
+      "canonicalChanges": 0,
+      "scope": "Record the final production deployment of the archive and footer changes.",
+      "affectedRoutes": [
+        "/articles/",
+        "Sitewide footer"
+      ],
+      "approvedApplicationFiles": {},
+      "productionSha": "1781d6fe3879680933f46adffac87090f25094c9",
+      "productionDeployedAt": "2026-12-11T15:03:50.990157Z",
+      "latestVerifiedProduction": {
+        "workflowRunId": 48808875607,
+        "cloudflareDeploymentId": "36e9ee89-1bd8-4e70-b1e2-3601b7b5d665",
+        "cloudflareVersionId": "39eecd2c-6b0f-4584-a165-0382d056dcd5",
+        "smokePassed": 15,
+        "independentSmokePassed": 15,
+        "manifestFiles": 883,
+        "indexNowSubmitted": 1
+      }
     }
   ]
 }
