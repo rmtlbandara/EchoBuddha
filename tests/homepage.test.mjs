@@ -52,7 +52,6 @@ test("global footer exposes accessible branded icons in the requested platform o
     ["Pinterest", "https://www.pinterest.com/echobuddha/"],
     ["YouTube", "https://www.youtube.com/@EchoBuddha"],
     ["Facebook", "https://www.facebook.com/EchoBuddha/"],
-    ["Instagram", "https://www.instagram.com/echobuddha/"],
     ["Medium", "https://medium.com/@echobuddha"]
   ];
   const social = homepage.match(/<nav class="footer-social" aria-labelledby="footer-social-heading"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
@@ -74,7 +73,7 @@ test("global footer exposes accessible branded icons in the requested platform o
     assert.match(content, /<path\b[^>]*d="[^"]+"/);
     assert.equal(content.replace(/<[^>]+>/g, "").trim(), "");
   }
-  assert.doesNotMatch(social, /LinkedIn|linkedin|↗/);
+  assert.doesNotMatch(social, /Instagram|instagram|LinkedIn|linkedin|↗/);
 });
 
 test("publisher structured data uses the corrected canonical social identities without duplicates", () => {

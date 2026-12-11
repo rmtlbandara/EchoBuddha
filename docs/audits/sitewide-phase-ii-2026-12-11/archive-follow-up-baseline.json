@@ -1,0 +1,22 @@
+{
+  "baselineSha": "051eee103e4457fd1296ac8e41e9a581595ca1e4",
+  "productionReceipt": "docs/deployments/receipts/2026-12-11-sitewide-phase-ii.json",
+  "historicalInterventions": [
+    {
+      "id": "study-archive-card-2026-12-11",
+      "sha256": "fba218f1a5e504447247e683b119e998b14a91ac50625c7079a4c38cf7f6d925"
+    },
+    {
+      "id": "reader-experience-2026-12-11",
+      "sha256": "614889c047987654a869ca8b2c9b43ae5703336945cc9946b6064aae8ca7f7a9"
+    },
+    {
+      "id": "social-sync-2026-11-01",
+      "sha256": "2e437b0449776dae55dab56d56f83f2f7ac437d90ed5fc4557cde549b00d10fe"
+    },
+    {
+      "id": "immediate-publication-2026-12-11",
+      "sha256": "59786dcd97b6977dff80c3467b56b87ad92d61c20d0bc359f1c00427f24e078d"
+    }
+  ]
+}

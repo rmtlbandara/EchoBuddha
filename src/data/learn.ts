@@ -20,6 +20,7 @@ export type LearningPage = {
   seoTitle?: string;
   publishedDate?: string;
   modifiedDate?: string;
+  cardImage?: { path: string; width: number; height: number; alt: string };
   description: string;
   eyebrow: string;
   intro: string;
@@ -2996,6 +2997,12 @@ export const suttaPages: LearningPage[] = [
   {
   "section": "sutta-for-daily-life",
   "slug": "giving-with-care-an-5-148",
+  "cardImage": {
+    "path": "/images/studies/sorting-donated-books.webp",
+    "width": 800,
+    "height": 450,
+    "alt": "A volunteer sorting donated books into baskets beside an open cardboard box."
+  },
   "title": "Before you give, ask what the gift will ask of its recipient",
   "seoTitle": "Giving with care in Buddhism: what a gift asks of its recipient",
   "description": "Read AN 5.148 alongside a community book donation. Learn how to ask about timing, hidden costs and the recipient’s ability to decline.",

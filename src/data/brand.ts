@@ -9,12 +9,11 @@ export const OFFICIAL_SOCIAL_PROFILES = [
 ] as const;
 
 // Footer order shares the canonical URLs; the established LinkedIn identity remains in sameAs.
-const [facebook, medium, pinterest, youtube, instagram] = OFFICIAL_SOCIAL_PROFILES;
+const [facebook, medium, pinterest, youtube] = OFFICIAL_SOCIAL_PROFILES;
 export const FOOTER_SOCIAL_PROFILES = [
   pinterest,
   youtube,
   facebook,
-  instagram,
   medium
 ] as const;
 

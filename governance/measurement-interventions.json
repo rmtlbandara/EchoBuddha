@@ -2633,6 +2633,86 @@
         }
       ],
       "measurementImpact": "Website navigation and presentation change. Begin the next comparison after confirmed deployment and finalized data."
+    },
+    {
+      "authorizedBy": "Echo Buddha owner, December 11 Phase II release and archive follow-up",
+      "authorizedOn": "2026-12-11",
+      "baselineSha": "051eee103e4457fd1296ac8e41e9a581595ca1e4",
+      "publicRouteRemovals": 0,
+      "indexStateChanges": 0,
+      "ownerChanges": 0,
+      "canonicalChanges": 0,
+      "id": "sitewide-phase-ii-production-2026-12-11",
+      "status": "DEPLOYED",
+      "scope": "Record production delivery of the sitewide study and reader improvements.",
+      "affectedRoutes": [
+        "/start-here/",
+        "/learn/ and learning, reference, handbook and question routes",
+        "/articles/ individual reading routes",
+        "/meditation/ and five-minute practice",
+        "/quotes/",
+        "/tools/",
+        "/search/",
+        "Site search overlay and collection filters"
+      ],
+      "approvedApplicationFiles": {},
+      "productionSha": "051eee103e4457fd1296ac8e41e9a581595ca1e4",
+      "productionDeployedAt": "2026-12-11T14:44:03.388998Z",
+      "baselineEvidence": "docs/deployments/receipts/2026-12-11-sitewide-phase-ii.json",
+      "baselineEvidenceSha256": "f4c16223a1d2092b3c8bd7d05b6e00a7c34b135277169fb0a891ab53505b0d51"
+    },
+    {
+      "authorizedBy": "Echo Buddha owner, December 11 Phase II release and archive follow-up",
+      "authorizedOn": "2026-12-11",
+      "baselineSha": "051eee103e4457fd1296ac8e41e9a581595ca1e4",
+      "publicRouteRemovals": 0,
+      "indexStateChanges": 0,
+      "ownerChanges": 0,
+      "canonicalChanges": 0,
+      "id": "archive-cards-footer-2026-12-11",
+      "status": "AUTHORIZED_RELEASE_CANDIDATE",
+      "scope": "Equalize all archive and category card heights, illustrate the giving study with a relevant photograph and remove the Instagram footer icon.",
+      "affectedRoutes": [
+        "/articles/",
+        "Sitewide footer"
+      ],
+      "approvedApplicationFiles": {
+        "src/components/ArticleCard.astro": "89d5f77348565aad9e41df72c6daffe4a68c6abe87216d5834feec02ba0c2c62",
+        "src/components/Footer.astro": "b406dd371b3abee1a9a73615b2cc0b48d71e25d444b924e300ac58a9ca34d35d",
+        "src/data/brand.ts": "0640e27924d252ac5e2c099c7461d20b57a372b3089e2bc57fb30ac5fdb75a52",
+        "src/data/learn.ts": "cd88f2439520c8bffd210a9870089db05c9715a3bf0006add3de1fccded34840",
+        "src/pages/articles/index.astro": "f0d333ad1c281873160bcff26bbe155b937876d476681603d4897b9f07a4e66a",
+        "public/images/studies/sorting-donated-books.webp": "ab0e43ef0e2f8987bffdb4492cba41b94ec92a93b33c0e2779ff668516bd7d0a"
+      },
+      "supersedesFiles": [
+        {
+          "file": "src/components/ArticleCard.astro",
+          "interventionId": "study-archive-card-2026-12-11",
+          "previousSha256": "7dbc67e83e889c2f3245b6e1e116016152dd18deb5d74604ab1ecc2fb07db591"
+        },
+        {
+          "file": "src/components/Footer.astro",
+          "interventionId": "reader-experience-2026-12-11",
+          "previousSha256": "06d3094a6389dc50dbdfb5fbae91c4b1e52c8310f0953be537d73e9d30d804d6"
+        },
+        {
+          "file": "src/data/brand.ts",
+          "interventionId": "social-sync-2026-11-01",
+          "previousSha256": "f5a2673ef4c43a80a9e2bdc2809cb634d568d287c9dee0f8ff73a2ff9f382004"
+        },
+        {
+          "file": "src/data/learn.ts",
+          "interventionId": "immediate-publication-2026-12-11",
+          "previousSha256": "56502f8b227a6cd6807c9d04a6934fe083fd11fe1d749602ded29be6262aa313"
+        },
+        {
+          "file": "src/pages/articles/index.astro",
+          "interventionId": "reader-experience-2026-12-11",
+          "previousSha256": "02b839a47b729e2882b80b8011e5ff89b765963528abe1218a7eb23d4f08bdbb"
+        }
+      ],
+      "baselineEvidence": "docs/audits/sitewide-phase-ii-2026-12-11/archive-follow-up-baseline.json",
+      "baselineEvidenceSha256": "24f9952ced4c3278dcde1e4e03e10bbb850e572d4384b574fe484a348409b5ea"
     }
   ]
 }

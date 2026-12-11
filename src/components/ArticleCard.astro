@@ -17,7 +17,7 @@ const articleHref = study
   ? `/learn/${study.section}/${study.slug}/`
   : article.content.length > 0 ? `/articles/${article.slug}/` : "";
 const articleUrl = articleHref ? new URL(articleHref, SITE.url).toString() : SITE.url;
-const studyImage = study && getShareImage(articleHref);
+const studyImage = study && (study.cardImage ?? getShareImage(articleHref));
 const thumbnail = studyImage ? studyImage.path : article?.thumbnail;
 const thumbnailUrl = thumbnail ? new URL(thumbnail, SITE.url).toString() : "";
 const categoryName = study ? study.eyebrow : article.category;

@@ -1,0 +1,21 @@
+formFactor,label,path,performanceScore,accessibilityScore,fcpMs,lcpMs,cls,tbtMs,speedIndexMs,totalByteWeight
+mobile,Homepage,/,1,1,913.8822,1438.8822,0,32.058899999999994,979.0081917486052,126882
+mobile,Cornerstone article,/articles/four-noble-truths-explained-simply/,1,1,1055.3813,1505.3813,0,0,1055.3813,89948
+mobile,Learning page,/learn/buddhism-101/what-is-mindfulness/,1,1,755.6903,1355.6903,0.001734273664773513,0,755.6903,53527
+mobile,Quote story,/quotes/mindfulness/a-peaceful-mind-begins-with-one-honest-breath/,1,1,757.3478,1357.3478,0,0,757.3478,93114
+mobile,Daily reflection,/daily-reflections/one-honest-breath/,1,1,754.9281000000001,1354.9281,0,0,754.9281000000001,52174
+mobile,Meditation page,/meditation/breathing-meditation/,1,1,755.4096999999999,1355.4097,0.001734273664773513,0,755.4096999999999,53793
+mobile,Topic hub,/quotes/mindfulness/,1,1,754.7532000000001,1354.7532,0.001734273664773513,0,754.7532000000001,55412
+mobile,Search,/search/,1,1,754.6536000000001,1354.6536,0.001734273664773513,0,754.6536000000001,51137
+mobile,Tools,/tools/,1,1,1055.8679,1505.8678999999997,0,0,1055.8679,70553
+mobile,Privacy,/privacy-policy/,1,1,755.0971,1355.0971,0,0,755.0971,51519
+desktop,Homepage,/,1,1,249.41699999999997,369.41700000000003,0,0,249.41699999999997,158151
+desktop,Cornerstone article,/articles/four-noble-truths-explained-simply/,1,1,292.9916,412.9916,0,0,292.9916,89948
+desktop,Learning page,/learn/buddhism-101/what-is-mindfulness/,1,1,205.7274,325.7274,0,0,205.7274,53527
+desktop,Quote story,/quotes/mindfulness/a-peaceful-mind-begins-with-one-honest-breath/,1,1,206.11630000000002,346.1163,0,0,206.11630000000002,77613
+desktop,Daily reflection,/daily-reflections/one-honest-breath/,1,1,207.59859999999998,327.5986,0,0,207.59859999999998,52174
+desktop,Meditation page,/meditation/breathing-meditation/,1,1,202.8284,322.8284,0,0,202.8284,53793
+desktop,Topic hub,/quotes/mindfulness/,1,1,205.7706,345.77059999999994,0,0,205.7706,90042
+desktop,Search,/search/,1,1,205.53500000000003,325.535,0,0,205.53500000000003,51137
+desktop,Tools,/tools/,1,1,284.7451,404.7451,0,0,284.7451,70553
+desktop,Privacy,/privacy-policy/,1,1,205.0514,325.0514,0,0,205.0514,51519
