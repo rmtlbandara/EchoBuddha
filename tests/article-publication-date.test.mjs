@@ -16,7 +16,7 @@ test("first-published Appreciative Joy date renders on main and category cards",
     const listingCards = cards(read(listing));
     const matches = listingCards.filter(card => card.includes(`href="${route}"`));
     assert.equal(matches.length, 1, listing);
-    assert.ok(listingCards[0].includes(`href="${route}"`), "Newest verified publication appears first: " + listing);
+    assert.ok(listingCards[0].includes(`href="${listing === "/articles/" ? "/learn/sutta-for-daily-life/giving-with-care-an-5-148/" : route}"`), "Newest verified publication appears first: " + listing);
     assert.match(matches[0], new RegExp(`<time datetime="${published}"[^>]*>${readable}</time>`), listing);
   }
 });
@@ -38,7 +38,7 @@ test("every listing card preserves the publication date exposed by its article",
   assert.equal(listingCards.length, 49);
   let previous = "9999-12-31";
   for (const card of listingCards) {
-    const target = card.match(/href="(\/articles\/[^/]+\/)"/)?.[1];
+    const target = card.match(/href="(\/articles\/[^/]+\/|\/learn\/sutta-for-daily-life\/[^/]+\/)"/)?.[1];
     assert.ok(target, "A published article card must have a working detail target");
     const article = schemas(read(target)).find(item => [item["@type"]].flat().includes("Article"));
     assert.ok(article, target);

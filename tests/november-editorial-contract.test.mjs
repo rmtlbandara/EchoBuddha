@@ -119,8 +119,8 @@ test('giving-with-care study retains its source, first publication date and disc
   assert.equal(canonicalHref(page), 'https://echobuddha.com' + route);
   assert.ok(sitemap.has(route));
   assert.equal(search.filter(item => item.url === route).length, 1);
-  assert.match(page, /"datePublished":"2026-12-12"/);
-  assert.match(page, /datetime="2026-12-12"/);
+  assert.match(page, /"datePublished":"2026-12-11"/);
+  assert.match(page, /datetime="2026-12-11"/);
   assert.match(page, /an05\.148\.than\.html/);
   assert.match(page, /children’s books in Tamil/);
 });

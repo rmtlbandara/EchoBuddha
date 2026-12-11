@@ -1,0 +1,25 @@
+{
+  "baselineSha": "4081f2546943362742d01568fc17a93d80567039",
+  "baselineProductionSha": "4118fd437b27eced267671566e369225414c6f8b",
+  "historicalInterventions": [
+    {
+      "id": "giving-with-care-2026-12-12",
+      "sha256": "42d89d6a0634fade5c89869948508ae3ff6133b3410c3332b72beb75ca34772e"
+    },
+    {
+      "id": "november-manuscript-refined-candidate-2026-11-14",
+      "sha256": "f133032a82eb107c9650011b4b4dbbe492e97746d67809dacee861a64fd88585"
+    },
+    {
+      "id": "four-noble-truths-2026-12-01",
+      "sha256": "c8ba63a9c8c4ac645be91ebec47d3f71f642dc8cc4055cb23f5d0eb099441581"
+    }
+  ],
+  "sourceHashes": {
+    "src/data/learn.ts": "dfba26576c13e121dfff8a45db565113783e473ae3f349a767869f394ed76ce1",
+    "src/pages/articles/index.astro": "13ea96e17fe3c352115f104374330b50104a60d9f038c58e7b3bdead4ff3aeaa",
+    "src/pages/learn/[section]/[slug].astro": "8ff70e11d4eb955c34f4b1cd39e56db8c85bfa3ccf21ab39bf5ac2b4e976e467",
+    "src/pages/search-index.json.ts": "52047384d47d1b6f6a2e440ce2daa4758d25f9a55ca77a434cb39cd8f3d49e9d",
+    "src/pages/sitemap.xml.ts": "3e449bc1acd39257047bea1fab1b6adb251523e30b4cafce2b1d6e958ca2d0fe"
+  }
+}

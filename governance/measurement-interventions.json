@@ -2242,6 +2242,61 @@
         }
       ],
       "measurementImpact": "Prepared locally December 11. Record actual release and collection window when deployed."
+    },
+    {
+      "id": "immediate-publication-2026-12-11",
+      "status": "AUTHORIZED_RELEASE_CANDIDATE",
+      "authorizedBy": "Echo Buddha owner, immediate publication brief",
+      "authorizedOn": "2026-12-11",
+      "baselineSha": "4081f2546943362742d01568fc17a93d80567039",
+      "baselineProductionSha": "4118fd437b27eced267671566e369225414c6f8b",
+      "baselineEvidence": "docs/audits/immediate-publication-2026-12-11/PRE_RELEASE_BASELINE.json",
+      "baselineEvidenceSha256": "579a4999a5803d11eba4cc514fa480f605ca1ad69b12e03567e1ac06c08b2000",
+      "publicRouteRemovals": 0,
+      "indexStateChanges": 0,
+      "ownerChanges": 0,
+      "canonicalChanges": 0,
+      "scope": "Publish the approved AN 5.148 study today; synchronize reader-visible dates, archive, discovery and publication metadata.",
+      "affectedRoutes": [
+        "/learn/sutta-for-daily-life/giving-with-care-an-5-148/",
+        "/articles/",
+        "/learn/sutta-for-daily-life/"
+      ],
+      "approvedApplicationFiles": {
+        "src/data/learn.ts": "56502f8b227a6cd6807c9d04a6934fe083fd11fe1d749602ded29be6262aa313",
+        "src/pages/articles/index.astro": "6f52e18abf3e75ea99bb1078adbd1bfef0c7dea95ab0ccd92c7e6d5a604cab55",
+        "src/pages/learn/[section]/[slug].astro": "6bf4a4c53e9ae131bc8b8c4f175c7bb8a7004d0ee7c703651fc81cee34fca742",
+        "src/pages/search-index.json.ts": "5085573845ad2143e2e75b9eba6530ca36d0b449e4acee0bd2488ef961e12abd",
+        "src/pages/sitemap.xml.ts": "055c3cac4039432f59090d989f32028c58a3dca7dd3ca879de3c67f6b2270731"
+      },
+      "supersedesFiles": [
+        {
+          "file": "src/data/learn.ts",
+          "interventionId": "giving-with-care-2026-12-12",
+          "previousSha256": "dfba26576c13e121dfff8a45db565113783e473ae3f349a767869f394ed76ce1"
+        },
+        {
+          "file": "src/pages/articles/index.astro",
+          "interventionId": "november-manuscript-refined-candidate-2026-11-14",
+          "previousSha256": "13ea96e17fe3c352115f104374330b50104a60d9f038c58e7b3bdead4ff3aeaa"
+        },
+        {
+          "file": "src/pages/learn/[section]/[slug].astro",
+          "interventionId": "giving-with-care-2026-12-12",
+          "previousSha256": "8ff70e11d4eb955c34f4b1cd39e56db8c85bfa3ccf21ab39bf5ac2b4e976e467"
+        },
+        {
+          "file": "src/pages/search-index.json.ts",
+          "interventionId": "four-noble-truths-2026-12-01",
+          "previousSha256": "52047384d47d1b6f6a2e440ce2daa4758d25f9a55ca77a434cb39cd8f3d49e9d"
+        },
+        {
+          "file": "src/pages/sitemap.xml.ts",
+          "interventionId": "four-noble-truths-2026-12-01",
+          "previousSha256": "3e449bc1acd39257047bea1fab1b6adb251523e30b4cafce2b1d6e958ca2d0fe"
+        }
+      ],
+      "measurementImpact": "One new indexable study. Compare growth only after observing finalized periods."
     }
   ]
 }

@@ -3002,7 +3002,7 @@ export const suttaPages: LearningPage[] = [
   "eyebrow": "Sutta for Daily Life",
   "intro": "You have a box of books for a community reading room. They are good books, and you would like someone else to enjoy them. The room opens only on Saturdays. If you leave the box outside on Friday, who will bring it out of the rain? Who has the shelf space? A gift can be free to its giver and expensive to receive.",
   "presentation": "manuscript",
-  "publishedDate": "2026-12-12",
+  "publishedDate": "2026-12-11",
   "sections": [
     {
       "heading": "Giving in AN 5.148",
