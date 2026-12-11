@@ -1,0 +1,30 @@
+{
+  "sitemap.xml": {
+    "baseline": "d82e06d5acca5b93d64cc098fb753074ef6f0128bd0ae10efd5ee8b0f956f43e",
+    "candidate": "d82e06d5acca5b93d64cc098fb753074ef6f0128bd0ae10efd5ee8b0f956f43e"
+  },
+  "search-index.json": {
+    "baseline": "d9ec1a377a8f67387a8eb636e499823859168c20133fc6b48c21e6ed263ca7f8",
+    "candidate": "d9ec1a377a8f67387a8eb636e499823859168c20133fc6b48c21e6ed263ca7f8"
+  },
+  "robots.txt": {
+    "baseline": "2e625514d2ec825f8b1638ab8094f1ebf53669bbbc41656263f67d246c60d6e1",
+    "candidate": "2e625514d2ec825f8b1638ab8094f1ebf53669bbbc41656263f67d246c60d6e1"
+  },
+  "ads.txt": {
+    "baseline": "ce9bd36c4bfed732f7e84f43b427986394ed8819bc4a3357c1236b395ab7b32b",
+    "candidate": "ce9bd36c4bfed732f7e84f43b427986394ed8819bc4a3357c1236b395ab7b32b"
+  },
+  "_headers": {
+    "baseline": "16c0ab41ead01926a385e65d1870467cec8f274d82d2ee7de05b5b5166e9a4b3",
+    "candidate": "16c0ab41ead01926a385e65d1870467cec8f274d82d2ee7de05b5b5166e9a4b3"
+  },
+  "_redirects": {
+    "baseline": "db0ddd5f9ccdeb5a631acee7e5aacaa604aa620de7ba51f86eb48b5bf7a982be",
+    "candidate": "db0ddd5f9ccdeb5a631acee7e5aacaa604aa620de7ba51f86eb48b5bf7a982be"
+  },
+  "indexnow-manifest.json": {
+    "baseline": "b96bb691de8b15ca8f33604a9d0be232c4c5d277eaab420614ecca25d057e087",
+    "candidate": "044310e94cbaaa5e79f84f2b96e21dde2747ff08e358c7cdda33682e34a106ac"
+  }
+}
