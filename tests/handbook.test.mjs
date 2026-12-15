@@ -17,12 +17,12 @@ const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
 const routes = handbookPages.map(getHandbookPath);
 const escapeRegex = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
-test("handbook contains fifteen substantial, unique, source-aware chapters across three parts", () => {
-  assert.equal(handbookPages.length, 15);
-  assert.deepEqual(handbookPages.map((page) => page.number), Array.from({ length: 15 }, (_, index) => index + 1));
-  assert.deepEqual(handbookParts.map(({ id, chapters }) => [id, chapters.length]), [["part-1", 8], ["part-2", 4], ["part-3", 3]]);
-  assert.equal(new Set(handbookPages.map((page) => page.slug)).size, 15);
-  assert.equal(new Set(handbookPages.map((page) => page.title)).size, 15);
+test("handbook contains seventeen substantial, unique, source-aware chapters across three parts", () => {
+  assert.equal(handbookPages.length, 17);
+  assert.deepEqual(handbookPages.map((page) => page.number), Array.from({ length: 17 }, (_, index) => index + 1));
+  assert.deepEqual(handbookParts.map(({ id, chapters }) => [id, chapters.length]), [["part-1", 8], ["part-2", 4], ["part-3", 5]]);
+  assert.equal(new Set(handbookPages.map((page) => page.slug)).size, 17);
+  assert.equal(new Set(handbookPages.map((page) => page.title)).size, 17);
   for (const page of handbookPages) {
     const readable = [page.intro, page.takeaway, ...page.sections.flatMap((section) => [section.heading, ...section.paragraphs, ...(section.points ?? [])])]
       .join(" ")
@@ -33,7 +33,7 @@ test("handbook contains fifteen substantial, unique, source-aware chapters acros
     assert.ok(page.sections.length >= 4);
     assert.ok(page.sources.length >= 3);
     assert.ok(page.relatedLinks.length >= 3);
-    const publishedDate = { "part-1": "2026-09-25", "part-2": "2026-11-03", "part-3": HANDBOOK_CONTENT_UPDATED }[page.part];
+    const publishedDate = { "part-1": "2026-09-25", "part-2": "2026-11-03", "part-3": [15, 16].includes(page.number) ? HANDBOOK_CONTENT_UPDATED : "2026-11-27" }[page.part];
     const modifiedDate = page.part === "part-3" ? publishedDate
       : page.slug === "qualities-of-a-lay-buddhist" ? "2026-11-11"
       : page.number >= 7 ? "2026-11-03" : "2026-09-26";
@@ -46,14 +46,14 @@ test("handbook contains fifteen substantial, unique, source-aware chapters acros
   }
 });
 
-test("handbook generates one hub and exactly fifteen canonical article routes", () => {
+test("handbook generates one hub and exactly seventeen canonical article routes", () => {
   const hub = read(`dist${HANDBOOK_PATH}/index.html`);
   assert.match(hub, new RegExp(`<link rel="canonical" href="https://echobuddha.com${HANDBOOK_PATH}/"`));
   assert.match(hub, /"@type":"CollectionPage"/);
   assert.match(hub, /"@type":"ItemList"/);
-  assert.match(hub, /"numberOfItems":15/);
+  assert.match(hub, /"numberOfItems":17/);
   assert.match(hub, /"@type":"BreadcrumbList"/);
-  assert.equal((hub.match(/class="surface chapter-card"/g) ?? []).length, 15);
+  assert.equal((hub.match(/class="surface chapter-card"/g) ?? []).length, 17);
   assert.match(hub, /Part I · The Triple Gem &amp; Refuge/);
   assert.match(hub, /Part II · The Lay Buddhist Path/);
   assert.match(hub, /Part III · Buddhist Ethics &amp; Wholesome Living/);
@@ -92,16 +92,16 @@ test("home, Learn, search, and sitemap discover the complete handbook without du
   const search = JSON.parse(read("dist/search-index.json"));
   assert.match(homepage, new RegExp(`${HANDBOOK_PATH}/`));
   assert.match(learn, new RegExp(`${HANDBOOK_PATH}/`));
-  assert.match(homepage, /3 parts · 15 chapters/);
-  assert.match(learn, /3 parts · 15 chapters/);
+  assert.match(homepage, /3 parts · 17 chapters/);
+  assert.match(learn, /3 parts · 17 chapters/);
   assert.equal(search.filter((item) => item.url === `${HANDBOOK_PATH}/`).length, 1);
-  assert.equal((sitemap.match(new RegExp(`https://echobuddha.com${HANDBOOK_PATH}/`, "g")) ?? []).length, 16);
+  assert.equal((sitemap.match(new RegExp(`https://echobuddha.com${HANDBOOK_PATH}/`, "g")) ?? []).length, 18);
   for (const route of routes) {
     assert.equal(search.filter((item) => item.url === route).length, 1);
     assert.equal((sitemap.match(new RegExp(`https://echobuddha.com${escapeRegex(route)}`, "g")) ?? []).length, 1);
   }
   const corpus = JSON.stringify(search.filter((item) => item.url.startsWith(`${HANDBOOK_PATH}/`)));
-  for (const term of ["Triple Gem", "Three Jewels", "taking refuge", "Buddha refuge", "Dhamma refuge", "Sangha refuge", "Saṅgha", "devas", "stupa", "cetiya", "Bodhi tree", "lay Buddhist", "upasaka", "Five Precepts", "AN 8.25", "AN 9.17", "patta nikkujjana", "bhikkhu", "monastic community", "ten unskillful actions", "pāṇātipāta", "vipāka", "MN 136"]) {
+  for (const term of ["Triple Gem", "Three Jewels", "taking refuge", "Buddha refuge", "Dhamma refuge", "Sangha refuge", "Saṅgha", "devas", "stupa", "cetiya", "Bodhi tree", "lay Buddhist", "upasaka", "Five Precepts", "AN 8.25", "AN 9.17", "patta nikkujjana", "bhikkhu", "monastic community", "ten unskillful actions", "pāṇātipāta", "vipāka", "MN 136", "adinnadana", "adattādāna", "kamesu micchacara", "consent in Buddhism"]) {
     assert.match(corpus, new RegExp(term, "i"), term);
   }
 });
@@ -143,11 +143,11 @@ test("coverage and asset evidence are complete", () => {
   ];
   assert.match(audit, /All 12 supplied photograph pages/);
   assert.match(audit, /All 10 Part III source photographs/);
-  assert.equal(new Set(handbookPages.map((page) => page.image.src)).size, 15);
+  assert.equal(new Set(handbookPages.map((page) => page.image.src)).size, 17);
   for (const image of imagePaths) {
     assert.ok(fs.existsSync(path.join(root, image)), image);
     const stat = fs.statSync(path.join(root, image));
-    const partThreeImage = imagePaths.slice(-12).includes(image);
+    const partThreeImage = imagePaths.slice(-20).includes(image);
     assert.ok(stat.size > (partThreeImage ? 10_000 : 30_000), image);
     if (partThreeImage && image.endsWith("-800.avif")) assert.ok(stat.size < 80_000, image);
   }

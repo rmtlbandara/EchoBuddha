@@ -1,0 +1,46 @@
+{
+  "observedOn": "2026-12-15",
+  "baselineSha": "6b7e264ca016ae68c83d2856c4e2e521146d898d",
+  "productionReceipt": "docs/deployments/receipts/2026-12-11-archive-cards-footer.json",
+  "observedProduction": {
+    "schemaVersion": 1,
+    "sha": "1781d6fe3879680933f46adffac87090f25094c9",
+    "ref": "refs/heads/main",
+    "builtAt": "2026-12-11T15:02:33.886Z"
+  },
+  "handbookParts": [
+    8,
+    4,
+    3
+  ],
+  "openPullRequests": [
+    9,
+    14,
+    55,
+    56,
+    79,
+    95
+  ],
+  "historicalInterventions": [
+    {
+      "id": "handbook-part-three-2026-11-27",
+      "sha256": "704e993d6d865b4f7007e48fc272fe5091786ee8538b836daebcee22e47acc11"
+    },
+    {
+      "id": "archive-cards-footer-2026-12-11",
+      "sha256": "95d30abd202c5288b6900f91a2df377c0be7bc7d523b652072d278b7e8246dba"
+    },
+    {
+      "id": "giving-with-care-2026-12-12",
+      "sha256": "42d89d6a0634fade5c89869948508ae3ff6133b3410c3332b72beb75ca34772e"
+    },
+    {
+      "id": "sitewide-phase-ii-2026-12-11",
+      "sha256": "b2e1e7238921612c5a944d0530a714b52d38d14e9cf35078b49706018e485c63"
+    },
+    {
+      "id": "four-noble-truths-2026-12-01",
+      "sha256": "c8ba63a9c8c4ac645be91ebec47d3f71f642dc8cc4055cb23f5d0eb099441581"
+    }
+  ]
+}

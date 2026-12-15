@@ -51,3 +51,12 @@ Each 1672×941 PNG was inspected and cropped to 16:9. Each basename below has a 
 | `kamma-responsibility-and-results` | Concentric ripples spreading across still water beside a stone pond edge | `exec-ac81aaab-ae45-4ad2-9ab0-9a8efde2c7bd.png` | 23,999 / 50,324 | 63,963 / 132,246 |
 
 The prompts used realistic, quiet natural scenes with muted greens, stone and earth tones, ample 16:9 composition, and exclusion of lettering, logos, people and graphic material. The footpath suggests a choice, the snail gives the protection of small life a concrete subject, and the pond ripples accompany a discussion of effects. Browser images prefer AVIF with WebP fallback. The full-width social images are WebP with explicit 1600×900 dimensions.
+
+## Precept expansion • licensed photographs
+
+| Chapter | Source and rights | Production treatment |
+| --- | --- | --- |
+| Second | Лапоть, [Weighing scales and weights – Goritsky monastery, Pereslavl museum](https://commons.wikimedia.org/wiki/File:Weighing_scales_and_weights_-_Goritsky_monastery,_Pereslavl_museum.jpg). Commons lists CC0. | The balance and weights illustrate the honest-measure discussion. A 3639 × 3260 original was cropped around the central display. |
+| Third | BVBurton, [Garden Benches at Airlie Gardens Wilmington](https://commons.wikimedia.org/wiki/File:Garden_Benches_at_Airlie_Gardens_Wilmington.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | The 2644 × 1957 original was cropped toward the seats. All adapted versions retain CC BY-SA 4.0. The chapter credits creator, source, alteration and licence. |
+
+Both sets use the chapter slug in the refined directory, at 1600 × 900 and 800 × 450 in WebP and AVIF. The chapter template declares dimensions, supplies responsive sources, and prioritises the hero. These are photographs of objects and a garden, with no illustrative claims about identifiable people.

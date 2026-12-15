@@ -21,7 +21,7 @@ const q10q12Routes = [
 const q9Route = '/learn/questions-about-buddhism/which-cetiya-gives-more-merit/';
 const questionHub = '/learn/questions-about-buddhism/';
 const handbookHub = '/learn/buddhist-handbook/';
-const handbookPartThree = ['ten-unwholesome-actions', 'non-harming-first-precept', 'kamma-responsibility-and-results'].map(slug => handbookHub + slug + '/');
+const handbookPartThree = ['ten-unwholesome-actions', 'non-harming-first-precept', 'second-precept-not-stealing', 'third-precept-sexual-misconduct', 'kamma-responsibility-and-results'].map(slug => handbookHub + slug + '/');
 const householdChapter = handbookHub + 'households-sangha-accountability/';
 
 test('November candidate preserves every protected library body and its metadata', () => {

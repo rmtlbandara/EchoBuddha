@@ -1203,7 +1203,7 @@ export const buddhism101Pages: LearningPage[] = [
     presentation: "manuscript",
     section: "buddhism-101",
     slug: "five-precepts-buddhism",
-    modifiedDate: "2026-11-14",
+    modifiedDate: "2026-12-15",
     title: "The Five Precepts in Buddhism",
     seoTitle: "The Five Precepts in Buddhism: A Beginner's Guide to Ethical Living",
     description:
@@ -1229,14 +1229,14 @@ export const buddhism101Pages: LearningPage[] = [
     "heading": "The Second Precept: Respect for What Is Not Given",
     "paragraphs": [
       "The second precept trains us not to take what is not freely given. It includes obvious stealing, but it also touches time, credit, attention, and trust. At work, it may mean not claiming another person's effort. In digital life, it may mean not using someone else's words, images, or private information carelessly.",
-      "This precept encourages contentment and honesty. Much stealing begins before the hand moves; it begins with the mind that says, I must have what is not mine. Noticing that movement is already practice."
+      "This precept encourages contentment and honesty. Much stealing begins before the hand moves; it begins with the mind that says, I must have what is not mine. The handbook chapter on <a href='/learn/buddhist-handbook/second-precept-not-stealing/'>taking only what is given</a> follows that distinction through a mistaken exchange, a borrowed item, and a community fund."
     ]
   },
   {
     "heading": "The Third Precept: Care in Sexual Conduct",
     "paragraphs": [
       "The third precept trains us to avoid sexual misconduct. For lay life, this means relating to sexuality with honesty, consent, responsibility, and non-harm. It asks us not to use another person for craving, secrecy, pressure, betrayal, or manipulation.",
-      "A beginner can practice this precept by respecting boundaries, keeping promises, avoiding exploitative situations, and remembering that desire does not remove responsibility. The precept is not anti-love. It protects trust so that affection is not mixed with harm."
+      "A beginner can practice this precept by respecting boundaries, keeping promises, avoiding exploitative situations, and remembering that desire does not remove responsibility. Read the handbook chapter on <a href='/learn/buddhist-handbook/third-precept-sexual-misconduct/'>sexual responsibility and respect</a> for the traditional four factors and their limits in questions about consent."
     ]
   },
   {

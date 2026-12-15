@@ -13,7 +13,9 @@ export type HandbookSource = {
     | "Traditional Theravāda manual"
     | "Theravāda commentary / tradition"
     | "Sri Lankan cultural practice"
-    | "Academic reference";
+    | "Academic reference"
+    | "Image credit"
+    | "Public health guidance";
   note: string;
 };
 
@@ -66,11 +68,11 @@ export const HANDBOOK_PARTS = {
   },
   "part-3": {
     numeral: "III", title: "Buddhist Ethics & Wholesome Living",
-    description: "The ten courses of action, the First Precept, and what early Buddhist texts say about intention, responsibility, and the results of kamma."
+    description: "The ten courses of action, the first three lay precepts, and what early Buddhist texts say about intention, responsibility, and the results of kamma."
   }
 } as const;
 export const HANDBOOK_DESCRIPTION = "A source-aware guide to the Triple Gem, refuge, lay practice, and Buddhist ethics, including the ten courses of action, non-harming, and karmic results.";
-export const HANDBOOK_CONTENT_UPDATED = "2026-11-27";
+export const HANDBOOK_CONTENT_UPDATED = "2026-12-15";
 export const HANDBOOK_IMAGE = "/images/handbook/refined/buddhist-life-practice-handbook.webp";
 export const HANDBOOK_IMAGE_AVIF = "/images/handbook/refined/buddhist-life-practice-handbook.avif";
 export const HANDBOOK_IMAGE_WIDTH = 1600;
@@ -1011,7 +1013,7 @@ export const handbookPages: HandbookPage[] = [
     previous: { label: "Practicing for Yourself and Others", href: `${HANDBOOK_PATH}/practicing-for-yourself-and-others/` },
     next: { label: "The Ten Unwholesome Actions", href: `${HANDBOOK_PATH}/ten-unwholesome-actions/` }
   },
-  ...getEthicsChapters(HANDBOOK_PATH, HANDBOOK_CONTENT_UPDATED)
+  ...getEthicsChapters(HANDBOOK_PATH, "2026-11-27")
 ];
 
 export const handbookParts = (Object.keys(HANDBOOK_PARTS) as HandbookPage["part"][]).map((id) => ({

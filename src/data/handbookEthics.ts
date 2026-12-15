@@ -17,6 +17,18 @@ export function getEthicsChapters(base: string, publishedDate: string): Handbook
   const chapter = (slug: string, label: string) => ({ label, href: `${base}/${slug}/` });
   const partDetails = { part: "part-3" as const, publishedDate, modifiedDate: publishedDate };
 
+  const second = "second-precept-not-stealing";
+  const third = "third-precept-sexual-misconduct";
+  const secondTitle = "The Second Precept: Taking Only What Is Given";
+  const thirdTitle = "The Third Precept: Sexual Responsibility and Respect";
+  const newEdition = { part: "part-3" as const, publishedDate: "2026-12-15", modifiedDate: "2026-12-15" };
+  const fivePrecepts = { label: "The Five Precepts", href: "/learn/buddhism-101/five-precepts-buddhism/" };
+  const paliCorpus = "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/main/romn/";
+  const silaSource: HandbookSource = { label: "The five lay training rules", href: "https://www.accesstoinsight.org/ptf/dhamma/sila/pancasila.html", sourceType: "Traditional Theravāda manual", note: "A modern reference sheet giving the lay formula in Pāli, with an English rendering." };
+  const bodhiSource: HandbookSource = { label: "Bhikkhu Bodhi, Going for Refuge & Taking the Precepts", href: "https://accesstoinsight.org/lib/authors/bodhi/wheel282.html", sourceType: "Traditional Theravāda manual", note: "See the sections on the second and third precepts for intention, completion and moral gravity." };
+  const resultsSource = discourse("Results (AN 8.40)", "AN/AN8_40", "Connects habitual conduct with rebirth and results within human life.");
+  const sivakaSource = discourse("To Sīvaka (SN 36.21)", "SN/SN36_21", "Identifies several causes of painful feeling.");
+
   return [
     {
       ...partDetails,
@@ -153,11 +165,161 @@ export function getEthicsChapters(base: string, publishedDate: string): Handbook
       relatedTerms: ["Pāṇātipāta", "Sīla", "Karuṇā", "Mettā", "Cetanā"],
       searchTerms: ["first Buddhist precept", "non-harming", "panatipata", "pāṇātipāta", "Buddhist precept taking life", "compassion for animals"],
       previous: chapter(ten, "The Ten Unwholesome Actions"),
+      next: chapter(second, secondTitle)
+    },
+    {
+      ...newEdition,
+      number: 15,
+      slug: second,
+      title: secondTitle,
+      seoTitle: "The Second Buddhist Precept and Taking What Is Not Given",
+      description: "Study the five factors of stealing, the traditional groups of twenty-five cases, and the practice of honesty in trade, borrowing, shared funds, and repair.",
+      intro: "Two umbrellas stand by the door after a meeting. You carry one home and only then notice the initials on its handle. The person who owns it is already inconvenienced. What difference does it make that you thought it was yours?",
+      takeawayHeading: "The promise behind the rule",
+      takeaway: "Adinnādānā veramaṇī sikkhāpadaṃ samādiyāmi means “I undertake the training to refrain from taking what has not been given.” In the umbrella case, the mistake calls for a return. The choice to keep it once you recognise the initials would be a fresh decision.",
+      image: ethicsImage(second, "A hanging balance above a collection of metal weights in a museum display"),
+      sections: [
+        {
+          heading: "What has the owner actually given?",
+          paragraphs: [
+            "The Pāli word <i>adinnādāna</i> joins what is ungiven with the act of taking. The spelling <i>adattādāna</i> appears in the handbook’s source manual. In MN 41 the example is spare. Something of value belongs to someone else, in a village or away from one, and a person takes it with a thief’s intention. An absent owner still has a claim.",
+            "Permission has a scope. A neighbour who lends you a bicycle for a week has given you its use for that week. A colleague who leaves a laptop in your care has entrusted it to you for safekeeping. If you find a wallet on an empty seat, the empty seat tells you little about the owner’s wishes. Keeping it safe while arranging its return honours the claim that still exists."
+          ]
+        },
+        {
+          heading: "Five questions about an intentional taking",
+          paragraphs: [
+            "A Theravāda commentary on the training rules asks whether five things came together. Did the item belong to another? Did the person recognise that? Did they intend to take it dishonestly? Did they act on that intention? Did their action accomplish the taking?",
+            "These questions explain why two identical movements of a hand can mean different things. When you first picked up the umbrella, you lacked both recognition and dishonest intent. On discovering the mistake, you can call the meeting organiser and arrange an exchange. Someone who sets out to take an umbrella they know belongs to another has already cultivated one of the <a href='/articles/three-poisons-buddhism-explained/'>three unwholesome roots</a>, greed, even if they turn back before taking it. That moment of turning back is worth attending to. It is a place where restraint can be learned."
+          ]
+        },
+        {
+          heading: "Why a monastic commentary counts twenty-five cases",
+          paragraphs: [
+            "The Samantapāsādikā, a commentary on monastic discipline, examines the second rule of defeat for monks in five groups of five. The groups look at the same ethical problem from several angles. A lay reader can learn from the distinctions while leaving monastic judgments to their own setting."
+          ],
+          points: [
+            "<strong>Different kinds of possessions (nānābhaṇḍapañcaka).</strong> The manual considers a wrongful claim, goods in transit, an entrusted deposit, a change of destination, and removal from where goods are kept. Someone can lose control of an item even when they never see a hand reach for it.",
+            "<strong>One kind of possession (ekabhaṇḍapañcaka).</strong> The manual revisits those five relationships through animals. A claim to an animal, transport, temporary care, its destination, and its removal all involve responsibilities toward its keeper. The older commentary uses a broader historical category of living beings. Its social assumptions belong to its time.",
+            "<strong>Who acts (sāhatthikapañcaka).</strong> The five cases concern personal taking, directing someone else, disposing of goods for later gain, an instruction that subsequently takes effect, and inducing an owner to abandon a claim. The person who benefits may never have held the goods.",
+            "<strong>How people participate (pubbapayogapañcaka).</strong> Prior direction, an act that accomplishes the taking as it occurs, a shared undertaking, an agreed time, and an agreed signal distinguish forms of deliberate participation. Simply being present tells us little about a person’s intention.",
+            "<strong>How a claim is defeated (theyyāvahārapañcaka).</strong> This group covers stealth or deceit, coercion, a conditional intention, concealment, and interference with an allocation by lot. Fair dealing gives the other person a truthful account and honours the allocation they were promised."
+          ]
+        },
+        {
+          heading: "An honest measure at work",
+          paragraphs: [
+            "Imagine a customer buying a kilogram of rice. The weight displayed on the scale and the weight in the bag should describe the same purchase. An honest seller checks the measure, describes the grade accurately, and corrects a short delivery even if the customer has already left. A buyer who spots a duplicated refund has an opportunity to offer the same care in return.",
+            "In MN 117, refraining from taking what is not given is one element of Right Action. Right livelihood brings this training into the way a living is earned. A freelancer can distinguish a deposit from a payment already earned. A manager can correct missing hours on a worker’s payslip and pay a supplier the agreed amount. A volunteer given donations for meals can keep a record and ask the donors before redirecting the money. Declining to sign a misleading invoice may be the point at which the precept costs something.",
+            "These are present-day applications. Access to a shared drive gives a person some technical abilities while a licence or agreement sets the permitted use. Check before reusing an image and name the person who did the work. A missing credit deserves correction even where the traditional five factors of theft have not been established."
+          ]
+        },
+        {
+          heading: "The weight of a loss",
+          paragraphs: [
+            "Earlier Theravāda writers consider the value taken, the person affected and the strength of the motives. The manual places special weight on gifts entrusted to the Saṅgha, the monastic community. A gift intended for common use supports many people. Turning it to private use also betrays the person who gave it. These traditional distinctions give no one permission to steal from a person they judge less virtuous.",
+            "A modest sum can be someone’s fare home. A pattern of small losses can leave a whole workplace suspicious of one another. Those consequences are visible. AN 8.40 also describes painful rebirth and loss of wealth as possible ripening of habitual stealing within Buddhist teaching. SN 36.21 gives several causes for painful experience. Poverty, homelessness or illness cannot establish that a particular person stole. A court’s judgment answers a legal question under local law."
+          ]
+        },
+        {
+          heading: "What can be given back?",
+          paragraphs: [
+            "Begin with the loss the other person is still carrying. Return the item, replace what was used, correct the ledger, or tell the person responsible for the fund what happened. Where direct contact would cause further harm, seek an appropriate intermediary. Someone whose trust was broken may need time and evidence before entrusting anything again.",
+            "MN 61 invites reflection before, during, and after an action. One practice for the coming week is to check a single outstanding loan or payment and follow through on it. <a href='/learn/sutta-for-daily-life/giving-with-care-an-5-148/'>Giving with care</a> grows from the same recognition of another person’s needs. Once the borrowed bicycle is back, you are free to offer the neighbour something that is yours to give."
+          ]
+        }
+      ],
+      sourceNote: "MN 41 supplies the lay ethical account. The five factors and twenty-five cases belong to later Theravāda analysis. The workplace and umbrella examples are original applications.",
+      sources: [
+        silaSource, bodhiSource,
+        discourse("The people of Sāla (MN 41)", "MN/MN41", "Describes intentional taking among the three bodily courses of action."),
+        { label: "Paramatthajotikā I, commentary on the training rules", href: paliCorpus + "s0501a.att.xml", sourceType: "Theravāda commentary / tradition", note: "The passage beginning Adinnādānassāpi pañceva gives the five factors." },
+        { label: "Samantapāsādikā, commentary on the second pārājika", href: paliCorpus + "vin01a.att.xml", sourceType: "Theravāda Vinaya and commentary", note: "Locate Pañca pañcakāni in the Roman-script edition for the five group names and their subdivisions." },
+        discourse("Advice to Rāhula (MN 61)", "MN/MN61", "Reflection and correction before, during and after action."),
+        discourse("The Great Forty (MN 117)", "MN/MN117", "Places these bodily restraints within Right Action."),
+        resultsSource, sivakaSource,
+        { label: "Photograph of weighing scales and weights, Pereslavl Museum", href: "https://commons.wikimedia.org/wiki/File:Weighing_scales_and_weights_-_Goritsky_monastery,_Pereslavl_museum.jpg", sourceType: "Image credit", note: "Wikimedia Commons, CC0. Cropped for the handbook." }
+      ],
+      relatedLinks: [fivePrecepts, { label: "Right Livelihood", href: "/learn/buddhism-101/right-livelihood-buddhism/" }, chapter(results, "Kamma, Responsibility, and Results")],
+      relatedTerms: ["Adinnādāna", "Cetanā", "Sīla", "Dāna"],
+      searchTerms: ["second precept", "second Buddhist precept", "Buddhist ethics", "taking what is not given", "non-stealing", "adinnadana", "adattadana", "adattādāna", "Buddhist business ethics", "five factors of stealing"],
+      previous: chapter(first, "Non-Harming and the First Precept"),
+      next: chapter(third, thirdTitle)
+    },
+    {
+      ...newEdition,
+      number: 16,
+      slug: third,
+      title: thirdTitle,
+      seoTitle: "The Third Buddhist Precept, Sexual Misconduct and Consent",
+      description: "Read the lay Third Precept in its early Buddhist and Theravāda settings, with guidance on consent, fidelity, unequal power, safeguarding, and responsibility.",
+      intro: "What promises has each person made, and how free is each person to choose? These questions can have different answers. Two people may want a relationship while one is concealing a commitment. Someone who depends on a partner for housing may appear to agree while fearing the cost of refusal. This chapter discusses coercion and abuse in non-graphic terms.",
+      takeawayHeading: "The lay undertaking",
+      takeaway: "Kāmesu micchācārā veramaṇī sikkhāpadaṃ samādiyāmi means “I undertake the training to refrain from sexual misconduct.” Lay practice allows intimacy. It calls for honesty about commitments and care for each person’s freedom and safety.",
+      image: ethicsImage(third, "Two adjoining stone garden benches beneath a leafy canopy at Airlie Gardens"),
+      sections: [
+        {
+          heading: "Reading an ancient household teaching",
+          paragraphs: [
+            "In MN 41 the speaker addresses householders. The examples of <i>kāmesu micchācāra</i>, misconduct in sexual relations, are framed from a man’s standpoint. They include women described as under family or community protection, married women and women already pledged to someone. The list tells us something about kinship and vulnerability in the society the discourse addresses. A family’s permission could never supply another person’s consent.",
+            "DN 31 places fidelity among reciprocal household responsibilities. A reader today can ask what each person has promised and whether another person has information they need to choose freely. Lying about an existing relationship denies them that opportunity. The concern applies across genders and sexual orientations.",
+            "The distinction between forms of training matters here. The ordinary five lay precepts concern misconduct. The eight-precept observance includes celibacy, as do the ten training rules in Khuddakapāṭha 2. Monastic discipline also requires celibacy. MN 117 names refraining from sexual misconduct as part of <a href='/learn/eightfold-path/'>Right Action on the Eightfold Path</a>. SN 45.8, addressed to monks, uses the stricter formulation."
+          ]
+        },
+        {
+          heading: "What the four factors were meant to explain",
+          paragraphs: [
+            "The commentary on MN 9 analyses a completed course of misconduct through four factors. It identifies a partner within the traditionally prohibited circumstances, the intention to engage with that person, a personal effort expressing that intention, and willing participation in the completed act. These distinctions concern the conduct of the person whose intention is being assessed.",
+            "The fourth factor is especially easy to mistranslate. Bhikkhu Bodhi explains acceptance as excluding the person who was forced. Reading the word as a test of whether a survivor felt a sensation does serious harm. An involuntary bodily response, freezing, silence or compliance under pressure cannot establish consent. Responsibility for coercion belongs to the person who used it.",
+            "The commentary calls the act personal. Someone who orders abuse, enables it or conceals it is still responsible for those choices. A community that hears a report has decisions of its own to make about safety and access to support."
+          ]
+        },
+        {
+          heading: "When refusal has a price",
+          paragraphs: [
+            "Suppose a retreat teacher receives a personal invitation from an adult student. The teacher also decides whether the student keeps a place on the course. An answer given in that setting can carry the fear of losing instruction or community. The teacher can decline the invitation, keep access to teaching independent of personal favour, and make sure the student can raise concerns with someone outside that relationship.",
+            "Similar questions arise where a person controls wages, care, housing or financial support. A difference in authority calls for attention to what the more powerful person can do. Threats, retaliation and pressure destroy the freedom to choose. Children need safeguarding from exploitation by adults. A caregiver or religious leader has a duty to protect people who depend on them.",
+            "Consent must be freely given for the particular activity and can be withdrawn at any time. Marriage and past agreement grant no continuing entitlement. If a person hesitates, goes quiet or pulls away, stop. They owe no explanation for changing their mind."
+          ]
+        },
+        {
+          heading: "Commitments, harm and the gravity of an act",
+          paragraphs: [
+            "Even when two adults freely agree, secrecy about an existing promise can bring betrayal and lasting distrust. That calls for honesty and accountability. Assault is a different wrong. A person subjected to it has broken no precept by being harmed.",
+            "Traditional analyses consider the strength of desire, the means used, and, in their own religious setting, the spiritual standing of the people involved. Force is treated as grave. No judgment about a person’s character makes them less deserving of protection. Abuse of trust, repeated deception and retaliation can widen the harm long after an encounter ends.",
+            "AN 8.40 associates habitual misconduct with painful rebirth and, in human life, rivalry and hostility. These are religious teachings about the ripening of intentional conduct. No one can read a history of misconduct from someone’s sex, orientation, gender identity, disability, illness or pregnancy loss. A survivor’s suffering supplies no evidence against them."
+          ]
+        },
+        {
+          heading: "Restraint when it matters to someone else",
+          paragraphs: [
+            "In Buddhist training desire can be noticed before it becomes a demand. Ask what a generous response would allow the other person to do. Sometimes it is as ordinary as accepting a refusal the first time, going on treating someone courteously, and keeping a confidence. Someone who has deceived another can end the deception, accept boundaries and seek help to change a repeated pattern.",
+            "For a person who has experienced abuse, immediate needs may include a safe place, medical care or someone trusted who will listen. A local specialist service can explain available options. The choice to disclose, seek support or have further contact belongs to the person affected. The discussion of <a href='/articles/compassion-with-boundaries/'>compassion and boundaries</a> explores how to preserve distance when contact would be harmful. Healing carries no obligation to confront, forgive or reconcile.",
+            "The first three lay precepts give bodily restraint a practical shape. In this third undertaking, one expression of that training is making a refusal safe. What will the other person experience from you tomorrow if the answer today is no?"
+          ]
+        }
+      ],
+      sourceNote: "The early discourses describe household obligations. The four factors come from later Theravāda commentary. The retreat example and contemporary consent guidance are editorial applications. The NHS reference explains consent and UK support options.",
+      sources: [
+        silaSource, bodhiSource,
+        discourse("The people of Sāla (MN 41)", "MN/MN41", "The early formulation through guardianship, marriage and other commitments."),
+        { label: "Papañcasūdanī, commentary on Right View (MN 9)", href: paliCorpus + "s0201a.att.xml", sourceType: "Theravāda commentary / tradition", note: "In the discussion of misconduct, locate agamanīyavatthu and the four sambhārā." },
+        { label: "Advice to Sigāla (DN 31), translated by Nārada Thera", href: "https://www.accesstoinsight.org/tipitaka/dn/dn.31.0.nara.html", sourceType: "Early Buddhist discourse", note: "Reciprocal obligations in the household include fidelity." },
+        { label: "Ten Training Rules (Khuddakapāṭha 2)", href: "https://www.dhammatalks.org/suttas/KN/Khp/khp2.html", sourceType: "Theravāda canonical collection", note: "The third of these ten rules concerns celibacy." },
+        discourse("The Great Forty (MN 117)", "MN/MN117", "Places these bodily restraints within Right Action."),
+        resultsSource, sivakaSource,
+        { label: "NHS guidance on consent and support after sexual assault", href: "https://www.nhs.uk/live-well/sexual-health/help-after-rape-and-sexual-assault/", sourceType: "Public health guidance", note: "Explains voluntary agreement, withdrawal of consent, and support options within the UK." },
+        { label: "Garden Benches at Airlie Gardens Wilmington, by BVBurton", href: "https://commons.wikimedia.org/wiki/File:Garden_Benches_at_Airlie_Gardens_Wilmington.jpg", sourceType: "Image credit", note: "Photograph cropped and resized. The adapted photograph is licensed under Creative Commons Attribution-ShareAlike 4.0 (creativecommons.org/licenses/by-sa/4.0/)." }
+      ],
+      relatedLinks: [fivePrecepts, chapter(ten, "The Ten Unwholesome Actions"), chapter(results, "Kamma, Responsibility, and Results")],
+      relatedTerms: ["Kāmesu micchācāra", "Sīla", "Cetanā", "Kamma"],
+      searchTerms: ["third precept", "third Buddhist precept", "Buddhist ethics", "kamesu micchacara", "sexual misconduct", "consent in Buddhism", "Buddhist lay celibacy", "ethical relationships"],
+      previous: chapter(second, secondTitle),
       next: chapter(results, "Kamma, Responsibility, and Results")
     },
     {
       ...partDetails,
-      number: 15,
+      number: 17,
       slug: results,
       title: "Kamma, Responsibility, and Results",
       seoTitle: "Kamma, Responsibility, and Results in Early Buddhist Texts",
@@ -222,7 +384,7 @@ export function getEthicsChapters(base: string, publishedDate: string): Handbook
       ],
       relatedTerms: ["Cetanā", "Kamma", "Vipāka", "Ānantariya kamma", "Saṃsāra"],
       searchTerms: ["kamma responsibility", "karmic results", "vipaka", "vipāka", "rebirth and action", "AN 6.63", "MN 136", "SN 36.21"],
-      previous: chapter(first, "Non-Harming and the First Precept")
+      previous: chapter(third, thirdTitle)
     }
   ];
 }

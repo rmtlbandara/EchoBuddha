@@ -77,7 +77,7 @@ test("new guide dates and semantic tables match visible, non-fabricated editoria
     const revisedDates = {
       "learn/four-noble-truths": "2026-12-01",
       "learn/eightfold-path": "2026-12-01",
-      "learn/buddhism-101/five-precepts-buddhism": "2026-11-14",
+      "learn/buddhism-101/five-precepts-buddhism": "2026-12-15",
       "learn/buddhism-101/three-marks-of-existence": "2026-11-11",
       "meditation/meditation-for-beginners": "2026-11-14",
       "meditation/loving-kindness-meditation": "2026-11-11"

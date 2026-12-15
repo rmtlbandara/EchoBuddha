@@ -685,6 +685,46 @@
       "owner": "Echo Buddha owner through December 11 release brief K4–K7",
       "approvedAt": "2026-12-11",
       "status": "Approved"
+    },
+    {
+      "route": "/learn/buddhist-handbook/second-precept-not-stealing/",
+      "topicCluster": "Buddhist Ethics and Wholesome Living",
+      "pageRole": "In-depth lay precept chapter",
+      "primaryOwner": "/learn/buddhist-handbook/",
+      "userNeed": "How do intention, permission and custody affect a possible taking?",
+      "intendedReader": "Lay practitioner or beginner looking beyond the five-rule overview.",
+      "closestExistingPage": "/learn/buddhism-101/five-precepts-buddhism/",
+      "whyNotImproveExisting": "A focused, source-layered treatment would displace the existing five-rule orientation.",
+      "uniqueValue": "Five factors and five sets of five with examples of honest trade, stewardship and restitution.",
+      "sourceRequirements": "MN 41, MN 117, Paramatthajotikā, Samantapāsādikā, Bodhi, AN 8.40 and SN 36.21.",
+      "safetyRequirements": "Keep distinctions non-operational and distinguish religious ripening from any inference about poverty.",
+      "indexIntent": "Index and follow, self-canonical, with one sitemap entry, one search record, and links from the handbook and related owners.",
+      "monetizationSuitability": "LEARN_DETAIL / HOLD_MANUAL_REVIEW with zero ad runtime and slots.",
+      "nextStep": "Read about responsibility and respect in relationships.",
+      "independentValueWithoutSearchOrAds": "Yes. Offers self-contained study, primary references, and a practice the handbook reader can use directly.",
+      "owner": "Echo Buddha owner via the December 15 master publishing brief",
+      "approvedAt": "2026-12-15",
+      "status": "Approved"
+    },
+    {
+      "route": "/learn/buddhist-handbook/third-precept-sexual-misconduct/",
+      "topicCluster": "Buddhist Ethics and Wholesome Living",
+      "pageRole": "In-depth lay precept chapter",
+      "primaryOwner": "/learn/buddhist-handbook/",
+      "userNeed": "How do the traditional factors relate to fidelity, consent and unequal power?",
+      "intendedReader": "Lay practitioner or beginner looking beyond the five-rule overview.",
+      "closestExistingPage": "/learn/buddhism-101/five-precepts-buddhism/",
+      "whyNotImproveExisting": "A focused, source-layered treatment would displace the existing five-rule orientation.",
+      "uniqueValue": "Contrasts household and celibate undertakings and explains willing participation, coercion and boundaries.",
+      "sourceRequirements": "MN 41, MN 9 commentary, DN 31, Khp 2, Bodhi, AN 8.40, SN 36.21 and NHS.",
+      "safetyRequirements": "Non-graphic education. Personal identity and survivor responses never assign blame.",
+      "indexIntent": "Index and follow, self-canonical, with one sitemap entry, one search record, and links from the handbook and related owners.",
+      "monetizationSuitability": "LEARN_DETAIL / HOLD_MANUAL_REVIEW with zero ad runtime and slots.",
+      "nextStep": "Continue to the chapter on kamma and results.",
+      "independentValueWithoutSearchOrAds": "Yes. Offers self-contained study, primary references, and a practice the handbook reader can use directly.",
+      "owner": "Echo Buddha owner via the December 15 master publishing brief",
+      "approvedAt": "2026-12-15",
+      "status": "Approved"
     }
   ]
 }
