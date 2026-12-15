@@ -2751,7 +2751,7 @@
       "authorizedOn": "2026-12-15",
       "baselineSha": "6b7e264ca016ae68c83d2856c4e2e521146d898d",
       "baselineEvidence": "docs/audits/precepts-2026-12-15/baseline.json",
-      "baselineEvidenceSha256": "87f36dcd0d75ba1394bffee96bd7a42464160832690a2c7d3b227014324267c8",
+      "baselineEvidenceSha256": "1eafea73bfaa2d0923620fcec5ff6fe1e6b5464534c8b65ae078c4840cc62317",
       "publicRouteRemovals": 0,
       "indexStateChanges": 0,
       "ownerChanges": 0,
@@ -2778,6 +2778,7 @@
         "public/images/handbook/refined/third-precept-sexual-misconduct.avif": "7eeab79bf94995ae9a2f12516196d3f4ed482a8bc496a075337227d95c20eef7",
         "public/images/handbook/refined/third-precept-sexual-misconduct.webp": "0b358773cd3b4d85912ae8a368d869d40fc328f9448bbe0d943cd9eaa68aa8ed",
         "scripts/validate-handbook-browser.mjs": "bd024cb14231809964bb80349fbfe5feaaec496629f6fc88db51592707a9e9ac",
+        "scripts/validate-topic-guides-browser.mjs": "fd79bc9fa277cf17dbab1154041a553fb34a792a2b96502b7e744934a1aa9764",
         "src/data/handbook.ts": "48eb3c1c4dd65e2803b0704d8dd3c84fbcabf37dedc2552e90d41092510f6430",
         "src/data/handbookEthics.ts": "0a596520f7b62b48f42886483014518a1c2e60557e18c90c9b9431765b485ce5",
         "src/data/learn.ts": "19f2df898811764437d7c92f0168a94a126666155b42a0b61c93a08cb9070acc",
@@ -2791,6 +2792,11 @@
         "tests/seo-contract.test.mjs": "5b42498d7e8da706ba1a50d4e80f16f2f55006608f2431999a0f590dec41dbbd"
       },
       "supersedesFiles": [
+        {
+          "file": "scripts/validate-topic-guides-browser.mjs",
+          "interventionId": "four-noble-truths-2026-12-01",
+          "previousSha256": "c42a6c6d1f6bd2525064feda370aad6ae1cf97af01310e02868c1e7f8f401c55"
+        },
         {
           "file": "src/data/handbook.ts",
           "interventionId": "handbook-part-three-2026-11-27",

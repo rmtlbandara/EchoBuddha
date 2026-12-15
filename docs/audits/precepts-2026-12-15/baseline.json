@@ -23,6 +23,10 @@
   ],
   "historicalInterventions": [
     {
+      "id": "four-noble-truths-2026-12-01",
+      "sha256": "c8ba63a9c8c4ac645be91ebec47d3f71f642dc8cc4055cb23f5d0eb099441581"
+    },
+    {
       "id": "handbook-part-three-2026-11-27",
       "sha256": "704e993d6d865b4f7007e48fc272fe5091786ee8538b836daebcee22e47acc11"
     },
@@ -37,10 +41,6 @@
     {
       "id": "sitewide-phase-ii-2026-12-11",
       "sha256": "b2e1e7238921612c5a944d0530a714b52d38d14e9cf35078b49706018e485c63"
-    },
-    {
-      "id": "four-noble-truths-2026-12-01",
-      "sha256": "c8ba63a9c8c4ac645be91ebec47d3f71f642dc8cc4055cb23f5d0eb099441581"
     }
   ]
 }
