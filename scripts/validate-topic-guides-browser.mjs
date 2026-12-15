@@ -42,9 +42,9 @@ for (const name of (process.env.BROWSER_ENGINES || "chromium,firefox,webkit").sp
           const guideDate = ["/learn/four-noble-truths/", "/learn/eightfold-path/"].includes(route) ? "2026-12-01" : "2026-10-23";
           assert.equal(await page.locator(`time[datetime="${guideDate}"]`).count(), 1, `${route}: reference-table date`);
           if (route === "/learn/buddhism-101/five-precepts-buddhism/") {
-            const updatedDate = page.locator('time[datetime="2026-11-14"]');
-            assert.equal(await updatedDate.count(), 1, `${route}: approved source correction date`);
-            assert.equal(await updatedDate.isVisible(), true, `${route}: source correction date visible`);
+            const updatedDate = page.locator('time[datetime="2026-12-15"]');
+            assert.equal(await updatedDate.count(), 1, `${route}: handbook revision date`);
+            assert.equal(await updatedDate.isVisible(), true, `${route}: handbook revision date visible`);
           }
           assert.ok(await page.locator(".topic-guide h3").count() > 0, route);
           // The scrollable table remains keyboard reachable even at 200% text zoom.

@@ -955,6 +955,12 @@ export const MONETIZATION_ROUTE_REGISTRY = {
     "indexable": true,
     "reason": "INDEXABLE_SUBSTANTIVE_ROUTE_NOT_EXPLICITLY_APPROVED"
   },
+  "/learn/buddhist-handbook/second-precept-not-stealing/": {
+    "state": "HOLD_MANUAL_REVIEW",
+    "family": "LEARN_DETAIL",
+    "indexable": true,
+    "reason": "INDEXABLE_SUBSTANTIVE_ROUTE_NOT_EXPLICITLY_APPROVED"
+  },
   "/learn/buddhist-handbook/taking-refuge-triple-gem/": {
     "state": "HOLD_MANUAL_REVIEW",
     "family": "LEARN_DETAIL",
@@ -962,6 +968,12 @@ export const MONETIZATION_ROUTE_REGISTRY = {
     "reason": "INDEXABLE_SUBSTANTIVE_ROUTE_NOT_EXPLICITLY_APPROVED"
   },
   "/learn/buddhist-handbook/ten-unwholesome-actions/": {
+    "state": "HOLD_MANUAL_REVIEW",
+    "family": "LEARN_DETAIL",
+    "indexable": true,
+    "reason": "INDEXABLE_SUBSTANTIVE_ROUTE_NOT_EXPLICITLY_APPROVED"
+  },
+  "/learn/buddhist-handbook/third-precept-sexual-misconduct/": {
     "state": "HOLD_MANUAL_REVIEW",
     "family": "LEARN_DETAIL",
     "indexable": true,
@@ -1129,7 +1141,6 @@ export const MONETIZATION_ROUTE_REGISTRY = {
     "indexable": true,
     "reason": "INDEXABLE_SUBSTANTIVE_ROUTE_NOT_EXPLICITLY_APPROVED"
   },
-
   "/learn/sutta-for-daily-life/how-to-read-a-buddhist-sutta/": {
     "state": "HOLD_MANUAL_REVIEW",
     "family": "LEARN_DETAIL",

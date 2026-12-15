@@ -37,3 +37,7 @@ All three articles use the existing hub, Article and BreadcrumbList templates, o
 | `kamma-responsibility-and-results/` | Understand shared responsibility, ripening, and what suffering can tell us | Karma retains beginner definition and daily habits. Q12 retains whether intention alone completes an act. This chapter owns the MN 135–136 and SN 36.21 comparison. | Part III, chapter 14 next link, Karma related learning, and both `vipāka` and `vipaka` search variants |
 
 The hub, Home and Learn share the actual chapter count. The Five Precepts and Karma entry points add contextual links, with their existing titles, dates and canonicals retained. No search keywords target methods of harm. The three new routes are reviewed for indexability, with monetization on manual hold.
+
+## December 15 expansion
+
+The Five Precepts lesson owns the overview and links to both chapters. The Second Precept chapter owns questions about permission, custody, mistaken taking, commercial honesty and the later five-by-five analysis. The Third Precept chapter owns the historical lay formulation, traditional factors, consent, power and fidelity. Kamma and Results retains broader ripening questions, Right Livelihood retains its work-and-earning overview, and the relationship articles retain their practical focus. The hub, Learn, homepage count, sequence, internal search, self-canonicals, social cards and sitemap use the existing handbook architecture.

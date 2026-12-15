@@ -106,8 +106,18 @@ try {
     ["ten unwholesome actions", ethics[0]],
     ["pāṇātipāta", ethics[1]],
     ["panatipata", ethics[1]],
-    ["vipāka", ethics[2]],
-    ["vipaka", ethics[2]]
+    ["stealing", ethics[2]],
+    ["second precept", ethics[2]],
+    ["taking what is not given", ethics[2]],
+    ["adattadana", ethics[2]],
+    ["adinnadana", ethics[2]],
+    ["third precept", ethics[3]],
+    ["sexual misconduct", ethics[3]],
+    ["consent", ethics[3]],
+    ["Buddhist ethics", ethics[3]],
+    ["kamesu micchacara", ethics[3]],
+    ["vipāka", ethics[4]],
+    ["vipaka", ethics[4]]
   ]) {
     await page.goto(new URL("/search/", origin).href);
     await page.locator("#site-search-page-input").fill(term);

@@ -2743,6 +2743,91 @@
         "manifestFiles": 883,
         "indexNowSubmitted": 1
       }
+    },
+    {
+      "id": "handbook-precepts-2026-12-15",
+      "status": "AUTHORIZED_RELEASE_CANDIDATE",
+      "authorizedBy": "Echo Buddha owner via the December 15 handbook master brief",
+      "authorizedOn": "2026-12-15",
+      "baselineSha": "6b7e264ca016ae68c83d2856c4e2e521146d898d",
+      "baselineEvidence": "docs/audits/precepts-2026-12-15/baseline.json",
+      "baselineEvidenceSha256": "1eafea73bfaa2d0923620fcec5ff6fe1e6b5464534c8b65ae078c4840cc62317",
+      "publicRouteRemovals": 0,
+      "indexStateChanges": 0,
+      "ownerChanges": 0,
+      "canonicalChanges": 0,
+      "scope": "Add two approved, individually sourced lay precept chapters and connect them to Part III and the existing overview.",
+      "affectedRoutes": [
+        "/learn/buddhist-handbook/",
+        "/learn/buddhist-handbook/second-precept-not-stealing/",
+        "/learn/buddhist-handbook/third-precept-sexual-misconduct/",
+        "/learn/buddhist-handbook/non-harming-first-precept/",
+        "/learn/buddhist-handbook/kamma-responsibility-and-results/",
+        "/learn/buddhism-101/five-precepts-buddhism/",
+        "/",
+        "/learn/",
+        "/search/"
+      ],
+      "approvedApplicationFiles": {
+        "public/images/handbook/refined/second-precept-not-stealing-800.avif": "4e6b70364259a0497ee360349be0ac63afa1baa9bdacd71ef3e6b9e8a520d91d",
+        "public/images/handbook/refined/second-precept-not-stealing-800.webp": "6635f68e13822c14553ea3523989decb7b581a985f6450841d723f9458caaa42",
+        "public/images/handbook/refined/second-precept-not-stealing.avif": "c1105a71e4a54ab24ead630e2c82a7d9d4585f9e6f718e908349443b014e1b98",
+        "public/images/handbook/refined/second-precept-not-stealing.webp": "c7adb9741281b744dcb71dbab51e07e66ab26cbca353b3bc60dbe405965dbbde",
+        "public/images/handbook/refined/third-precept-sexual-misconduct-800.avif": "d01ce48f96c22f3881aea143df940beb25477d3c28e56380e3982c3eb2bcd78b",
+        "public/images/handbook/refined/third-precept-sexual-misconduct-800.webp": "19a52ed9f48f702dcfa44471f27a4c3966fee3ea208c053a96b553122186a83d",
+        "public/images/handbook/refined/third-precept-sexual-misconduct.avif": "7eeab79bf94995ae9a2f12516196d3f4ed482a8bc496a075337227d95c20eef7",
+        "public/images/handbook/refined/third-precept-sexual-misconduct.webp": "0b358773cd3b4d85912ae8a368d869d40fc328f9448bbe0d943cd9eaa68aa8ed",
+        "scripts/validate-handbook-browser.mjs": "bd024cb14231809964bb80349fbfe5feaaec496629f6fc88db51592707a9e9ac",
+        "scripts/validate-topic-guides-browser.mjs": "fd79bc9fa277cf17dbab1154041a553fb34a792a2b96502b7e744934a1aa9764",
+        "src/data/handbook.ts": "48eb3c1c4dd65e2803b0704d8dd3c84fbcabf37dedc2552e90d41092510f6430",
+        "src/data/handbookEthics.ts": "0a596520f7b62b48f42886483014518a1c2e60557e18c90c9b9431765b485ce5",
+        "src/data/learn.ts": "19f2df898811764437d7c92f0168a94a126666155b42a0b61c93a08cb9070acc",
+        "src/data/monetization-route-registry.mjs": "5de5fa94aa16fb358cc18d4e77221155257373d958f6d8785e74d5a8eb30c02d",
+        "src/pages/learn/index.astro": "abe4fe77cd3544b7f497d7f4df416e8e7942e2f65ad801c062f071eedf929a18",
+        "tests/buddhist-questions.test.mjs": "f2642dbaf0238472daf2d8a619090d63cfc65df5497c6358b6bab249102660b1",
+        "tests/handbook.test.mjs": "0eaa1687fca44af748d1859011d15671400c7be6f6c07c2e840ddc9c173c0bdf",
+        "tests/november-editorial-contract.test.mjs": "2923ac862c8f07d6432195b011bb617b454f7430d94e9f8fe615eb13c8a366be",
+        "tests/phase10-monetization-firewall.test.mjs": "246479ad132b0544cc265cd87b229747ec9d398bade84e5ee3ebfa7d47007f74",
+        "tests/production-smoke-inventory.test.mjs": "1cb25164325c6f1e43c52bff6a0af7462b284b3f4d3bf85e28edae8d789395e8",
+        "tests/seo-contract.test.mjs": "5b42498d7e8da706ba1a50d4e80f16f2f55006608f2431999a0f590dec41dbbd"
+      },
+      "supersedesFiles": [
+        {
+          "file": "scripts/validate-topic-guides-browser.mjs",
+          "interventionId": "four-noble-truths-2026-12-01",
+          "previousSha256": "c42a6c6d1f6bd2525064feda370aad6ae1cf97af01310e02868c1e7f8f401c55"
+        },
+        {
+          "file": "src/data/handbook.ts",
+          "interventionId": "handbook-part-three-2026-11-27",
+          "previousSha256": "4529cad6f300f67da37c367be6b903705c71d782f78574ea5caa8fd9196efae1"
+        },
+        {
+          "file": "src/data/handbookEthics.ts",
+          "interventionId": "handbook-part-three-2026-11-27",
+          "previousSha256": "e81940875005257cf85f1fab67d24fed34ff23bdf2ef7948b7378a1e322a3440"
+        },
+        {
+          "file": "src/data/learn.ts",
+          "interventionId": "archive-cards-footer-2026-12-11",
+          "previousSha256": "cd88f2439520c8bffd210a9870089db05c9715a3bf0006add3de1fccded34840"
+        },
+        {
+          "file": "src/data/monetization-route-registry.mjs",
+          "interventionId": "giving-with-care-2026-12-12",
+          "previousSha256": "2879b8af4d7605e2e5a6568ce1637aed1e7a4d175b94d43f35bb1dc003c9007b"
+        },
+        {
+          "file": "src/pages/learn/index.astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "d14aee82f25f8bcdb6e03b01ffb7b3bda613ce41024c202ffb6c698ba97aeeca"
+        },
+        {
+          "file": "tests/seo-contract.test.mjs",
+          "interventionId": "four-noble-truths-2026-12-01",
+          "previousSha256": "258184e2da2c97684ab99a842818f1c1fa0af136e98148a128f3f9ff451f3d25"
+        }
+      ]
     }
   ]
 }
