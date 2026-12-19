@@ -21,7 +21,8 @@ const articleUrl = articleHref ? new URL(articleHref, SITE.url).toString() : SIT
 const studyImage = study?.cardImage;
 const thumbnail = studyImage ? studyImage.path : article?.thumbnail;
 if (articleHref) requirePublicationArt(articleHref, study ? "study" : "article", thumbnail, studyImage?.width);
-const sizes = "(max-width: 719px) 30vw, (max-width: 1023px) 20vw, 152px";
+// A 16:9 source covers a 4:3 frame, so request a third more width than the visible crop.
+const sizes = "(max-width: 575px) min(40vw, 204px), 204px";
 const thumbnailUrl = thumbnail ? new URL(thumbnail, SITE.url).toString() : "";
 const categoryName = study ? study.eyebrow : article.category;
 const categoryHref = study
@@ -43,7 +44,7 @@ const formattedDate = date && new Intl.DateTimeFormat("en", {
   {articleHref ? (
     <a class="article-art" href={articleHref} tabindex="-1" aria-hidden="true">
       {showThumbnail && studyImage && <StudyImage art={studyImage} sizes={sizes} />}
-      {showThumbnail && article && <ArticleImage src={article.thumbnail} sizes={sizes} alt="" />}
+      {showThumbnail && article && <ArticleImage variant="compact" src={article.thumbnail} sizes={sizes} alt="" />}
     </a>
   ) : (
     <div class="article-art">

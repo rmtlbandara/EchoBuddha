@@ -25,6 +25,10 @@ test("all current archive images are distinct editorial assets and agree with de
     const image = card.match(/<img\b[^>]* src="([^"]+)"/)?.[1];
     assert.ok(image && !seen.has(image), href);
     seen.add(image);
+    if (href.startsWith("/articles/")) {
+      assert.ok(card.includes(image.replace(".webp", "-240.avif 240w")), href);
+      assert.ok(card.includes(image.replace(".webp", "-240.webp 240w")), href);
+    }
     const meta = await sharp("dist" + image).metadata();
     requirePublicationArt(href, href.startsWith("/learn/") ? "study" : "article", image, meta.width);
     assert.equal(meta.width * 9, meta.height * 16);

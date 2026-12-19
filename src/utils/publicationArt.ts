@@ -12,7 +12,7 @@ export function requirePublicationArt(
   if (study && width !== 800 && width !== 1200) {
     throw new Error(`${href}: set cardImage.width to 800 or 1200 and generate its variants.`);
   }
-  const sizes = study ? (width === 800 ? [320] : [320, 640]) : [480, 800];
+  const sizes = study ? (width === 800 ? [320] : [320, 640]) : [240, 480, 800];
   for (const size of ["", ...sizes.map(value => "-" + value)]) {
     for (const format of ["webp", "avif"]) {
       const path = image.slice(0, -5) + size + "." + format;
