@@ -77,12 +77,18 @@ const jsonLd = [
   <section class="page-hero">
     <div class="container prose">
       <span class="eyebrow">Practice</span>
-      <h1>Beginner Meditation Guides and Mindfulness Practices</h1>
+      <h1>Choose a meditation</h1>
       <p class="lede">
         Choose a practice by experience, method, or difficulty. Each guide explains what to do without demanding a
         special result.
       </p>
       <a class="button" href="/meditation/meditation-for-beginners/">Start with beginner meditation</a>
+      <nav aria-label="By duration and safety">
+        <a href="/meditation/5-minute-meditation-practice/">5 minutes</a>
+        <a href="/meditation/10-minute-meditation-practice/">10 minutes</a>
+        <a href="/tools/#timer-heading">Set a timer</a>
+        <a href="/meditation-safety/">Safety guidance</a>
+      </nav>
     </div>
   </section>
 
@@ -156,6 +162,8 @@ const jsonLd = [
 </Layout>
 
 <style>
+  .page-hero nav { display: flex; flex-wrap: wrap; gap: .25rem 1.1rem; }
+  .page-hero nav a { padding-block: .65rem; font: 650 1rem/1.5 var(--font-sans); }
   .practice-grid {
     display: grid;
     gap: 1rem;

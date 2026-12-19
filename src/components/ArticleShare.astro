@@ -7,11 +7,11 @@ type Props = {
   variant?: "card" | "page";
 };
 
-const { url, variant = "card" } = Astro.props;
+const { title, url, variant = "card" } = Astro.props;
 ---
 
 <div class:list={["article-share", `article-share--${variant}`]} data-article-copy data-copy-url={url}>
-  <button class="copy-link-button" type="button" aria-label="Copy article link" title="Copy article link" data-copy-link>
+  <button class="copy-link-button" type="button" aria-label={`Copy article link for ${title}`} title="Copy article link" data-copy-link>
     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
       <path d="M8 7.5A2.5 2.5 0 0 1 10.5 5h6A2.5 2.5 0 0 1 19 7.5v6a2.5 2.5 0 0 1-2.5 2.5h-6A2.5 2.5 0 0 1 8 13.5v-6Zm2.5-.5a.5.5 0 0 0-.5.5v6a.5.5 0 0 0 .5.5h6a.5.5 0 0 0 .5-.5v-6a.5.5 0 0 0-.5-.5h-6Z" />
       <path d="M5 10.5A2.5 2.5 0 0 1 7.5 8v2A.5.5 0 0 0 7 10.5v6a.5.5 0 0 0 .5.5h6a.5.5 0 0 0 .5-.5h2a2.5 2.5 0 0 1-2.5 2.5h-6A2.5 2.5 0 0 1 5 16.5v-6Z" />
@@ -23,8 +23,12 @@ const { url, variant = "card" } = Astro.props;
 <script>
   const copyArticleUrl = async (text) => {
     if (navigator.clipboard?.writeText) {
-      await navigator.clipboard.writeText(text);
-      return;
+      try {
+        await navigator.clipboard.writeText(text);
+        return;
+      } catch {
+        // A denied Clipboard API can still allow copying a user-selected link.
+      }
     }
 
     const textarea = document.createElement("textarea");
@@ -33,9 +37,14 @@ const { url, variant = "card" } = Astro.props;
     textarea.style.position = "fixed";
     textarea.style.left = "-9999px";
     document.body.append(textarea);
+    const focus = document.activeElement;
     textarea.select();
-    document.execCommand("copy");
-    textarea.remove();
+    try {
+      if (!document.execCommand("copy")) throw new Error("Copy unavailable");
+    } finally {
+      textarea.remove();
+      if (focus instanceof HTMLElement) focus.focus({ preventScroll: true });
+    }
   };
 
   document.addEventListener("click", (event) => {
@@ -95,8 +104,8 @@ const { url, variant = "card" } = Astro.props;
     display: inline-flex;
     font: inherit;
     justify-content: center;
-    min-height: 2.2rem;
-    min-width: 2.2rem;
+    min-height: 2.75rem;
+    min-width: 2.75rem;
     padding: 0.45rem;
   }
 

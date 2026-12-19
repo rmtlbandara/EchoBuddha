@@ -20,11 +20,10 @@ const isProduction = import.meta.env.PROD;
     hidden
   >
     <div>
-      <p class="eyebrow">Privacy choices</p>
+
       <h2 id="consent-heading">Optional Analytics</h2>
       <p id="consent-description">
-        May Echo Buddha use Google Analytics to understand which pages are useful? It stays off unless you accept, and
-        rejecting it keeps every article, meditation, search, and tool fully usable. Read the
+        May we use Google Analytics to see which pages help readers? It stays off unless you accept. All features work either way.{" "}
         <a href="/privacy-policy/">Privacy Policy</a>.
       </p>
     </div>
@@ -53,7 +52,6 @@ const isProduction = import.meta.env.PROD;
       const acceptButton = panel.querySelector("[data-consent-accept]");
       const rejectButton = panel.querySelector("[data-consent-reject]");
       const closeButton = panel.querySelector("[data-consent-close]");
-      const focusableSelector = "button, [href], input, select, textarea, [tabindex]:not([tabindex='-1'])";
       let analyticsLoaded = false;
       let lastFocus = null;
 
@@ -192,17 +190,15 @@ const isProduction = import.meta.env.PROD;
           closePanel();
           return;
         }
-        if (event.key !== "Tab") return;
-        const focusable = [...panel.querySelectorAll(focusableSelector)].filter((item) => !item.hasAttribute("disabled"));
-        if (focusable.length === 0) return;
-        const first = focusable[0];
-        const last = focusable.at(-1);
-        if (event.shiftKey && document.activeElement === first) {
-          event.preventDefault();
-          last.focus();
-        } else if (!event.shiftKey && document.activeElement === last) {
-          event.preventDefault();
-          first.focus();
+      });
+
+      // A non-modal notice must never cover the next keyboard destination.
+      document.addEventListener("focusin", (event) => {
+        if (panel.hidden || !(event.target instanceof HTMLElement) || panel.contains(event.target)) return;
+        const target = event.target.getBoundingClientRect();
+        if (target.bottom > panel.getBoundingClientRect().top && target.top < innerHeight) {
+          panel.hidden = true;
+          panel.dataset.open = "false";
         }
       });
 
@@ -230,7 +226,11 @@ const isProduction = import.meta.env.PROD;
     bottom: 1rem;
     box-shadow: var(--shadow-soft);
     display: grid;
-    gap: 1rem;
+    gap: .6rem;
+    max-height: 55dvh;
+    overflow: auto;
+    font-size: .9rem;
+    line-height: 1.45;
     left: 1rem;
     max-width: 42rem;
     padding: 1rem;
@@ -259,8 +259,9 @@ const isProduction = import.meta.env.PROD;
   }
 
   .consent-actions {
-    display: grid;
-    gap: 0.6rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem;
   }
 
   .consent-actions button {
@@ -272,7 +273,7 @@ const isProduction = import.meta.env.PROD;
     font: inherit;
     font-weight: 800;
     min-height: 2.75rem;
-    padding: 0.7rem 0.9rem;
+    padding: .45rem; flex: 1 1 auto;
   }
 
   .consent-actions button:not(.consent-close) {
@@ -302,6 +303,7 @@ const isProduction = import.meta.env.PROD;
     }
 
     .consent-actions {
+      display: grid;
       align-content: center;
       grid-template-columns: repeat(2, minmax(9.5rem, auto));
     }

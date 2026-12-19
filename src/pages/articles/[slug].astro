@@ -41,6 +41,7 @@ const formattedDate = article.date ? new Intl.DateTimeFormat("en", {
   year: "numeric"
 }).format(new Date(`${article.date}T00:00:00Z`)) : undefined;
 const articleUrl = `${SITE.url}${canonicalPath}`;
+const lead = article.leadImage ?? { path: article.thumbnail, alt: article.imageAlt };
 const articleImageUrl = new URL(article.thumbnail, SITE.url).toString();
 const articleImages = getArticleImageSet(article.thumbnail);
 const structuredImageUrls = [articleImages.primary, articleImages.image4x3, articleImages.image1x1]
@@ -454,8 +455,8 @@ const jsonLd = [
 
     <div class="container article-featured-image">
       <ArticleImage
-        src={article.thumbnail}
-        alt={article.imageAlt}
+        src={lead.path}
+        alt={lead.alt}
         variant="hero"
         loading="eager"
         fetchpriority="high"
@@ -464,6 +465,12 @@ const jsonLd = [
 
     <div class="container article-shell">
       <div class="prose article-content">
+        {article.diagram && (
+          <figure class="comparison">
+            <ArticleImage src={article.diagram.path} variant="hero" alt={article.diagram.alt} />
+            <figcaption>{article.diagram.caption}</figcaption>
+          </figure>
+        )}
         {seoDetails.takeaways.length > 0 && <aside class="key-takeaways surface" aria-labelledby="key-takeaways-heading">
           <h2 id="key-takeaways-heading">Key Takeaways</h2>
           <ul>
@@ -632,10 +639,12 @@ const jsonLd = [
     overflow-wrap: anywhere;
   }
 
+  .comparison { margin: 1rem 0 2rem; }
+  .comparison :global(img) { height: auto; }
   .manuscript-hero h1 {
-    font-size: clamp(2.25rem, 4.5vw, 3.75rem);
+    font-size: clamp(2rem, 1.6rem + 2vw, 3.15rem);
     line-height: 1.12;
-    max-width: 22ch;
+    max-width: 30ch;
   }
 
   .article-featured-image {
@@ -644,7 +653,7 @@ const jsonLd = [
     border-radius: var(--radius);
     box-shadow: var(--shadow-soft);
     margin-bottom: 2.5rem;
-    margin-top: -1.25rem;
+    margin-top: .5rem;
     max-width: 780px;
     overflow: hidden;
     padding: 0;

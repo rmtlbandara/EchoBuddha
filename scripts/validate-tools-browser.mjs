@@ -69,6 +69,35 @@ try {
       assert.match(await page.locator("[data-timer-message]").textContent(), /complete/);
       await page.locator("[data-timer-reset]").click();
       assert.equal(await page.locator("[data-timer-display]").textContent(), "05:00");
+      const duration = page.locator("[data-duration]");
+      const chime = page.locator("[data-chime]");
+      assert.equal(await chime.isChecked(), false);
+      await duration.selectOption("1");
+      assert.equal(await page.locator("[data-timer-display]").textContent(), "01:00");
+      // Intercept the oscillator to verify opt-in without playing audio in the audit.
+      await page.evaluate(() => {
+        window.chimes = 0;
+        window.AudioContext = class {
+          state = "running";
+          resume() { return Promise.resolve(); }
+          createOscillator() {
+            return { frequency: {}, connect: node => node, start: () => { window.chimes++; }, stop() {} };
+          }
+          createGain() {
+            return { gain: { setValueAtTime() {}, linearRampToValueAtTime() {}, exponentialRampToValueAtTime() {} }, connect() {} };
+          }
+        };
+      });
+      await page.locator("[data-timer-start]").click();
+      assert.equal(await duration.isDisabled(), true);
+      await page.clock.fastForward(61_000);
+      assert.equal(await page.evaluate(() => window.chimes), 0);
+      await chime.check();
+      await page.locator("[data-timer-start]").click();
+      await page.clock.fastForward(61_000);
+      assert.equal(await page.evaluate(() => window.chimes), 1);
+      await chime.uncheck();
+      await duration.selectOption("5");
       await page.locator("[data-breath-start]").click();
       await page.locator("[data-breath-stop]").click();
       assert.equal(await page.locator("[data-breath-label]").textContent(), "Rest");

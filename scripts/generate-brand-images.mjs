@@ -3,16 +3,22 @@ import sharp from "sharp";
 
 // The original vector is the canonical artwork. Never recreate or overwrite it.
 const logo = fs.readFileSync("public/images/publisher-logo.svg");
-const logoDataUrl = `data:image/svg+xml;base64,${logo.toString("base64")}`;
-const logoImage = (x, y, size) => `<image href="${logoDataUrl}" x="${x}" y="${y}" width="${size}" height="${size}"/>`;
+const signature = fs.readFileSync("public/images/echo-buddha.svg");
+const logoDataUrl = `data:image/svg+xml;base64,${signature.toString("base64")}`;
+const logoImage = (x, y, size) => `<image href="${logoDataUrl}" x="${x}" y="${y}" width="${size}" height="${size*52/292}"/>`;
 await sharp(logo).png({ compressionLevel: 9 }).toFile("public/images/publisher-logo.png");
 
 // Derive browser and install icons from the same artwork, without stretching or cropping.
+const small = Buffer.from(logo.toString().replace("M48 18", "M47 18").replace("L39 4L44 2", "L36 5L44 2").replace("59 52", "56 50").replace("43 48", "45 47"));
+fs.writeFileSync("public/images/leaf.svg", small);
+await sharp(logo).resize(512).png().toFile("public/images/buddha-brand-icon.png");
 const faviconImages = [];
-for (const size of [16, 32, 48, 180, 192, 512]) {
+for (const size of [16, 32, 48, 96, 180, 192, 512]) {
   const file = size === 180 ? "apple-touch-icon.png"
-    : size <= 48 ? `favicon-${size}x${size}.png` : `icon-${size}x${size}.png`;
-  const png = await sharp(logo).resize(size, size).png({ compressionLevel: 9 }).toBuffer();
+    : size <= 96 ? `favicon-${size}x${size}.png` : `icon-${size}x${size}.png`;
+  const icon = sharp(size <= 32 ? small : logo).resize(size, size);
+  if (size >= 180) icon.flatten({ background: "#faf8f1" });
+  const png = await icon.png({ compressionLevel: 9 }).toBuffer();
   fs.writeFileSync(`public/${file}`, png);
   if (size <= 48) faviconImages.push({size, png});
 }
@@ -33,18 +39,24 @@ for (const [index, { size, png }] of faviconImages.entries()) {
 }
 fs.writeFileSync("public/favicon.ico", Buffer.concat([directory, ...faviconImages.map(({png}) => png)]));
 
-// Keep the established preview layouts; add the genuine logo in their open lower-right area.
-const defaultSvg = fs.readFileSync("public/og-default.svg", "utf8");
-await sharp(Buffer.from(defaultSvg)).png({ compressionLevel: 9 }).toFile("public/og-default.png");
 const sections = {
-  learn: ["Learn Buddhism", "Foundations · Terms · Source-aware study"],
-  meditation: ["Meditation", "Gentle practice · Clear guidance · Care"],
-  handbook: ["Buddhist Life & Practice", "A source-aware handbook in eight chapters"],
+  default: ["Buddhism for everyday life", "Teachings, sources and practices"],
+  learn: ["Learn Buddhism", "Teachings, terms and source studies"],
+  meditation: ["Meditation", "Gentle guidance for your practice"],
+  handbook: ["Buddhist Life & Practice", "The Echo Buddha Handbook"],
   quotes: ["Quotes & Reflections", "Original writing for everyday practice"]
 };
 for (const [name, [title, subtitle]] of Object.entries(sections)) {
-  const escape = (text) => text.replaceAll("&", "&amp;");
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#fffdf8"/><circle cx="1100" cy="100" r="265" fill="#e8f0e4"/><circle cx="90" cy="625" r="225" fill="#f3dfaa"/><circle cx="1060" cy="120" r="122" fill="none" stroke="#b98524" stroke-width="5"/><text x="90" y="158" font-family="Georgia,serif" font-size="46" fill="#674824">Echo Buddha</text><text x="90" y="315" font-family="Georgia,serif" font-size="70" font-weight="700" fill="#26231f">${escape(title)}</text><path d="M90 360H390" stroke="#b98524" stroke-width="5"/><text x="90" y="428" font-family="Arial,sans-serif" font-size="29" fill="#405c43">${escape(subtitle)}</text><text x="90" y="542" font-family="Arial,sans-serif" font-size="24" fill="#674824">echobuddha.com</text>${logoImage(1008, 438, 144)}</svg>`;
+  const leaf = logo.toString().match(/<path[^>]+>/)[0].replace("#174a40", "#dce7dc");
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+    <rect width="1200" height="630" fill="#faf8f1"/>
+    <g transform="translate(875 -40) scale(4.5)">${leaf}</g>
+    ${logoImage(76,68,328)}
+    <path d="M80 218H175" stroke="#a84328" stroke-width="7"/>
+    <text x="76" y="333" font-family="Georgia,serif" font-size="76" fill="#162e29">${title.replaceAll("&", "&amp;")}</text>
+    <text x="80" y="405" font-family="Arial,sans-serif" font-size="36" fill="#174a40">${subtitle}</text>
+    <text x="80" y="562" font-family="Arial,sans-serif" font-size="26" fill="#963f28">echobuddha.com</text>
+  </svg>`;
+  if (name === "default") fs.writeFileSync("public/og-default.svg", svg);
   await sharp(Buffer.from(svg)).png({ compressionLevel: 9 }).toFile(`public/og-${name}.png`);
 }
-console.log("Generated five branded 1200×630 previews, publisher PNG, seven browser/install icons from the unchanged original logo.");

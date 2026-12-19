@@ -1,4 +1,5 @@
 ---
+import SectionLinks from "../components/SectionLinks.astro";
 import Layout from "../layouts/Layout.astro";
 import { SITE } from "../data/site";
 import { PUBLISHER_SCHEMA } from "../data/editorialGovernance";
@@ -27,6 +28,11 @@ const jsonLd = {
         Readers can help Echo Buddha stay clear, careful, and useful by reporting source, quote, typo, safety, or
         clarity concerns.
       </p>
+      <SectionLinks label="On this page" links={[
+        { label: "Report a correction", href: "#report" },
+        { label: "What happens next", href: "#process" },
+        { label: "Publication dates", href: "#dates" },
+      ]} />
     </div>
   </section>
 
@@ -34,7 +40,7 @@ const jsonLd = {
     <div class="container prose">
       <div class="surface contact-box">
         <span class="eyebrow">Report an issue</span>
-        <h2>Contact Echo Buddha</h2>
+        <h2 id="report">Contact Echo Buddha</h2>
         <p>
           Email <a class="email-link" href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a> with the page URL,
           the passage or issue, and any source information that may help review it.
@@ -47,7 +53,7 @@ const jsonLd = {
         wording, safety concerns, accessibility issues, outdated page information, and duplicate-topic confusion.
       </p>
 
-      <h2>How a Report Is Handled</h2>
+      <h2 id="process">How a Report Is Handled</h2>
       <ol>
         <li>The publisher records the page, passage, and reported concern.</li>
         <li>The issue is checked against the page's sources, attribution records, safety rules, and intended meaning.</li>
@@ -77,7 +83,7 @@ const jsonLd = {
         change source notes, quote labels, safety language, page descriptions, or material-update dates.
       </p>
 
-      <h2>Published and Updated Dates</h2>
+      <h2 id="dates">Published and Updated Dates</h2>
       <p>
         Article pages show stored publication and updated dates. An updated date changes only after a material
         editorial change: for example, correcting a substantive error, adding or revising source-sensitive analysis,

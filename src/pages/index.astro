@@ -1,8 +1,10 @@
 ---
+import { latestReadings } from "../utils/readingCollection";
 import { publishedReading } from "../data/publishedReading";
 import { formatPublicationDate } from "../utils/publicationMetadata";
 import Layout from "../layouts/Layout.astro";
-import ArticleCard from "../components/ArticleCard.astro";
+import StudyImage from "../components/StudyImage.astro";
+import ArticleImage from "../components/ArticleImage.astro";
 import { getBuddhistQuestion, getBuddhistQuestionPath } from "../data/buddhistQuestions";
 import { fullArticles } from "../data/site";
 import { HANDBOOK_PATH, handbookCountLabel } from "../data/handbook";
@@ -21,70 +23,14 @@ const featuredGuideSlugs = [
   "how-to-let-go-of-attachment-in-buddhism"
 ] as const;
 
-const featuredGuides = featuredGuideSlugs.map((slug) => {
-  const article = fullArticles.find((candidate) => candidate.slug === slug);
-  if (!article) throw new Error(`Missing curated homepage guide: ${slug}`);
-  return article;
-});
-
-const corePaths = [
-  {
-    title: "Learn Buddhism",
-    href: "/learn/",
-    description: "Follow a clear sequence through Buddhist foundations, key terms, and source-aware study.",
-  },
-  {
-    title: "Practice Meditation",
-    href: "/meditation/",
-    description: "Choose a beginner, breathing, walking, loving-kindness, or short practice with safety guidance.",
-  },
-  {
-    title: "Apply the Teachings",
-    href: "/mindful-living/",
-    description: "Bring Buddhist perspectives to speech, work, relationships, emotions, and everyday choices.",
-  }
-];
-
-const beginnerPath = [
-  {
-    label: "What Is Buddhism?",
-    href: "/learn/buddhism-101/what-is-buddhism/",
-    description: "Meet Buddhism as a path of understanding, ethics, and practice."
-  },
-  {
-    label: "Four Noble Truths",
-    href: "/learn/four-noble-truths/",
-    description: "Follow six lessons on suffering, craving, cessation, and the path."
-  },
-  {
-    label: "Noble Eightfold Path",
-    href: "/learn/eightfold-path/",
-    description: "See how wisdom, conduct, and mental training support one another."
-  },
-  {
-    label: "Meditation for Beginners",
-    href: "/meditation/meditation-for-beginners/",
-    description: "Try a short, gentle practice with clear ways to adapt or stop."
-  }
-];
-
-const todayUtilities = [
-  {
-    label: "Try a 10-minute meditation",
-    href: "/meditation/10-minute-meditation-practice/",
-    description: "A short guided practice for a little more space in the day."
-  },
-  {
-    label: "Open the meditation timer",
-    href: "/tools/#timer-heading",
-    description: "Settle into a quiet five-minute practice. Pause or finish whenever you need."
-  }
-];
+const featuredGuides = featuredGuideSlugs.flatMap(slug =>
+  fullArticles.filter(article => article.slug === slug)
+);
 
 const featuredQuestion = getBuddhistQuestion("respecting-buddha-after-parinibbana");
 if (!featuredQuestion) throw new Error("Missing curated homepage Buddhist question");
 
-const latestReading = publishedReading.flatMap(item => item.date ? [{ ...item, date: item.date }] : []).slice(0, 3);
+const latestReading = latestReadings(publishedReading);
 ---
 
 <Layout
@@ -96,576 +42,135 @@ const latestReading = publishedReading.flatMap(item => item.date ? [{ ...item, d
   twitterTitle={twitterTitle}
   twitterDescription={twitterDescription}
 >
-  <section class="hero">
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <span class="eyebrow">A reader’s guide to Buddhism</span>
-        <h1>Buddhist Wisdom for Everyday Life</h1>
-        <p class="lede">
-          Begin with the Buddha’s teachings, find a meditation you can try today, or follow a study guide back to its sources.
-        </p>
-        <div class="hero-actions" aria-label="Homepage starting points">
-          <a class="button" href="/start-here/">Start learning</a>
-          <a class="button button--secondary" href="/meditation/meditation-for-beginners/">Try beginner meditation</a>
-        </div>
+  <div class="container edition">
+    <section class="front">
+      <div class="opening">
+        <span class="eyebrow">An independent Buddhist publication</span>
+        <h1>Buddhism for everyday life</h1>
+        <p>Read a teaching, trace it to its source and put it into practice today.</p>
       </div>
-      <a class="hero-study" href="/learn/four-noble-truths/">
-        <picture class="hero-visual">
-          <source
-            media="(max-width: 819px)"
-            srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="
-          />
-          <img
-            class="hero-art"
-            src="/images/hero-buddha.avif?v=612e8f98"
-            alt="Seated Buddha on a lotus, with Bodhi leaves and a quiet landscape"
-            width="960"
-            height="960"
-            loading="eager"
-            decoding="async"
-            fetchpriority="high"
-          />
-        </picture>
-        <span class="study-caption"><small>Study guide · Six lessons</small><strong>The Four Noble Truths <span aria-hidden="true">→</span></strong></span>
-      </a>
-    </div>
-  </section>
-
-  <section class="section pathway-section">
-    <div class="container">
-      <div class="section-intro">
-        <h2>Choose Your Path</h2>
-
-      </div>
-      <nav class="pathway-grid" aria-label="Core Echo Buddha pathways">
-        {corePaths.map((path) => (
-          <a class="pathway-card surface" href={path.href}>
-
-            <h3>{path.title}</h3>
-            <p>{path.description}</p>
-            <span class="path-arrow" aria-hidden="true">→</span>
-          </a>
-        ))}
+      <nav aria-label="First steps">
+        <a class="button" href="/learn/buddhism-101/what-is-buddhism/">What is Buddhism?</a>
+        <a href="/meditation/5-minute-meditation-practice/">Meditate for five minutes</a>
       </nav>
-    </div>
-  </section>
+    </section>
 
-  <section class="section section-band foundations-section">
-    <div class="container">
-      <div class="section-intro">
-        <span class="eyebrow">First readings</span>
-        <h2>Start With the Foundations</h2>
-        <p>Begin with an overview, study the two foundational teachings, then try a short meditation.</p>
-      </div>
-      <ol class="beginner-path">
-        {beginnerPath.map((item) => (
-          <li>
-            <a href={item.href}>{item.label}</a>
-            <span>{item.description}</span>
-          </li>
-        ))}
-      </ol>
-      <a class="text-cta" href="/learn/buddhism-for-beginners/">Open the complete Buddhism for Beginners guide <span aria-hidden="true">→</span></a>
-    </div>
-  </section>
+    <div class="spread">
+      <section aria-labelledby="latest-heading">
+        <div class="rule"><h2 id="latest-heading">Latest reading</h2><a href="/articles/">All readings →</a></div>
+        <ol class="latest-list">
+          {latestReading.map((item, i) => (
+            <li>
+              {i === 0 && <div class="cover">
+                {"article" in item
+                  ? <ArticleImage src={item.article.thumbnail} alt="" loading="eager" fetchpriority="high" sizes="(min-width: 920px) 400px, 94vw" />
+                  : item.page.cardImage && <StudyImage art={item.page.cardImage} sizes="(min-width: 920px) 400px, 94vw" lead />}
+              </div>}
+              <div>
+                <time datetime={item.date}>{formatPublicationDate(item.date)}</time>
+                <h3><a href={item.href}>{item.title}</a></h3>
+                {i === 0 && <p>{"article" in item ? item.article.description : item.page.description}</p>}
+              </div>
+            </li>
+          ))}
+          {!latestReading.length && <li><a href="/articles/">Browse articles by topic</a></li>}
+        </ol>
+      </section>
 
-  <section class="section latest-section" aria-labelledby="latest-heading">
-    <div class="container latest-grid">
+      <section class="shelf">
+        <div class="rule"><h2>Study guides</h2><a href="/learn/">Library →</a></div>
+        <a id="homepage-handbook-heading" href={`${HANDBOOK_PATH}/`}>Buddhist Life & Practice Handbook<small>{handbookCountLabel}</small></a>
+        <a href="/learn/four-noble-truths/">The Four Noble Truths<small>Six lessons on suffering and its end</small></a>
+        <a href="/learn/eightfold-path/">The Noble Eightfold Path<small>Wisdom, conduct and mental training</small></a>
+        <a href="/start-here/">Start Here<small>A guided introduction for new readers</small></a>
+      </section>
+    </div>
+
+    <section class="practice">
       <div>
-        <h2 id="latest-heading">Latest reading</h2>
-        <a class="text-cta" href="/articles/">All articles and studies <span aria-hidden="true">→</span></a>
+        <span class="eyebrow">One day at a time</span>
+        <h2>Today’s reflection</h2>
+        <p>An original reflection, a short practice and a question for the day.</p>
+        <a href="/daily-reflections/today/">Read today’s reflection →</a>
       </div>
-      <ol class="latest-list">
-        {latestReading.map(item => (
-          <li>
-            <time datetime={item.date}>{formatPublicationDate(item.date)}</time>
-            <h3><a href={item.href}>{item.title}</a></h3>
-          </li>
-        ))}
-      </ol>
-    </div>
-  </section>
-
-  <section class="section guides-section">
-    <div class="container">
-      <div class="section-heading">
-        <div>
-
-          <h2>Featured Guides</h2>
-          <p>
-            Explore ethical speech, the roots of unskillful action, and the practice of letting go.
-          </p>
-        </div>
-        <a class="text-cta" href="/articles/">Browse the article library <span aria-hidden="true">→</span></a>
-      </div>
-      <div class="article-grid">
-        {featuredGuides.map((article) => <ArticleCard article={article} showShare={false} />)}
-      </div>
-    </div>
-  </section>
-
-  <section class="section handbook-home" aria-labelledby="homepage-handbook-heading">
-    <div class="container handbook-home__grid">
-      <picture>
-        <source srcset="/images/handbook/refined/buddhist-life-practice-handbook-800.avif 800w, /images/handbook/refined/buddhist-life-practice-handbook.avif 1600w" sizes="(min-width: 900px) 44vw, 100vw" type="image/avif" />
-        <img src="/images/handbook/refined/buddhist-life-practice-handbook.webp" srcset="/images/handbook/refined/buddhist-life-practice-handbook-800.webp 800w, /images/handbook/refined/buddhist-life-practice-handbook.webp 1600w" sizes="(min-width: 900px) 44vw, 100vw" alt="A Bodhi tree, palm-leaf manuscript, alms bowl, and path toward a stupa at dawn" width="1600" height="900" loading="lazy" decoding="async" />
-      </picture>
-      <div>
-        <span class="eyebrow">Structured study · {handbookCountLabel}</span>
-        <h2 id="homepage-handbook-heading">Buddhist Life & Practice Handbook</h2>
-        <p class="lede">Study the Triple Gem and refuge, explore lay and community practice, and go deeper into non-harming, the ten courses of action, and kamma.</p>
-        <a class="button button--secondary" href={`${HANDBOOK_PATH}/`}>Explore the Handbook</a>
-        <p class="study-crosslinks">Companion readings · <a href="/learn/buddhism-101/the-three-jewels-explained/">The Three Jewels</a> · <a href="/learn/buddhism-101/five-precepts-buddhism/">Five Precepts</a></p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section-band today-section">
-    <div class="container today-grid">
-      <div class="today-reflection">
-        <span class="eyebrow">Daily practice</span>
-        <h2>Pause With One Reflection</h2>
-
-        <p>
-          Each UTC day brings an original Echo Buddha reflection, one practice to try, and a question to sit with.
-        </p>
-        <a class="button" href="/daily-reflections/today/">Open Today's Reflection</a>
-      </div>
-      <nav class="today-links" aria-label="Short daily practice options">
-        {todayUtilities.map((path) => (
-          <a href={path.href}>
-            <strong>{path.label}</strong>
-            <span>{path.description}</span>
-          </a>
-        ))}
+      <nav aria-label="Meditation">
+        <a href="/meditation/meditation-for-beginners/">Meditation for beginners</a>
+        <a href="/tools/#timer-heading">Meditation timer</a>
+        <a href="/meditation-safety/">Practising safely</a>
       </nav>
-    </div>
-  </section>
-
-  <section class="section deeper-questions" aria-labelledby="homepage-deeper-questions-heading">
-    <div class="container question-gateway">
+    </section>
+    {featuredGuides.length > 0 && <section class="guides">
+      <h2>Featured Guides</h2>
+      <div class="grid grid--3">
+        {featuredGuides.map(article => <a href={`/articles/${article.slug}/`}>{article.title}</a>)}
+      </div>
+    </section>}
+    <section class="section deeper-questions" aria-labelledby="homepage-deeper-questions-heading">
       <div>
         <span class="eyebrow">Source-aware study</span>
         <h2 id="homepage-deeper-questions-heading">Questions About Buddhist Tradition</h2>
-        <p>
-          Explore careful answers that distinguish early texts, later traditions, historical evidence, and modern
-          interpretation when those layers matter.
-        </p>
-        <p><a href="/learn/buddhist-dictionary/">Buddhist dictionary</a> · <a href="/learn/sutta-for-daily-life/">Sutta studies</a> · <a href="/learn/dhammapada-reflections/">Dhammapada reflections</a></p>
-        <a class="text-cta" href="/learn/questions-about-buddhism/">Explore all Questions About Buddhism <span aria-hidden="true">→</span></a>
+        <a href="/learn/questions-about-buddhism/">All questions →</a>
       </div>
       <article class="question-highlight">
-        <span class="eyebrow">From the question library</span>
         <h3><a href={getBuddhistQuestionPath(featuredQuestion)}>{featuredQuestion.title}</a></h3>
         <p>{featuredQuestion.description}</p>
-        <a class="question-highlight__link" href={getBuddhistQuestionPath(featuredQuestion)}>Read this source-aware answer <span aria-hidden="true">→</span></a>
       </article>
-    </div>
-  </section>
-
-  <section class="section about-section">
-    <div class="container about-grid">
-      <div>
-        <span class="eyebrow">About Echo Buddha</span>
-        <h2>Why Readers Can Trust the Care Behind the Work</h2>
-      </div>
-      <div class="about-copy">
-        <p>
-          Echo Buddha publishes original editorial explanations and practical reflections. Traditional sources,
-          paraphrase, later commentary, historical evidence, and original Echo Buddha writing are distinguished where
-          those differences matter.
-        </p>
-        <p>
-          The publication does not claim monastic, academic, medical, or institutional authority. Its content process,
-          source approach, author identity, corrections path, and meditation-safety boundaries are open to readers.
-        </p>
-        <div class="about-links" aria-label="Publisher and editorial trust links">
-          <a href="/about/">About</a>
-          <a href="/authors/echo-buddha-editorial/">Echo Buddha Editorial</a>
-          <a href="/how-echo-buddha-creates-content/">Content Process</a>
-          <a href="/buddhist-sources-and-citations/">Sources & Citations</a>
-          <a href="/corrections/">Corrections</a>
-          <a href="/meditation-safety/">Meditation Safety</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
+    </section>
+    <nav class="reference" aria-label="Reference and editorial information">
+      <a href="/learn/buddhist-dictionary/">Buddhist dictionary</a>
+      <a href="/learn/sutta-for-daily-life/">Sutta studies</a>
+      <a href="/learn/dhammapada-reflections/">Dhammapada reflections</a>
+      <a href="/buddhist-sources-and-citations/">Sources & citations</a>
+      <a href="/about/">About Echo Buddha</a>
+      <a href="/corrections/">Corrections</a>
+    </nav>
+  </div>
 </Layout>
 
 <style>
-  .hero {
-    background: var(--color-forest);
-    color: var(--color-paper);
-    padding: 2.5rem 0;
+  .edition { padding-block: clamp(1.4rem, 4vw, 3.75rem) 1rem; }
+  .front, .spread, .practice, .deeper-questions { display: grid; gap: 1rem 3rem; }
+  .front, .practice { align-items: center; }
+  .front { padding-bottom: clamp(1.6rem, 4vw, 3rem); }
+  .front h1 { font-size: clamp(2.5rem, 5.3vw, 4.7rem); line-height: 1.02; letter-spacing: -.042em; }
+  .opening p { font: 1.22rem/1.45 Georgia, serif; margin: 0; max-width: 54ch; }
+  .front nav, .reference { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1.25rem; }
+  .edition nav a { font-size: .95rem; font-weight: 650; padding-block: .65rem; }
+  .rule { border-top: 2px solid var(--color-forest); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; padding-block: 1rem; }
+  .rule a { font-weight: 650; font-size: .9rem; text-decoration: none; }
+  .rule h2 { font-size: 1.55rem; margin: 0; }
+  .latest-list { padding: 0; margin: 0; list-style: none; }
+  .latest-list li { padding-block: 1rem; border-bottom: 1px solid var(--color-line); }
+  .latest-list li:first-child { padding-top: 0; display: grid; align-items: center; gap: 1rem 1.5rem; }
+  .cover :global(img) { width: 100%; height: auto; border-radius: var(--radius); }
+  time, small { color: var(--color-muted); font: 500 .88rem/1.5 var(--font-sans); }
+  .latest-list h3 { margin: .35rem 0 0; }
+  .latest-list li:first-child h3 { font-size: clamp(1.48rem, 2.2vw, 1.92rem); }
+  .latest-list p { margin: .65rem 0 0; line-height: 1.5; color: var(--color-muted); }
+  .latest-list a, .shelf > a, .guides a, .question-highlight h3 a { color: var(--color-ink); text-decoration: none; }
+  .edition a:not(.button):hover { color: var(--color-brown); text-decoration: underline; }
+  .shelf > a, .guides a { font: 600 1.32rem/1.3 var(--font-serif); display: block; border-bottom: 1px solid var(--color-line); padding-block: 1.15rem; }
+  .shelf small { display: block; margin-top: .25rem; }
+  .shelf > a:first-of-type { padding-top: .35rem; }
+  .practice { margin-block: 2rem; background: var(--color-green-soft); padding: clamp(1.1rem, 3vw, 2.3rem); }
+  .practice nav { display: grid; }
+  .reference { border-top: 1px solid var(--color-line); padding-top: 1rem; }
+  @media (max-width: 36rem) {
+    .front nav { gap: .25rem .8rem; }
+    .front nav a { font-size: .875rem; }
+    .front .button { padding-inline: .7rem; }
+    .latest-list li:first-child { grid-template-columns: 1fr; gap: .65rem; }
+    .cover { order: 2; }
+    .latest-list li:first-child p { font-size: .94rem; }
   }
-
-  .hero-grid {
-    align-items: center;
-    display: grid;
-    gap: 2.25rem;
+  @media (min-width: 36rem) {
+    .latest-list li:first-child { grid-template-columns: 1.1fr 1fr; }
+    .cover { height: 100%; max-height: 21rem; }
+    .cover :global(img) { height: 100%; object-fit: cover; }
   }
-
-  .hero h1 {
-    color: inherit;
-    font-size: clamp(2.65rem, 5.6vw, 4.65rem);
-    letter-spacing: -.035em;
-    max-width: 17ch;
-    text-wrap: balance;
-  }
-
-  .hero-actions {
-    align-items: center;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    margin-top: 1.5rem;
-  }
-
-  .hero .eyebrow, .hero .lede { color: #e4eadb; }
-  .hero .button { background: var(--color-paper); border-color: var(--color-paper); color: var(--color-forest); }
-  .hero .button--secondary { background: transparent; color: var(--color-paper); border-color: #a5b7a5; }
-  .hero .button:hover { background: var(--color-gold-soft); color: var(--color-ink); }
-  .hero-study { display: grid; justify-items: center; gap: .8rem; color: inherit; text-decoration: none; }
-  .hero-study:hover { color: var(--color-gold-soft); }
-  .study-caption { display: grid; gap: .18rem; }
-  .study-caption small { color: #e4eadb; }
-  .study-caption strong { font: 700 1.45rem/1.25 var(--font-serif); }
-  .study-caption strong span { margin-inline-start: .4rem; }
-  .hero-visual {
-    display: block;
-    margin-inline: auto;
-    width: min(100%, 16rem);
-  }
-
-  .hero-art {
-    aspect-ratio: 1;
-    border: 1px solid var(--color-line);
-    border-radius: 50%;
-    display: block;
-    height: auto;
-    object-fit: cover;
-    width: 100%;
-  }
-
-  .section-intro {
-    margin-bottom: 1.5rem;
-    max-width: 46rem;
-  }
-
-  .section-intro p,
-  .section-heading p,
-  .pathway-card p,
-  .question-gateway p,
-  .today-reflection p,
-  .about-copy {
-    color: var(--color-muted);
-  }
-
-  .pathway-section {
-    padding-top: 2rem;
-  }
-
-  .pathway-grid,
-  .article-grid {
-    display: grid;
-    gap: 1.15rem;
-  }
-
-  .pathway-card {
-    position: relative;
-    border: 0;
-    border-top: 2px solid var(--color-green);
-    border-radius: 0;
-    background: transparent;
-    box-shadow: none;
-    color: var(--color-ink);
-    padding: 1rem 1.6rem .4rem 0;
-    text-decoration: none;
-  }
-  .pathway-card h3 { font-size: 1.45rem; }
-  .pathway-card p { margin: 0; }
-  .path-arrow { position: absolute; right: .2rem; top: .85rem; color: var(--color-green); }
-  .pathway-card:hover h3, .hero-study:hover strong { text-decoration: underline; }
-  .latest-grid { display: grid; gap: 1.5rem; }
-  .latest-list { list-style: none; padding: 0; margin: 0; }
-  .latest-list li { padding: .85rem 0; border-top: 1px solid var(--color-line); }
-  .latest-list time { color: var(--color-muted); font-size: .9rem; }
-  .latest-list h3 { margin: .3rem 0; }
-  .study-crosslinks { margin: 1rem 0 0; }
-  @media (min-width: 820px) {
-    .latest-grid { grid-template-columns: 1fr 1.6fr; }
-  }
-
-  .beginner-path {
-    counter-reset: foundation-step;
-    display: grid;
-    gap: 1.15rem;
-    list-style: none;
-    margin: 1.75rem 0 1.4rem;
-    padding: 0;
-  }
-
-  .beginner-path li {
-    border-top: 1px solid var(--color-line);
-    counter-increment: foundation-step;
-    display: grid;
-    gap: 0.35rem;
-    min-width: 0;
-    padding-top: 1rem;
-  }
-
-  .beginner-path li::before {
-    color: var(--color-green);
-    content: "0" counter(foundation-step);
-    font-size: 0.75rem;
-    font-weight: 900;
-    letter-spacing: 0.12em;
-  }
-
-  .beginner-path a,
-  .text-cta {
-    font-weight: 800;
-  }
-
-  .beginner-path a {
-    color: var(--color-ink);
-    font-family: var(--font-serif);
-    font-size: 1.2rem;
-    line-height: 1.25;
-    text-decoration: none;
-  }
-
-  .beginner-path a:hover {
-    color: var(--color-green);
-  }
-
-  .beginner-path span {
-    color: var(--color-muted);
-    font-size: 0.94rem;
-  }
-
-  .text-cta {
-    align-items: center;
-    color: var(--color-green);
-    display: inline-flex;
-    min-height: 2.75rem;
-  }
-
-  .section-band {
-    background: rgba(247, 240, 229, 0.64);
-    border-block: 1px solid var(--color-line);
-  }
-
-  .section-heading {
-    align-items: end;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1rem 1.25rem;
-    justify-content: space-between;
-    margin-bottom: 1.5rem;
-  }
-
-  .section-heading > div {
-    max-width: 46rem;
-  }
-
-  .handbook-home {
-    background: linear-gradient(135deg, rgba(235, 243, 232, 0.58), rgba(247, 240, 229, 0.64));
-    border-bottom: 1px solid var(--color-line);
-  }
-
-  .handbook-home__grid {
-    align-items: center;
-    display: grid;
-    gap: 1.5rem 3rem;
-  }
-
-  .handbook-home picture,
-  .handbook-home img {
-    display: block;
-  }
-
-  .handbook-home img {
-    aspect-ratio: 16 / 9;
-    border: 1px solid var(--color-line);
-    border-radius: calc(var(--radius) * 1.25);
-    box-shadow: var(--shadow-soft);
-    height: auto;
-    object-fit: cover;
-    width: 100%;
-  }
-
-  .article-grid :global(.article-card) {
-    height: 100%;
-  }
-
-  .today-grid {
-    display: grid;
-    gap: 1.5rem 2.5rem;
-  }
-
-  .today-reflection {
-    max-width: 42rem;
-  }
-
-  .today-links {
-    align-content: start;
-    display: grid;
-    gap: 0.65rem;
-  }
-
-  .today-links a {
-    background: rgba(255, 255, 255, 0.7);
-    border: 1px solid var(--color-line);
-    border-radius: var(--radius);
-    color: var(--color-ink);
-    display: grid;
-    gap: 0.18rem;
-    padding: 0.9rem 1rem;
-    text-decoration: none;
-  }
-
-  .today-links a:hover,
-  .today-links a:focus-visible {
-    border-color: var(--color-green);
-  }
-
-  .today-links strong {
-    color: var(--color-green);
-  }
-
-  .today-links span {
-    color: var(--color-muted);
-    font-size: 0.9rem;
-  }
-
-  .deeper-questions {
-    background: rgba(255, 253, 248, 0.54);
-  }
-
-  .question-gateway {
-    align-items: start;
-    display: grid;
-    gap: 1.75rem 3rem;
-  }
-
-  .question-highlight {
-    border-left: 3px solid var(--color-gold);
-    min-width: 0;
-    padding-left: 1.25rem;
-  }
-
-  .question-highlight h3 {
-    font-size: clamp(1.4rem, 3vw, 1.75rem);
-  }
-
-  .question-highlight h3 a {
-    color: var(--color-ink);
-    display: inline-block;
-    text-decoration: none;
-  }
-
-  .question-highlight h3 a:hover {
-    color: var(--color-green);
-  }
-
-  .question-highlight__link {
-    font-weight: 800;
-  }
-
-  .about-section {
-    background: rgba(255, 253, 248, 0.54);
-    border-block: 1px solid var(--color-line);
-  }
-
-  .about-grid {
-    display: grid;
-    gap: 1rem;
-  }
-
-  .about-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.8rem;
-    margin-top: 1rem;
-  }
-
-  .about-links a {
-    color: var(--color-green);
-    font-weight: 800;
-  }
-
-  @media (min-width: 640px) {
-    .pathway-grid,
-    .article-grid {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
-    .beginner-path {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-  }
-
-  @media (max-width: 819px) {
-    .hero {
-      padding: 2rem 0 1.6rem;
-    }
-
-    .hero-grid {
-      gap: 1.35rem;
-    }
-
-    .hero-visual {
-      display: none;
-    }
-
-    .hero-study { border-top: 1px solid #839983; justify-items: start; padding-top: .8rem; }
-
-    .hero-actions .button {
-      min-height: 3rem;
-    }
-
-    .pathway-card {
-      min-height: 0;
-    }
-  }
-
-  @media (max-width: 360px) {
-    .hero h1 {
-      font-size: 2.3rem;
-      max-width: none;
-    }
-  }
-
-  @media (min-width: 820px) {
-    .handbook-home__grid {
-      grid-template-columns: minmax(300px, 0.9fr) minmax(0, 1.1fr);
-    }
-
-    .hero {
-      padding: 2.7rem 0 2.8rem;
-    }
-
-    .hero-grid {
-      gap: 3rem;
-      grid-template-columns: minmax(0, 1.08fr) minmax(280px, 0.78fr);
-    }
-
-    .today-grid,
-    .question-gateway {
-      align-items: start;
-      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
-    }
-
-    .about-grid {
-      grid-template-columns: minmax(12rem, 0.8fr) minmax(0, 1.3fr);
-    }
-  }
-
-  @media (min-width: 960px) {
-    .beginner-path {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
+  @media (min-width: 58rem) {
+    .front, .spread, .practice { grid-template-columns: minmax(0,2.3fr) minmax(16rem,1fr); }
+    .front nav { display: grid; justify-items: start; }
+    .deeper-questions { grid-template-columns: 1fr 1fr; }
   }
 </style>

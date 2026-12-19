@@ -434,6 +434,22 @@
       "date": "2026-11-27",
       "owner": "Echo Buddha project owner adopted writing-block-29.md and explicitly requested completion and production/live deployment.",
       "reason": "Run the handbook navigation, form, viewport and accessibility acceptance check in hosted PR and exact-main CI, retaining the existing release and browser gates."
+    },
+    {
+      "type": "protected-file",
+      "target": "src/components/Header.astro",
+      "approved": true,
+      "reason": "New home signature and navigation disclosure, preserving sections, skip link and no-script paths.",
+      "owner": "Echo Buddha owner via December 19 final redesign directive",
+      "date": "2026-12-19"
+    },
+    {
+      "type": "protected-file",
+      "target": "src/components/ConsentManager.astro",
+      "approved": true,
+      "reason": "Compact prompt and remove nonmodal Tab trap. Preserve opt-in, explicit rejection, withdrawal, analytics minimization and ad denials.",
+      "owner": "Echo Buddha owner via December 19 final redesign directive",
+      "date": "2026-12-19"
     }
   ]
 }

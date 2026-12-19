@@ -8,21 +8,21 @@ const root = process.cwd();
 const homepage = fs.readFileSync(path.join(root, "dist/index.html"), "utf8");
 const main = homepage.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] ?? "";
 
-test("homepage communicates a descriptive purpose with one H1 and nine ordered sections", () => {
+test("homepage communicates a descriptive purpose with one H1 and six ordered sections", () => {
   assert.equal((main.match(/<h1\b/g) ?? []).length, 1);
-  assert.match(main, /<h1\b[^>]*>Buddhist Wisdom for Everyday Life<\/h1>/);
-  assert.equal((main.match(/<section\b/g) ?? []).length, 9);
+  assert.match(main, /<h1\b[^>]*>Buddhism for everyday life<\/h1>/);
+  assert.equal((main.match(/<section\b/g) ?? []).length, 6);
 
   const orderedHeadings = [
-    "Buddhist Wisdom for Everyday Life",
-    "Choose Your Path",
-    "Start With the Foundations",
+    "Buddhism for everyday life",
+    "What is Buddhism?",
+    "Meditate for five minutes",
     "Latest reading",
-    "Featured Guides",
     "Buddhist Life & Practice Handbook",
-    "Pause With One Reflection",
+    "Today’s reflection",
+    "Featured Guides",
     "Questions About Buddhist Tradition",
-    "Why Readers Can Trust the Care Behind the Work"
+    "Reference and editorial information"
   ];
   let previous = -1;
   for (const heading of orderedHeadings) {
@@ -91,7 +91,7 @@ test("publisher structured data uses the corrected canonical social identities w
 });
 
 test("homepage uses editorially curated guides rather than publication-date sorting", () => {
-  const guideSection = main.slice(main.indexOf("Featured Guides"), main.indexOf("Buddhist Life & Practice Handbook"));
+  const guideSection = main.slice(main.indexOf("Featured Guides"), main.indexOf("Questions About Buddhist Tradition"));
   for (const slug of [
     "right-speech-buddhism",
     "three-poisons-buddhism-explained",

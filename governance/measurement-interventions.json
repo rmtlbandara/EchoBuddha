@@ -2916,6 +2916,375 @@
           "previousSha256": "5b42498d7e8da706ba1a50d4e80f16f2f55006608f2431999a0f590dec41dbbd"
         }
       ]
+    },
+    {
+      "id": "reading-edition-2026-12-19",
+      "status": "AUTHORIZED_RELEASE_CANDIDATE",
+      "authorizedBy": "Echo Buddha owner, December 19 final redesign master execution directive",
+      "authorizedOn": "2026-12-19",
+      "baselineSha": "32c48199b4d012663fc0ca84b5658a3b8e6b079b",
+      "baselineProductionSha": "32c48199b4d012663fc0ca84b5658a3b8e6b079b",
+      "baselineEvidence": "docs/audits/reading-edition-2026-12-19/PRE_RELEASE_BASELINE.json",
+      "baselineEvidenceSha256": "7c7243cbf7387820ecb3ea7c0d39797008cd71e2b08d8eae74e5ba5a73462065",
+      "publicRouteRemovals": 0,
+      "indexStateChanges": 0,
+      "ownerChanges": 0,
+      "canonicalChanges": 0,
+      "scope": "Reading edition, identity, publication illustrations, archive, search privacy, navigation, consent interface, reading system, regression tests and semver patch.",
+      "affectedRoutes": [
+        "All public HTML including /, /articles/, /learn/ and practice, reference, trust and reading routes"
+      ],
+      "approvedApplicationFiles": {
+        "package-lock.json": "44cb023e8ee83b59d9860834495f638732a6cbfd5db82cb58c73483aacb17fdf",
+        "public/apple-touch-icon.png": "7c8d700f2a5c3aab2a5a6a6b6c02d51ce50e4209ac44ea47b61cc3c4c5c8e03e",
+        "public/favicon-16x16.png": "2acc3e59a8c2b39478315d72fbe9ec5e8f9125e29ae543d977ee010f77d6c9cc",
+        "public/favicon-32x32.png": "6f1d793fdae85b0305ddb85a2937e2b023cde1702ba6e59f45978f4cf0935492",
+        "public/favicon-48x48.png": "791112233dca0fd52f78ae721b72dc377d247f022411383d861d5939a4553530",
+        "public/favicon-96x96.png": "5cda13e7ee85c41675a80bd664583a330c54668f48873d7447f0b31add2ff078",
+        "public/favicon.ico": "e78850fb04fb889a8f0e6690741a121e86a0b55fb97fee9afa59fad8165ab854",
+        "public/icon-192x192.png": "e65a324b559488d2f212daf0ed7512182ada2fafe4d95460d0718fff4c493505",
+        "public/icon-512x512.png": "239ecdbb70d379616dd99b0b41dbd723f8e4cec6ba382ec0f49a84ad79a62803",
+        "public/images/articles/two-letters-1x1.webp": "fe644f4d972f8c7ec50a9c9321e4f94886b4d737d51fc35950c4fc32ac70c876",
+        "public/images/articles/two-letters-480.avif": "1323058d5f05f0f11a690fb423e863d415eadfff03d46dad0e35b7dad8048b86",
+        "public/images/articles/two-letters-480.webp": "0b55f4ae31de6c052fc4b80d6581e9b7377e01df65d8648bb421db3fa616fea8",
+        "public/images/articles/two-letters-4x3.webp": "783b3061e1ede5a38351e4a0c6b52e0d42f4240ad3f23d7362c0e23964900639",
+        "public/images/articles/two-letters-800.avif": "495dd0c09a07943a33bde9f94152fa2e96fb8138596deeeef7cd1936e3300ee1",
+        "public/images/articles/two-letters-800.webp": "ce61034d1c1b2614b8c399a754448e12eb22d2b869fbe2f631837c4b08a57933",
+        "public/images/articles/two-letters.avif": "f73bfe3ea733c33b1885221fac8421057f0f9f3614910b7e03fbbe7244299326",
+        "public/images/articles/two-letters.webp": "4cc719f15aa7108fece583cf096cc8f92f37afa55efa3c3d8f4d39fdb500aa12",
+        "public/images/buddha-brand-icon.png": "3a4e91e39a84f187622595a8149df6bd1dfce2ebce41f001b5327155becc78d6",
+        "public/images/echo-buddha.svg": "524d96e1904cf052e10ce545e624e77cc329098da3e69901221db3ca8064cf14",
+        "public/images/leaf.svg": "d1bbb99127e02893c4064a81ffb0f8368ad7d256e864b47b81dbb019f9c67da2",
+        "public/images/publisher-logo.png": "8f935c8e3812f4eba78c11a0e21a7bdd936e14b44db5a145d3144c98d389a20e",
+        "public/images/publisher-logo.svg": "ab9db46ed23e106554d95e2a2123fd2c551c2de2c26cb5ace33500f5cded005a",
+        "public/images/studies/sorting-donated-books-320.avif": "d3db5b1744d578b22d63da318d6e539680e6ca99eb3e0a710cd03f73b948ccd9",
+        "public/images/studies/sorting-donated-books-320.webp": "f0b413734bef56911ccb85a3dd9be4c443695277f1d5dfce2d95889a815119c9",
+        "public/images/studies/sorting-donated-books.avif": "db0d75eb64279476bfb791c4df6664945aa879b4e8bc8c0306f9f130ac3b9156",
+        "public/images/studies/threshold-320.avif": "4d7530cc8df3ac1f652dd8b333f7ec70f26cec3033d219c05a29808d58a21532",
+        "public/images/studies/threshold-320.webp": "8d461d148b1d2bd63de3b71277e23bc3a95563c04aed6ecfddc48102d287f849",
+        "public/images/studies/threshold-640.avif": "0bd0229a0748191b28c0b76af4db1948f16bc8a17a9335e8e3bd12b98063a625",
+        "public/images/studies/threshold-640.webp": "c348b463ee7e6b80ebf0d2c03de4b0e86184b62ed31e68452c330ca640600b94",
+        "public/images/studies/threshold.avif": "b5b0a0b2cbf9c288040104c63fcc0118d267d21cb39432020eb52275f760bc4c",
+        "public/images/studies/threshold.webp": "96e49e3341e8886195c1ed2281b48d1c052dfe911d241ebd15718414245b5963",
+        "public/og-default.png": "5c14d34f4856e2d48c961a9bad330eba7b4331b3e40804143556ec6734ed0916",
+        "public/og-default.svg": "c2acb2af91c3944340ec5b0f92b961598a33a9f7d286e996cdaeecbd0b489762",
+        "public/og-handbook.png": "64d94090c935e927dcfccedba6ddff0553a2aed378896a325904cbfce2ce9ed0",
+        "public/og-learn.png": "23b01e02e88c917d184b889c9695c2362b58728e2bf18a5fb253d0d59f318f2f",
+        "public/og-meditation.png": "2016c9cb00aa35ee2c683a1abbe22b51594151317d44bd6266da358cb202b7ea",
+        "public/og-quotes.png": "46e3f7b6b72a7db3632977099e4242b0d3604178fd2c9fa0ea3ed237f08713fb",
+        "public/search.js": "714cbea566d2c670a477d59beb42186a5d89d2804d0e3b25f26cb5e0286b93cf",
+        "public/site.webmanifest": "0d97e4fde6290d06065e8d32a9d47ce5219f403280b23d5ca1855864a35504a0",
+        "scripts/generate-brand-images.mjs": "9933c4dc8cd643917b635fa6bd3231c0fbe4cdb186916f3b26c2802797253f66",
+        "scripts/validate-tools-browser.mjs": "68093c55e3e72f505daa75eb799014286994b8678e4f39dc8ea32996feea1271",
+        "src/components/ArticleCard.astro": "52e30cc1e88693822d3804ffeb70c285b9c0aae4592a04b6057461ea068ef6c1",
+        "src/components/ArticleImage.astro": "93663ef3d274b708ea11260ac784eaf51a5e93fb4e06939148d91dfc3ce77ad9",
+        "src/components/ArticleShare.astro": "9e619241c427b847dd8cfc8283beba70a3e025613af5c8ad5005f77b2ff5ea6d",
+        "src/components/Breadcrumbs.astro": "ba571c379ec434d4771e1394d1c19f376409c1ff5d29c4330586a30b157b632b",
+        "src/components/ConsentManager.astro": "733cab04a26bf3531227f1bd60d2679f80f04b1d52718b6e2a0d32f9a013f133",
+        "src/components/Footer.astro": "804977e10f54da5a6cdbf4083beb2d3465641631da0bf8381b1666ece634a994",
+        "src/components/Header.astro": "e6c4af48b12579b1911730caba0cc42b8178fef69b4d4046bc28e963f5bc8041",
+        "src/components/SearchOverlay.astro": "4503654115b06eaa607a1ac4dc79e50018a01a7e684984f5caaa0b74929721b0",
+        "src/components/StudyImage.astro": "479cab41729eb91bcdd51ac8dbcc0f9e294a324bdb7039f1efa0b62c403b3901",
+        "src/data/brand.ts": "21f0ec1169380375166881b3cd3126ef2c700a7632733ecb6f4b04d724f7f57b",
+        "src/data/learn.ts": "1e3dc74274e446df943213652800b74653806b6245a6f2cbe08b56075edb223b",
+        "src/data/novemberEdition.ts": "df89d1107f1034a378991140f44520918d2a5d13fe9157800a992d27c205d28e",
+        "src/data/publishedReading.ts": "770cc240280ecd8a29dd8b415ec10c2ccf8c835e3eda11fff847bbe942b67dc9",
+        "src/data/site.ts": "440e4bdbdd7e5f94c873f64913abc95f233e9afcbf4e537d1221ccda0313858d",
+        "src/layouts/Layout.astro": "90f118d0b6ce16e4fcb3a4d0231e75c2824f5eaa7e2b2ccaa7c81d474e66e62f",
+        "src/pages/404.astro": "49896ae834a3222f7937375f71368e399c9b61ff0e2d4dcec63c59a171b9087b",
+        "src/pages/about.astro": "8afa1ebf6012bf4510d3b7ecad4047aae323e46c18ea747c441d0efac0cab6c4",
+        "src/pages/articles/[slug].astro": "e661a93403e1b32a6c2d6162cfd9589243b6c7d6c0798c74e45df47c43bc25ee",
+        "src/pages/articles/category/[category].astro": "2612e4df76e28d0411ffef7f5630bfc3a1c93132ac5f492f7b9c38cb69bf3847",
+        "src/pages/articles/index.astro": "3a80fb1761c805355a1961ad3b84b3fadcaea91095484e547e890de9d0e77e97",
+        "src/pages/buddhist-sources-and-citations.astro": "88ba34155ddf8134d354b3404c07f6a43163473db11c25babf75bd2dad6c6c89",
+        "src/pages/contact.astro": "9e0109dbfca2e1185d4e1adc526b725adeff20bc6a4a9fd690299fe12b02ca7c",
+        "src/pages/corrections.astro": "af84b1c060544d1ee20002ca2fc3092d026912dbb63548ff70c11e64f48cbfa6",
+        "src/pages/daily-reflections/index.astro": "1c51d6c0c86a1699e5dcfd491d5a4762d749a66f9850ed70121c87d8bb6bf181",
+        "src/pages/editorial-policy.astro": "4e2ca5886908f0af426783eb2c33e45443bdc7d5a2935e6b1d41e0719ae965d1",
+        "src/pages/index.astro": "cd01ba6efb2957d3c23e488af65cbe887e563f817cb242079901ecf798040cc5",
+        "src/pages/learn/[section]/[slug].astro": "4bfd766a6271360df07a89859685f7365ed3be5c2687535ba64e50f54d88910e",
+        "src/pages/learn/buddhist-handbook/[slug].astro": "6c18aefda011a9d9a2b4acde0bcfb26d4c41c5a441aa34078d1b38a3b75dc974",
+        "src/pages/learn/buddhist-handbook/index.astro": "a6d43a031af6791331fbb4e7bea2ba76947dcd2da36b5f705567756e8528556d",
+        "src/pages/learn/index.astro": "f51fa6ad502b81967178301c2a317c139ef9bf3aab8c6f2136b9c44baa3f7b5b",
+        "src/pages/learn/questions-about-buddhism/[slug].astro": "3b2e129ec881fb1f0b57b3e9827ca2293cb3be83374d10406ca16c2d5fe71bf3",
+        "src/pages/meditation-safety.astro": "33998f7cbcc877bb3c86df1ffed24315f3ce02dab43dd8b9e9e28df8813802bb",
+        "src/pages/meditation/index.astro": "e4e8b6164475d66717282400e2aebc2964a65ac43ad285ee09740c117975eb9a",
+        "src/pages/quotes.astro": "64a11bd9dbba5c094a242a58abc2fef325f40cfbf20261330925c8eb157c5793",
+        "src/pages/search.astro": "dc26817b06dffed97952b615db9f6b3290ceb382a65ec3aa991fecda5231bfcf",
+        "src/pages/start-here.astro": "a42fbda28d14f63ced038598f9ed6547910427bc44a1d3562c34e1b0482a7eec",
+        "src/pages/tools.astro": "72d39fb11534d0730d4059c03579d63916a6db8198a91c40742472c7ec57d49e",
+        "src/styles/global.css": "fe945a02e627a28f694f9d7f9f75939bbc679d827d97ba4c861d166602ec3575",
+        "src/utils/publicationArt.ts": "bcee98edb92eb4af620f3cae365a2b78afbce63b278a21487974b041dd3de208",
+        "src/utils/readingCollection.ts": "77d86f2cdc35f360ad48774712a7b31eb65f4c6204b9e961bdd7253e8a973100",
+        "tests/buddhist-questions.test.mjs": "67f4398af22d97ac8e77d034ebb0f8995eaeed3b6bbf3a05f1ef64143a346090",
+        "tests/handbook.test.mjs": "de24bb38e9119ff7ac1ff477b8700f22f19d73c063951cf3d4fd38f842b6d2b7",
+        "tests/homepage.test.mjs": "a389ea1164c8318bda8761526df7704adca8541b1f27957327c44c32471a5663",
+        "tests/november-editorial-contract.test.mjs": "1c081039717f7ca9c4fa54cb5d16bb4a19efbe390a4e40ad95ce2f73547315c7",
+        "tests/reading-edition.test.mjs": "69f773872b0b0206b46487ded957fc009c1879701d8bd23d0ffb831bdabaadc4"
+      },
+      "supersedesFiles": [
+        {
+          "file": "package-lock.json",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "247960d6c7b79a3017a49ee91e52797a8a0a4c5fe94519e8a088192a920b587b"
+        },
+        {
+          "file": "public/apple-touch-icon.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "491dd9621e57171f547425bb5c5c8c403995f017569247700f4e3ec29547b1d9"
+        },
+        {
+          "file": "public/favicon-16x16.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "68127daaa073ac51765d3d3ec885e827543c6fd1a9b6af24b3c419cc543cb9bd"
+        },
+        {
+          "file": "public/favicon-32x32.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "f7cb12aa88161f51078f73961ae3870483d3b4393ea234af5f5c4aa1bc0e80eb"
+        },
+        {
+          "file": "public/favicon-48x48.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "01adde449c85fa1fc984e6bd143005c25c6e981794ac8602df4d7c180cf13a8e"
+        },
+        {
+          "file": "public/favicon.ico",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "3191925f3aed10d7ae5c0ac62af62b146b2c8d736b32cbc3ecad3722d88d6315"
+        },
+        {
+          "file": "public/icon-192x192.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "af19a9b6fea0a0f1fc1bcada095e7daf59c8b2e2e21b353aa66d2eddfec1ab26"
+        },
+        {
+          "file": "public/icon-512x512.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "0138e1ad25916b28e8932273a364fd723c3c05ef85be1563991111c56eba36f7"
+        },
+        {
+          "file": "public/images/publisher-logo.png",
+          "interventionId": "production-transformation-2026-10-23",
+          "previousSha256": "0138e1ad25916b28e8932273a364fd723c3c05ef85be1563991111c56eba36f7"
+        },
+        {
+          "file": "public/images/publisher-logo.svg",
+          "interventionId": "production-transformation-2026-10-23",
+          "previousSha256": "13f24544103874c58018a1b014e388f3d3e0503eb7f59d64cc35d18b459891cd"
+        },
+        {
+          "file": "public/og-default.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "a1a39b66c0e487977fad30112caf5a52a0182f1ce02229000375d3b58d5019e5"
+        },
+        {
+          "file": "public/og-default.svg",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "2431179fcf0009f8354b161852d0898f9483eedb7d406ef6c39142f9ab6c8da7"
+        },
+        {
+          "file": "public/og-handbook.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "c452a12abe8074437ac4f742fcf6af8490c2793ccf14defffbdfc126e0a9a36e"
+        },
+        {
+          "file": "public/og-learn.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "d025db1574d8ffa426a4cb7dc7f89df671fec331520cd4c7dba3ce46c989fc7f"
+        },
+        {
+          "file": "public/og-meditation.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "9553765e24d5f020a7e8c944166d0b042f45998f4409e32c9408812d7eab06ed"
+        },
+        {
+          "file": "public/og-quotes.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "0b5dc51a0ae3fecce01923be931b125c849cdc5bc511c9102c3189070a073f73"
+        },
+        {
+          "file": "public/search.js",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "6a639333f7735a6093f93308740c459c75f50acc44f047329b106db28562c350"
+        },
+        {
+          "file": "public/site.webmanifest",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "97aa1daaf760a08a43873ca137457da9450379da9ef15a408d8bd59207df60f7"
+        },
+        {
+          "file": "src/components/ArticleCard.astro",
+          "interventionId": "archive-cards-footer-2026-12-11",
+          "previousSha256": "89d5f77348565aad9e41df72c6daffe4a68c6abe87216d5834feec02ba0c2c62"
+        },
+        {
+          "file": "src/components/ConsentManager.astro",
+          "interventionId": "adsense-final-readiness-2026-11-11",
+          "previousSha256": "99f880d8f1211ab679e974e871b4bc4d67f4699cebc560dc737987e61a95ceba"
+        },
+        {
+          "file": "src/components/Footer.astro",
+          "interventionId": "archive-cards-footer-2026-12-11",
+          "previousSha256": "b406dd371b3abee1a9a73615b2cc0b48d71e25d444b924e300ac58a9ca34d35d"
+        },
+        {
+          "file": "src/components/Header.astro",
+          "interventionId": "reader-experience-2026-12-11",
+          "previousSha256": "84d164ac296292d07f1d30f2b988ef6cfbaea27078eac48acbeb34c0cf66e753"
+        },
+        {
+          "file": "src/components/SearchOverlay.astro",
+          "interventionId": "reader-experience-2026-12-11",
+          "previousSha256": "4a3b2e3fbcaeb29f9c8d43960c3beba1ec93b131ac043b985a8086a000cc5c8c"
+        },
+        {
+          "file": "src/data/brand.ts",
+          "interventionId": "archive-cards-footer-2026-12-11",
+          "previousSha256": "0640e27924d252ac5e2c099c7461d20b57a372b3089e2bc57fb30ac5fdb75a52"
+        },
+        {
+          "file": "src/data/learn.ts",
+          "interventionId": "upali-gradual-teaching-2026-12-19",
+          "previousSha256": "291ad02270ff14319dc32f9e78dd3d8bcd8a329c025234a79ee592f97f4f3d23"
+        },
+        {
+          "file": "src/data/novemberEdition.ts",
+          "interventionId": "production-quality-publication-date-2026-11-14",
+          "previousSha256": "9a8ca59e3e80912b054ab4d099252f953451741dc774ea14bce0e757001122f1"
+        },
+        {
+          "file": "src/data/publishedReading.ts",
+          "interventionId": "reader-experience-2026-12-11",
+          "previousSha256": "4f3e849b9c3ccd04e6cb999bcf66fd07f3a8c0fb8b1ebfc41f6a175a87cca406"
+        },
+        {
+          "file": "src/data/site.ts",
+          "interventionId": "reader-value-2026-12-10",
+          "previousSha256": "3a90afb3ad5733ea2230b79fa8599ffa75fa88227f5f785f9f8bcc8126cc0223"
+        },
+        {
+          "file": "src/layouts/Layout.astro",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "df2b13332b14128b5836a1c91898c3e1e0733a9a6c8a7071c02e4b5aea3a1680"
+        },
+        {
+          "file": "src/pages/about.astro",
+          "interventionId": "adsense-final-readiness-2026-11-11",
+          "previousSha256": "a3adb3ce998e4ce46b81e2cf943997f294ef1773fc2e1100cce7d18ab996c598"
+        },
+        {
+          "file": "src/pages/articles/[slug].astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "27e7203e093ddba3744046693ed22099a9a6542080cb3696c812744918d1cce2"
+        },
+        {
+          "file": "src/pages/articles/category/[category].astro",
+          "interventionId": "adsense-final-content-recovery-2026-10-30",
+          "previousSha256": "024b2d9d0f00c31c62cbd503ad4932e099de2e4c54e2dc9d0829588bb18ecf05"
+        },
+        {
+          "file": "src/pages/articles/index.astro",
+          "interventionId": "archive-cards-footer-2026-12-11",
+          "previousSha256": "f0d333ad1c281873160bcff26bbe155b937876d476681603d4897b9f07a4e66a"
+        },
+        {
+          "file": "src/pages/contact.astro",
+          "interventionId": "adsense-final-readiness-2026-11-11",
+          "previousSha256": "840d791f9f176ffd6578d1487066c4ec06f02b5e2bcb5b7bbebc1499ca164e86"
+        },
+        {
+          "file": "src/pages/corrections.astro",
+          "interventionId": "adsense-final-readiness-2026-11-11",
+          "previousSha256": "901b889b9b3181d259fa3a5520565898323dc3a58dc6def42b7bbdce18e086fb"
+        },
+        {
+          "file": "src/pages/daily-reflections/index.astro",
+          "interventionId": "november-manuscript-refined-candidate-2026-11-14",
+          "previousSha256": "4a277b717560c9b05e64b675705a4b43904f38e5a2ebd8f027dd9e5caacfad3c"
+        },
+        {
+          "file": "src/pages/editorial-policy.astro",
+          "interventionId": "adsense-final-readiness-2026-11-11",
+          "previousSha256": "36dc341ea3983cf3a95fdafc011ab530d16247fb168a5f90cf6bc19f32b2799c"
+        },
+        {
+          "file": "src/pages/index.astro",
+          "interventionId": "reader-experience-2026-12-11",
+          "previousSha256": "0c46807ebd2e18e0757f7026f253975374e36b698284c55ae2d43ce7e176619d"
+        },
+        {
+          "file": "src/pages/learn/[section]/[slug].astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "a48578fc027b6234dff0ce5b280baa24ad480f3f44fe369c9d03fb1bcd116753"
+        },
+        {
+          "file": "src/pages/learn/buddhist-handbook/[slug].astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "50e8b61f7dc6f40c4c7c5d96a147e9e1a01b69a5c52297c2a9a0e0e44de2e8b0"
+        },
+        {
+          "file": "src/pages/learn/buddhist-handbook/index.astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "75aa06495b48aadf474e4d090508d0b848d13f0f947cfabeb73eba078361a181"
+        },
+        {
+          "file": "src/pages/learn/index.astro",
+          "interventionId": "handbook-precepts-2026-12-15",
+          "previousSha256": "abe4fe77cd3544b7f497d7f4df416e8e7942e2f65ad801c062f071eedf929a18"
+        },
+        {
+          "file": "src/pages/learn/questions-about-buddhism/[slug].astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "46aaf2ea2b58da05fc7747693db7933e52d62e2e608c752b5bf8e28e26dbff8a"
+        },
+        {
+          "file": "src/pages/meditation/index.astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "d671bebf6e13f1d40d11a8da1bcad2f7cb28d192e1146dc32c61d328c7a65f39"
+        },
+        {
+          "file": "src/pages/quotes.astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "592a3c37b763cb7da80153196062ad59b09ffddd2a03e574ef12a68c2857c08a"
+        },
+        {
+          "file": "src/pages/search.astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "7fb0db44e7153ee33bb604dc7e22993d617536bd4447337bafd589abb6fe6b8d"
+        },
+        {
+          "file": "src/pages/start-here.astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "f31df09e640d1d7f496a8a3e1830729ade1375db19602fe5dd95210ed2f986ed"
+        },
+        {
+          "file": "src/pages/tools.astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "86d2cdc83f03399c5a80e8718415e3105a606da8b9835b360a504ae5edc9055c"
+        },
+        {
+          "file": "src/styles/global.css",
+          "interventionId": "reader-experience-2026-12-11",
+          "previousSha256": "b5b0c2e6a87ab440ce7079184cb8eae66f59285e1ba4107b7f924fddb48f4129"
+        },
+        {
+          "file": "tests/buddhist-questions.test.mjs",
+          "interventionId": "upali-gradual-teaching-2026-12-19",
+          "previousSha256": "e8ed345672b2dc07df119a2b5a5ff065915051a48b4ad9464f3be3733f2a694d"
+        },
+        {
+          "file": "tests/handbook.test.mjs",
+          "interventionId": "handbook-precepts-2026-12-15",
+          "previousSha256": "0eaa1687fca44af748d1859011d15671400c7be6f6c07c2e840ddc9c173c0bdf"
+        },
+        {
+          "file": "tests/november-editorial-contract.test.mjs",
+          "interventionId": "upali-gradual-teaching-2026-12-19",
+          "previousSha256": "24c3a2574c032450562440100315be59984db2733b22c5ac37a8092d9da32e75"
+        }
+      ],
+      "measurementImpact": "Website navigation and presentation change. Begin the next comparison after confirmed deployment and finalized data."
     }
   ]
 }

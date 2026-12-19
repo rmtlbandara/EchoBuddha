@@ -115,7 +115,7 @@ const jsonLd = [
   <section class="section section--tight">
     <div class="container">
       <h2 class="visually-hidden">Articles in this category</h2>
-      <div class="grid grid--3">
+      <div class="category-results">
         {categoryArticles.map((article) => <ArticleCard article={article} />)}
       </div>
 
@@ -148,6 +148,7 @@ const jsonLd = [
 </Layout>
 
 <style>
+  .category-results { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%,27rem),1fr)); gap: 0 2rem; grid-auto-rows: 1fr; }
   .back-link {
     display: block;
     font-size: 0.9rem;

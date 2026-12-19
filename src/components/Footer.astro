@@ -1,6 +1,6 @@
 ---
 const year = new Date().getFullYear();
-import { FOOTER_SOCIAL_PROFILES as socialLinks, PUBLISHER_LOGO } from "../data/brand";
+import { FOOTER_SOCIAL_PROFILES as socialLinks, SIGNATURE } from "../data/brand";
 
 // Platform logo paths from Simple Icons (CC0): https://github.com/simple-icons/simple-icons
 const socialIconPaths = {
@@ -15,10 +15,9 @@ const socialIconPaths = {
   <div class="container footer-grid">
     <div>
       <a class="footer-brand" href="/" aria-label="Echo Buddha home">
-        <img class="footer-brand-mark" src={PUBLISHER_LOGO.path} alt="" width={PUBLISHER_LOGO.width} height={PUBLISHER_LOGO.height} loading="lazy" aria-hidden="true" />
-        <span>Echo Buddha</span>
+        <img class="footer-brand-mark" src={SIGNATURE.path} alt="" width={SIGNATURE.width} height={SIGNATURE.height} loading="lazy" aria-hidden="true" />
       </a>
-      <p>Original Buddhist-inspired wisdom, meditation guidance, and educational reflections for steady daily practice.</p>
+      <p>Independent writing on Buddhist teachings and everyday practice.</p>
       <nav class="footer-social" aria-labelledby="footer-social-heading">
         <h2 id="footer-social-heading">Follow Echo Buddha</h2>
         <div class="footer-social-links">
@@ -73,7 +72,7 @@ const socialIconPaths = {
 
 <style>
   .site-footer {
-    background: #f7f0e5;
+    background: var(--color-green-soft);
     border-top: 1px solid var(--color-line);
     color: var(--color-muted);
     margin-top: clamp(2rem, 4vw, 3rem);
@@ -98,13 +97,7 @@ const socialIconPaths = {
     text-decoration: none;
   }
 
-  .footer-brand-mark {
-    display: block;
-    flex: none;
-    height: 3.5rem;
-    object-fit: contain;
-    width: 3.5rem;
-  }
+  .footer-brand-mark { width: 11rem; height: auto; }
 
   .site-footer p {
     font-size: 0.95rem;

@@ -1,5 +1,6 @@
 ---
 import { sourceStudyNotes } from "../../../data/sourceStudyNotes";
+import StudyImage from "../../../components/StudyImage.astro";
 import TopicGuide from "../../../components/TopicGuide.astro";
 import { getTopicGuide } from "../../../data/topicGuides";
 import { getShareImage } from "../../../data/brand";
@@ -37,7 +38,7 @@ const relatedItems = page.relatedLinks.map((item) => ({ ...item, description: it
 const topicGuide = getTopicGuide(canonicalPath);
 const studyNote = sourceStudyNotes[canonicalPath];
 const modifiedDate = page.modifiedDate ?? topicGuide?.modifiedDate ?? studyNote?.modifiedDate;
-const shareImage = getShareImage(canonicalPath);
+const shareImage = page.cardImage ?? getShareImage(canonicalPath);
 const qualityNote = getLearningQualityNote(page);
 const termLinks = getTermLinks(page.terms);
 const sourceLinks = getSourceLinks(page);
@@ -102,6 +103,7 @@ const jsonLd = [...articleJsonLd, ...dictionaryJsonLd];
   description={page.description}
   canonicalPath={canonicalPath}
   type="article"
+  image={shareImage.path} imageAlt={shareImage.alt} imageWidth={shareImage.width} imageHeight={shareImage.height}
   publishedDate={page.publishedDate}
   modifiedDate={modifiedDate}
   jsonLd={jsonLd}
@@ -113,13 +115,21 @@ const jsonLd = [...articleJsonLd, ...dictionaryJsonLd];
           label: item.name,
           href: index < breadcrumbs.length - 1 ? item.href : undefined
         }))} />
-        <span class="eyebrow">{page.eyebrow}</span>
+        {!isSourceStudy && <span class="eyebrow">{page.eyebrow}</span>}
         <h1>{page.title}</h1>
         <p class="lede">{page.intro}</p>
-        <EditorialAttribution />
+        <div class="study-credit">
+        <EditorialAttribution label="By" />
         {isSourceStudy && (sourceNoteText || sourceLinks.length > 0) && <a href="#reading-references">View sources for this reading</a>}
-        {page.publishedDate && <p class="muted">Published <time datetime={page.publishedDate}>{new Date(page.publishedDate + "T12:00:00Z").toLocaleDateString("en-US", { timeZone: "UTC", year: "numeric", month: "long", day: "numeric" })}</time> by Echo Buddha Editorial.</p>}
-        {page.modifiedDate && <p class="muted">Updated <time datetime={page.modifiedDate}>{new Date(`${page.modifiedDate}T12:00:00Z`).toLocaleDateString("en-US", { timeZone: "UTC", year: "numeric", month: "long", day: "numeric" })}</time>. Source context and practical guidance revised by Echo Buddha Editorial.</p>}
+        {page.publishedDate && <p class="muted">Published <time datetime={page.publishedDate}>{new Date(page.publishedDate + "T12:00:00Z").toLocaleDateString("en-US", { timeZone: "UTC", year: "numeric", month: "long", day: "numeric" })}</time></p>}
+        {page.modifiedDate && <p class="muted">Updated <time datetime={page.modifiedDate}>{new Date(`${page.modifiedDate}T12:00:00Z`).toLocaleDateString("en-US", { timeZone: "UTC", year: "numeric", month: "long", day: "numeric" })}</time></p>}
+        </div>
+        {page.cardImage && (
+          <div class="study-art">
+            <StudyImage art={page.cardImage} sizes="(max-width: 680px) 94vw, 600px" lead />
+            {page.cardImage.credit && <small>{page.cardImage.credit}</small>}
+          </div>
+        )}
       </div>
     </header>
 
@@ -249,10 +259,15 @@ const jsonLd = [...articleJsonLd, ...dictionaryJsonLd];
     .source-reading-card a { color: inherit; }
   }
 
+  .study-art { max-width: 600px; margin-block: 1.4rem .25rem; }
+  .study-art :global(img) { height: auto; width: 100%; }
+  .study-credit { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; font: .9rem/1.65 var(--font-sans); }
+  .study-credit :global(p) { margin: 0; font-size: inherit; }
+  .study-credit > a { order: 1; }
   .manuscript-hero h1 {
-    font-size: clamp(2.25rem, 4.5vw, 3.75rem);
+    font-size: clamp(1.95rem, 1.6rem + 1.8vw, 3rem);
     line-height: 1.12;
-    max-width: 22ch;
+    max-width: 30ch;
   }
 
   .key-box,

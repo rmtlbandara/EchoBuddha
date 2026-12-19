@@ -95,30 +95,23 @@ const jsonLd = [
 ---
 
 <Layout title={title} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd}>
-  <header class="library-entrance">
-    <div class="container library-spread">
-      <div>
-        <span class="eyebrow">Learning library</span>
-        <h1>Learn Buddhist Wisdom for Daily Life</h1>
-        <p class="lede">Start with one teaching, look up a term as you read, or follow a discourse back to its source.</p>
-        <a class="button" href="/learn/buddhism-for-beginners/">Begin with Buddhism for Beginners</a>
-      </div>
-      <nav class="library-directory" aria-label="Inside the learning library">
-        {learningGroups.map((group, index) => (
-          <a href={`#library-group-${index + 1}`}>{group.title}<span aria-hidden="true">↓</span></a>
-        ))}
-        <a href="#handbook-feature-heading">Buddhist Life &amp; Practice Handbook<span aria-hidden="true">↓</span></a>
-      </nav>
-    </div>
+  <header class="container library-entrance">
+    <span class="eyebrow">Learn</span>
+    <h1>Buddhist library</h1>
+    <nav class="library-directory" aria-label="Library shortcuts">
+      <a href="/learn/buddhism-101/what-is-buddhism/">First lesson · What is Buddhism?</a>
+      <a href="/learn/buddhist-handbook/">Handbook</a>
+      <a href="/learn/buddhist-dictionary/">Dictionary</a>
+      <a href="/learn/sutta-for-daily-life/">Sutta studies</a>
+      <a href="/search/">Search the library</a>
+    </nav>
   </header>
-
   <section class="section section--tight">
     <div class="container">
-      <span class="eyebrow">Choose your learning need</span>
-      <h2>Four Ways Into the Learning Library</h2>
+      <h2 class="visually-hidden">Subjects and reference works</h2>
       <div class="learning-grid">
         {learningGroups.map((group, index) => (
-          <section id={`library-group-${index + 1}`} class="surface learning-group">
+          <section id={`library-group-${index + 1}`} class="learning-group">
             <span class="eyebrow">{group.eyebrow}</span>
             <h3>{group.title}</h3>
             <p>{group.description}</p>
@@ -205,26 +198,18 @@ const jsonLd = [
 </Layout>
 
 <style>
-  .library-entrance { background: #243e37; color: #fffdf8; padding-block: clamp(2rem, 5vw, 4.5rem); }
-  .library-spread { display: grid; gap: 1.25rem 4rem; align-items: center; }
-  .library-spread h1 { color: inherit; max-width: 16ch; }
-  .library-spread .eyebrow, .library-spread .lede { color: #ede8d9; }
-  .library-spread .button { background: #fffdf8; color: #243e37; }
-  .library-directory { border-top: 1px solid #84988a; }
-  .library-directory a { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; color: inherit; font-family: var(--font-serif); font-size: 1.12rem; padding-block: .65rem; border-bottom: 1px solid #84988a; text-decoration: none; }
-  .library-directory a:hover, .library-directory a:focus-visible { text-decoration: underline; }
-  .library-directory span { color: #e4cb94; }
+  .library-entrance { padding-top: 2rem; }
+  .library-directory { display: flex; flex-wrap: wrap; gap: 0 1.5rem; border-block: 1px solid var(--color-line); }
+  .library-directory a { padding-block: .65rem; font-weight: 650; }
   .handbook-feature { margin-block: 2rem; }
-  @media (min-width: 780px) { .library-spread { grid-template-columns: 1.2fr 1fr; } }
-
   .learning-grid {
     display: grid;
-    gap: 1rem;
-    margin-top: 1.25rem;
+    gap: 1.5rem;
   }
 
   .learning-group {
-    padding: 1.25rem;
+    padding: 1rem 0;
+    border-top: 2px solid var(--color-green);
   }
 
   .learning-group h3 {
@@ -392,5 +377,8 @@ const jsonLd = [
     .deeper-grid {
       grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
     }
+  }
+  @media (min-width: 65rem) {
+    .learning-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   }
 </style>

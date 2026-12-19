@@ -1,4 +1,5 @@
 ---
+import SectionLinks from "../components/SectionLinks.astro";
 import Layout from "../layouts/Layout.astro";
 import { SITE } from "../data/site";
 import { PUBLISHER_SCHEMA, SOURCE_HIERARCHY } from "../data/editorialGovernance";
@@ -48,6 +49,11 @@ const jsonLd = {
       <span class="eyebrow">Editorial standards</span>
       <h1>Editorial Policy</h1>
       <p class="lede">How Echo Buddha creates, reviews, and corrects its educational content.</p>
+      <SectionLinks label="On this page" links={[
+        { label: "Accountability", href: "#accountability" },
+        { label: "Review process", href: "#reviews" },
+        { label: "Corrections", href: "#corrections" },
+      ]} />
     </div>
   </section>
 
@@ -74,7 +80,7 @@ const jsonLd = {
         presenting the website as a religious authority.
       </p>
 
-      <h2>Publisher Accountability and Byline</h2>
+      <h2 id="accountability">Publisher Accountability and Byline</h2>
       <p>
         Echo Buddha is accountable for publication and correction decisions through the public contact shown on this
         site. “Echo Buddha Editorial” is an organizational publication byline. It is not a named person, an expert
@@ -107,7 +113,7 @@ const jsonLd = {
         review when a page relies on them.
       </p>
 
-      <h2>Writing and Review</h2>
+      <h2 id="reviews">Writing and Review</h2>
       <p>
         Content is reviewed for clarity, internal consistency, respectful language, useful structure, and unsupported
         claims. Health-adjacent topics such as anxiety, sleep, stress, or emotional distress include appropriate
@@ -144,7 +150,7 @@ const jsonLd = {
         Read <a href="/how-echo-buddha-creates-content/">How Echo Buddha Creates Content</a> for the fuller process.
       </p>
 
-      <h2>Corrections Policy</h2>
+      <h2 id="corrections">Corrections Policy</h2>
       <p>
         Substantive errors are corrected when identified. Minor wording, accessibility, linking, or formatting issues
         may also be updated to improve clarity. Article pages display stored publication dates and material-update

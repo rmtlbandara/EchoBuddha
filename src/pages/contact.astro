@@ -1,4 +1,5 @@
 ---
+import SectionLinks from "../components/SectionLinks.astro";
 import Layout from "../layouts/Layout.astro";
 import { SITE } from "../data/site";
 import { PUBLISHER_CONTACT_SCHEMA } from "../data/editorialGovernance";
@@ -26,12 +27,17 @@ const jsonLd = {
         Contact Echo Buddha about published content, thoughtful suggestions, corrections, or problems using the
         website.
       </p>
+      <SectionLinks label="On this page" links={[
+        { label: "Email the publisher", href: "#publisher" },
+        { label: "Suggest a topic", href: "#suggestions" },
+        { label: "Report an error", href: "#correction" },
+      ]} />
     </div>
   </section>
   <section class="section section--tight">
     <div class="container prose">
       <article class="surface contact-panel">
-        <h2>Contact the publisher</h2>
+        <h2 id="publisher">Contact the publisher</h2>
         <p>
           Email for general and editorial questions, corrections, source or copyright concerns,
           accessibility, privacy, and help using the website.
@@ -44,12 +50,12 @@ const jsonLd = {
         </p>
       </article>
       <div>
-        <h2>Content Suggestions</h2>
+        <h2 id="suggestions">Content Suggestions</h2>
         <p>
           Echo Buddha welcomes topic ideas about meditation, compassion, mindful living, and beginner-friendly
           Buddhist education. Suggestions are most useful when they describe the reader question, not only a keyword.
         </p>
-        <h2>Reporting a Correction</h2>
+        <h2 id="correction">Reporting a Correction</h2>
         <p>
           A useful correction report includes the affected page URL, the relevant passage or section, an explanation
           of the concern, and a source or reference when applicable. Read
