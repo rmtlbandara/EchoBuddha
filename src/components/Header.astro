@@ -65,7 +65,17 @@ const navState = navItems.map((item) => {
   .brand-mark { width: 100%; height: auto; }
   .header-actions { gap: .35rem; flex-wrap: wrap; }
   .skip-link { position: absolute; background: white; padding: .65rem; transform: translateY(-150%); z-index: 70; }
-  .skip-link:focus { transform: none; }
+  /* A focused skip link needs its own space, even with wide fallback fonts. */
+  .skip-link:focus {
+    position: static;
+    display: block;
+    width: fit-content;
+    max-width: calc(100% - 2rem);
+    margin-inline: auto;
+    overflow-wrap: anywhere;
+    outline-offset: -3px;
+    transform: none;
+  }
   .main-nav { gap: .25rem; margin-left: auto; flex-wrap: wrap; }
   .main-nav a, .menu-toggle {
     display: flex; align-items: center; min-height: 44px; color: var(--color-forest);

@@ -76,6 +76,7 @@
     "scripts/audit-article-images.mjs": "db6e91d44e46b081052e6ec107f9f8347d89ddf695a139c0eeec9f87e81c88b6",
     "scripts/generate-article-image-variants.mjs": "1ad32d23f328158351272b773abff7ddfd06f371a27a9a5bd982d7e23a1a62db",
     "scripts/generate-brand-images.mjs": "b0ac5b5d803e07a0b871c0a943ad6af830da41b020d9aac5d5b73fd5cd695b43",
+    "scripts/validate-buddhist-questions-browser.mjs": "607218f402e752e59fae1959c932f5634106d525a6d149a76ebe14402a2d71d9",
     "scripts/validate-tools-browser.mjs": "2d38d41df2d9b900670b1c296c3bac5e549be0050ab4fc1875637d94d8f8ca17",
     "src/components/ArticleCard.astro": "89d5f77348565aad9e41df72c6daffe4a68c6abe87216d5834feec02ba0c2c62",
     "src/components/ArticleImage.astro": "6c627aac5d700d3622880573f14cc9a42c8ca75c01afe5d6feea94f936462040",

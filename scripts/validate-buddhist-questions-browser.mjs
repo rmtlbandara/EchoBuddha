@@ -116,10 +116,14 @@ try {
           runOnly: { type: "tag", values: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa", "best-practice"] }
         }));
         const pageFacts = await page.evaluate(() => {
+          const skip = document.querySelector(".skip-link").getBoundingClientRect();
+          const brand = document.querySelector(".site-header .brand").getBoundingClientRect();
           const ranks = [...document.querySelectorAll("h1,h2,h3,h4,h5,h6")].map((heading) => Number(heading.tagName.slice(1)));
           const focused = document.activeElement;
           const focusStyle = focused instanceof HTMLElement ? getComputedStyle(focused) : null;
           return {
+            skipClearOfHome: skip.bottom <= brand.top || skip.top >= brand.bottom ||
+              skip.right <= brand.left || skip.left >= brand.right,
             h1Count: document.querySelectorAll("h1").length,
             headingRanks: ranks,
             horizontalOverflow: document.documentElement.scrollWidth - window.innerWidth,
@@ -142,6 +146,7 @@ try {
           noHorizontalOverflow: pageFacts.horizontalOverflow <= 1,
           noReplacementCharacters: pageFacts.replacementCharacters === 0,
           keyboardFocusVisible: pageFacts.keyboardFocusVisible,
+          skipLinkReachable: pageFacts.keyboardFocusTarget === "a.skip-link" && pageFacts.skipClearOfHome,
           noHeadingSkips: headingSkips.length === 0,
           noCriticalOrSeriousAxeViolations: seriousViolations.length === 0,
           expectedHubCardCount: route !== hub || pageFacts.cardCount === 12,
