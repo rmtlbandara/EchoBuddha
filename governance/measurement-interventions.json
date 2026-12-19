@@ -3387,6 +3387,26 @@
         }
       ],
       "measurementImpact": "Website navigation and presentation change. Begin the next comparison after confirmed deployment and finalized data."
+    },
+    {
+      "id": "reading-edition-production-2026-12-19",
+      "status": "DEPLOYED",
+      "authorizedBy": "Echo Buddha owner, December 19 final redesign master execution directive",
+      "authorizedOn": "2026-12-19",
+      "baselineSha": "78781aa2016d8ff63e889249fe3571c4fb77bf57",
+      "baselineEvidence": "docs/deployments/receipts/2026-12-19-reading-edition.json",
+      "baselineEvidenceSha256": "f373bf85026cc166e64c76dec160908b98da5bc9dd4f687ccb16355e7bb1c128",
+      "approvedApplicationFiles": {},
+      "publicRouteRemovals": 0,
+      "indexStateChanges": 0,
+      "ownerChanges": 0,
+      "canonicalChanges": 0,
+      "affectedRoutes": [
+        "All public HTML including /, /articles/, /learn/ and practice, reference, trust and reading routes"
+      ],
+      "scope": "Record delivery of the reading edition and restart the observation period. The earlier December comparison includes publication and presentation changes and is descriptive only.",
+      "productionSha": "78781aa2016d8ff63e889249fe3571c4fb77bf57",
+      "productionDeployedAt": "2026-12-19T15:29:42.444321Z"
     }
   ]
 }

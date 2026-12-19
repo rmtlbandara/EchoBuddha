@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "sha": "78781aa2016d8ff63e889249fe3571c4fb77bf57",
+  "sourcePullRequest": 138,
+  "sourcePrHeadSha": "f02146c587dc551ad3dd7bcfd16ce8ad4c555af5",
+  "reviewedTree": "2f1ce4081c2d62c6a62692d5d63ba3ae85834bbc",
+  "sourcePrRunId": 50500430511,
+  "exactMainRunId": 50503435472,
+  "githubRunId": 50504945792,
+  "githubDeploymentId": 8689410717,
+  "githubSuccessStatusId": 25293403536,
+  "cloudflareDeploymentId": "489c7792-f139-4fa0-b652-f1cf4432cddd",
+  "cloudflareVersionId": "3121c9ec-4fc8-4e8f-8c3a-75a6843c928c",
+  "trafficPercent": 100,
+  "deployedAt": "2026-12-19T15:29:42.444321Z",
+  "publicParity": {
+    "release": {
+      "schemaVersion": 1,
+      "sha": "78781aa2016d8ff63e889249fe3571c4fb77bf57",
+      "ref": "refs/heads/main",
+      "builtAt": "2026-12-19T15:28:35.745Z"
+    },
+    "artifact": "6ff995666722154c6ecce6b128f750cb108a115e5a7c86d43cb3de5384c415ee",
+    "manifestFiles": 1012,
+    "configFiles": 2,
+    "checked": 1010,
+    "exact": 1009,
+    "html": 383,
+    "htmlExact": 383,
+    "edgeRobots": true,
+    "issues": []
+  },
+  "smoke": {
+    "passed": 15,
+    "failed": 0,
+    "independentRunId": 50505141061,
+    "independentPassed": 15,
+    "independentFailed": 0
+  },
+  "installedChrome": {
+    "version": "159.0.8154.110",
+    "journeys": 18,
+    "templateRepresentatives": 48,
+    "archiveImageChecks": 204,
+    "archiveWidths": [
+      390,
+      1440
+    ],
+    "pixelRatios": [
+      1,
+      2
+    ],
+    "archiveLayoutChecks": 21,
+    "consentScenarios": 9,
+    "keyboardSkipChecks": 10
+  },
+  "studyTasksByBrowser": {
+    "chrome": 14,
+    "firefox": 14,
+    "webkit": 14
+  },
+  "indexNow": {
+    "status": "SUBMITTED",
+    "httpStatus": 200,
+    "submitted": 9,
+    "manifestVerificationAttempts": 1,
+    "checkedAt": "2026-12-19T15:29:47.360Z",
+    "indexingGuaranteed": false,
+    "urls": [
+      {
+        "url": "https://echobuddha.com/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/articles/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/articles/appreciative-joy-when-comparison-hurts/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/daily-reflections/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/learn/sutta-for-daily-life/giving-with-care-an-5-148/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/meditation/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/start-here/",
+        "kind": "updated"
+      },
+      {
+        "url": "https://echobuddha.com/tools/",
+        "kind": "updated"
+      }
+    ]
+  },
+  "rollback": {
+    "sha": "32c48199b4d012663fc0ca84b5658a3b8e6b079b",
+    "cloudflareVersionId": "9ac09723-3f3a-43e1-a6a2-d08afd86c2f3"
+  },
+  "measurement": {
+    "timeZone": "America/Los_Angeles",
+    "excludedDeploymentDay": "2026-12-19",
+    "stablePostWindowStart": "2026-12-20",
+    "stablePostWindowEnd": "2027-01-16",
+    "earliestFinalReview": "2027-01-19",
+    "requiresFinalizedData": true
+  }
+}
