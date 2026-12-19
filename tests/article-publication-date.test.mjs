@@ -16,7 +16,7 @@ test("first-published Appreciative Joy date renders on main and category cards",
     const listingCards = cards(read(listing));
     const matches = listingCards.filter(card => card.includes(`href="${route}"`));
     assert.equal(matches.length, 1, listing);
-    assert.ok(listingCards[0].includes(`href="${listing === "/articles/" ? "/learn/sutta-for-daily-life/giving-with-care-an-5-148/" : route}"`), "Newest verified publication appears first: " + listing);
+    assert.ok(listingCards[0].includes(`href="${listing === "/articles/" ? "/learn/sutta-for-daily-life/upali-giving-before-the-four-truths-mn-56/" : route}"`), "Newest verified publication appears first: " + listing);
     assert.match(matches[0], new RegExp(`<time datetime="${published}"[^>]*>${readable}</time>`), listing);
   }
 });
@@ -35,7 +35,7 @@ test("visible article publication date, semantic time, schema and social metadat
 
 test("every listing card preserves the publication date exposed by its article", () => {
   const listingCards = cards(read("/articles/"));
-  assert.equal(listingCards.length, 50);
+  assert.equal(listingCards.length, 51);
   let previous = "9999-12-31";
   for (const card of listingCards) {
     const target = card.match(/href="(\/articles\/[^/]+\/|\/learn\/sutta-for-daily-life\/[^/]+\/)"/)?.[1];
@@ -57,7 +57,7 @@ test("every listing card preserves the publication date exposed by its article",
 
 test("the immediate source study carries its actual date through discovery", () => {
   const study = "/learn/sutta-for-daily-life/giving-with-care-an-5-148/";
-  const [card] = cards(read("/articles/"));
+  const card = cards(read("/articles/")).find(item => item.includes(`href="${study}"`));
   assert.ok(card.includes(`class="article-art" href="${study}"`), "Study thumbnail opens the canonical page");
   assert.ok(card.includes('src="/images/studies/sorting-donated-books.webp"'), "Giving study uses its editorial thumbnail");
   assert.ok(fs.existsSync("dist/images/studies/sorting-donated-books.webp"));
@@ -71,5 +71,5 @@ test("the immediate source study carries its actual date through discovery", () 
   const sitemap = fs.readFileSync("dist/sitemap.xml", "utf8");
   assert.ok(sitemap.includes(`<loc>https://echobuddha.com${study}</loc><lastmod>${date}</lastmod>`));
   const list = schemas(read("/articles/")).find(entry => entry["@type"] === "ItemList");
-  assert.equal(list.itemListElement[0].url, "https://echobuddha.com" + study);
+  assert.ok(list.itemListElement.some(item => item.url === "https://echobuddha.com" + study));
 });

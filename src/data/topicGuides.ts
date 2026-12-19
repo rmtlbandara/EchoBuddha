@@ -15,7 +15,7 @@ const guides: Record<string, TopicGuide> = {
   "/learn/four-noble-truths/": {
     heading: "Four Truths, Four Different Tasks",
     intro: "The Four Noble Truths describe dukkha, its origin in craving, its cessation, and the path to cessation. Each truth calls for a different response; simply believing the list is not the whole training.",
-    modifiedDate: "2026-12-01",
+    modifiedDate: "2026-12-19",
     table: {
       caption: "The truths and their tasks in SN 56.11, paraphrased",
       headers: ["Truth", "Pali term", "Task", "Everyday starting point"],

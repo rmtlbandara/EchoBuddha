@@ -725,6 +725,26 @@
       "owner": "Echo Buddha owner via the December 15 master publishing brief",
       "approvedAt": "2026-12-15",
       "status": "Approved"
+    },
+    {
+      "route": "/learn/sutta-for-daily-life/upali-giving-before-the-four-truths-mn-56/",
+      "topicCluster": "Four Noble Truths",
+      "pageRole": "Close reading of MN 56",
+      "primaryOwner": "/learn/sutta-for-daily-life/",
+      "userNeed": "Why does the Buddha speak to Upāli about giving before the truths?",
+      "intendedReader": "A reader moving from the six lessons to a discourse.",
+      "closestExistingPage": "/learn/four-noble-truths/",
+      "whyNotImproveExisting": "Lesson 1 introduces the four tasks. The debate, gradual talk and return to the gate merit a sustained reading outside its introduction.",
+      "uniqueValue": "Tracks intention, continued support for Jain ascetics and the distinction between preparation and insight.",
+      "sourceRequirements": "MN 56, Sujato and Ṭhānissaro. Identify interpretation and retell in original English.",
+      "safetyRequirements": "Respect religious difference and household means. Avoid promises of attainment.",
+      "indexIntent": "Index as the canonical MN 56 reading.",
+      "monetizationSuitability": "Hold for manual review.",
+      "nextStep": "Read the primary discourse or return to the four tasks.",
+      "independentValueWithoutSearchOrAds": "The reader can follow what changed in the householder’s conduct after the debate.",
+      "owner": "Echo Buddha owner via December 19 Phase 2 brief",
+      "approvedAt": "2026-12-19",
+      "status": "Approved"
     }
   ]
 }

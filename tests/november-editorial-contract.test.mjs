@@ -59,7 +59,7 @@ test('November candidate preserves every protected library body and its metadata
 test('November inventory adds only the accepted finite routes and preserves existing index/canonical state', () => {
   const generated = fs.readdirSync('dist', {recursive:true}).filter(f=>String(f).endsWith('.html')).map(f=>'/'+String(f).replace(/index\.html$/,''));
   const before = new Set(previous.map(r=>r.route));
-  assert.deepEqual(generated.filter(r=>!before.has(r)).sort(), [...edition.indexableRoutes,...edition.userPermalinks,...q10q12Routes,...handbookPartThree,'/learn/sutta-for-daily-life/giving-with-care-an-5-148/'].sort());
+  assert.deepEqual(generated.filter(r=>!before.has(r)).sort(), [...edition.indexableRoutes,...edition.userPermalinks,...q10q12Routes,...handbookPartThree,'/learn/sutta-for-daily-life/giving-with-care-an-5-148/', '/learn/sutta-for-daily-life/upali-giving-before-the-four-truths-mn-56/'].sort());
   for (const expected of previous) {
     const actual = html(expected.route);
     if(expected.route !== '/404.html') assert.equal(canonicalHref(actual), expected.canonical, expected.route);

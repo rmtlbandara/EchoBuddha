@@ -39,7 +39,7 @@ for (const name of (process.env.BROWSER_ENGINES || "chromium,firefox,webkit").sp
         if (updated) {
           assert.equal(await page.locator("table caption").count(), 1, route);
           assert.ok(await page.locator('th[scope="row"]').count() > 0, route);
-          const guideDate = ["/learn/four-noble-truths/", "/learn/eightfold-path/"].includes(route) ? "2026-12-01" : "2026-10-23";
+          const guideDate = route === "/learn/four-noble-truths/" ? "2026-12-19" : route === "/learn/eightfold-path/" ? "2026-12-01" : "2026-10-23";
           assert.equal(await page.locator(`time[datetime="${guideDate}"]`).count(), 1, `${route}: reference-table date`);
           if (route === "/learn/buddhism-101/five-precepts-buddhism/") {
             const updatedDate = page.locator('time[datetime="2026-12-15"]');
