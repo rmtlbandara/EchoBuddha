@@ -2828,6 +2828,94 @@
           "previousSha256": "258184e2da2c97684ab99a842818f1c1fa0af136e98148a128f3f9ff451f3d25"
         }
       ]
+    },
+    {
+      "id": "upali-gradual-teaching-2026-12-19",
+      "status": "AUTHORIZED_RELEASE_CANDIDATE",
+      "authorizedBy": "Echo Buddha owner via December 19 Phase 2 brief",
+      "authorizedOn": "2026-12-19",
+      "baselineSha": "dc868649da5d1c821b10766b298984485bf62bb6",
+      "baselineEvidence": "docs/audits/upali-2026-12-19/baseline.json",
+      "baselineEvidenceSha256": "0b22da06b8ebf49589f93d8105b6d6482b29c5b8c7e14b8503973074b549bc1f",
+      "publicRouteRemovals": 0,
+      "indexStateChanges": 0,
+      "ownerChanges": 0,
+      "canonicalChanges": 0,
+      "scope": "Add an MN 56 source reading and a contextual passage in Lesson 1.",
+      "affectedRoutes": [
+        "/learn/sutta-for-daily-life/upali-giving-before-the-four-truths-mn-56/",
+        "/learn/four-noble-truths/",
+        "/learn/sutta-for-daily-life/",
+        "/articles/",
+        "/learn/",
+        "/",
+        "/search/"
+      ],
+      "approvedApplicationFiles": {
+        "scripts/validate-topic-guides-browser.mjs": "c6b83e753c6d04e36e557f3d6aac52164222f4effab38228accc57e2ae3a7ba1",
+        "src/data/learn.ts": "291ad02270ff14319dc32f9e78dd3d8bcd8a329c025234a79ee592f97f4f3d23",
+        "src/data/monetization-route-registry.mjs": "35cb4b2576cee4f5b4fcbdf71f22e9755cc94a369b95c321c26819388664f487",
+        "src/data/topicGuides.ts": "9f1b1d2c6dffa2a721a891b52a9015a35611986f32511221f620f84f457b8bf0",
+        "src/pages/learn/four-noble-truths.astro": "25ce7a2528c5440a61e65b52ab6d6b4357f7e7806e70c842fa866fc18deab528",
+        "tests/article-publication-date.test.mjs": "33290ff401cebcb82828aec7796934e8594e09d75719dfa879ff93a06a2d1300",
+        "tests/buddhist-questions.test.mjs": "e8ed345672b2dc07df119a2b5a5ff065915051a48b4ad9464f3be3733f2a694d",
+        "tests/november-editorial-contract.test.mjs": "24c3a2574c032450562440100315be59984db2733b22c5ac37a8092d9da32e75",
+        "tests/phase10-monetization-firewall.test.mjs": "3effd76d722bb4d43d4cd22dfd455019a32f12914a305c1cf042c22bd476a1ae",
+        "tests/production-smoke-inventory.test.mjs": "8fbf57c48784efccf6c77d8549cffa961f9f502f4d6b8a368ef93be53456aa8a",
+        "tests/seo-contract.test.mjs": "74dc53aad3ea0dd07970e32346543fdc6e1e15addd93963c0c934288bbed363a"
+      },
+      "supersedesFiles": [
+        {
+          "file": "scripts/validate-topic-guides-browser.mjs",
+          "interventionId": "handbook-precepts-2026-12-15",
+          "previousSha256": "fd79bc9fa277cf17dbab1154041a553fb34a792a2b96502b7e744934a1aa9764"
+        },
+        {
+          "file": "src/data/learn.ts",
+          "interventionId": "handbook-precepts-2026-12-15",
+          "previousSha256": "19f2df898811764437d7c92f0168a94a126666155b42a0b61c93a08cb9070acc"
+        },
+        {
+          "file": "src/data/monetization-route-registry.mjs",
+          "interventionId": "handbook-precepts-2026-12-15",
+          "previousSha256": "5de5fa94aa16fb358cc18d4e77221155257373d958f6d8785e74d5a8eb30c02d"
+        },
+        {
+          "file": "src/data/topicGuides.ts",
+          "interventionId": "four-noble-truths-2026-12-01",
+          "previousSha256": "7fdd7f11e9cea6806e3c9ebd9dada8ccf485baf294a6cabee8b23d7f193a9644"
+        },
+        {
+          "file": "src/pages/learn/four-noble-truths.astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "6e53eee5841be0c4f23dfe89f58e251a3b70a79431e933fe93090cb5f47821ae"
+        },
+        {
+          "file": "tests/buddhist-questions.test.mjs",
+          "interventionId": "handbook-precepts-2026-12-15",
+          "previousSha256": "f2642dbaf0238472daf2d8a619090d63cfc65df5497c6358b6bab249102660b1"
+        },
+        {
+          "file": "tests/november-editorial-contract.test.mjs",
+          "interventionId": "handbook-precepts-2026-12-15",
+          "previousSha256": "2923ac862c8f07d6432195b011bb617b454f7430d94e9f8fe615eb13c8a366be"
+        },
+        {
+          "file": "tests/phase10-monetization-firewall.test.mjs",
+          "interventionId": "handbook-precepts-2026-12-15",
+          "previousSha256": "246479ad132b0544cc265cd87b229747ec9d398bade84e5ee3ebfa7d47007f74"
+        },
+        {
+          "file": "tests/production-smoke-inventory.test.mjs",
+          "interventionId": "handbook-precepts-2026-12-15",
+          "previousSha256": "1cb25164325c6f1e43c52bff6a0af7462b284b3f4d3bf85e28edae8d789395e8"
+        },
+        {
+          "file": "tests/seo-contract.test.mjs",
+          "interventionId": "handbook-precepts-2026-12-15",
+          "previousSha256": "5b42498d7e8da706ba1a50d4e80f16f2f55006608f2431999a0f590dec41dbbd"
+        }
+      ]
     }
   ]
 }

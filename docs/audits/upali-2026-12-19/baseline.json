@@ -1,0 +1,24 @@
+{
+  "observedOn": "2026-12-19",
+  "baselineSha": "dc868649da5d1c821b10766b298984485bf62bb6",
+  "observedProduction": {
+    "sha": "dc868649da5d1c821b10766b298984485bf62bb6",
+    "version": "fb342663-c36a-4602-8060-ac10ca28ff8e",
+    "run": 49500747012,
+    "sitemapUrls": 184
+  },
+  "historicalInterventions": [
+    {
+      "id": "four-noble-truths-2026-12-01",
+      "sha256": "c8ba63a9c8c4ac645be91ebec47d3f71f642dc8cc4055cb23f5d0eb099441581"
+    },
+    {
+      "id": "sitewide-phase-ii-2026-12-11",
+      "sha256": "b2e1e7238921612c5a944d0530a714b52d38d14e9cf35078b49706018e485c63"
+    },
+    {
+      "id": "handbook-precepts-2026-12-15",
+      "sha256": "35dc63383eefb347cdf6214f67bda0b672eef7be8c9326a061d257237fb90090"
+    }
+  ]
+}

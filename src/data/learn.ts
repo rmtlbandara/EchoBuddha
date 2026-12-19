@@ -65,6 +65,18 @@ const commonSourceNote = DEFAULT_LEARNING_SOURCE_NOTE;
 
 const sourceLinksByPage: Record<string, SourceLink[]> = {
   ...NOVEMBER_SOURCES,
+  "sutta-for-daily-life/upali-giving-before-the-four-truths-mn-56": [
+    {
+      label: "MN 56, With Upāli, translated by Bhikkhu Sujato",
+      href: "https://suttacentral.net/mn56/en/sujato",
+      note: "From the debate about intention to Upāli’s instructions at home."
+    },
+    {
+      label: "MN 56, The Teaching to Upāli, translated by Ṭhānissaro Bhikkhu",
+      href: "https://www.dhammatalks.org/suttas/MN/MN56.html",
+      note: "A second translation of the gradual talk and the teaching that follows."
+    }
+  ],
   "sutta-for-daily-life/giving-with-care-an-5-148": [
   {
     "label": "AN 5.148, Sappurisadāna Sutta, translated by Ṭhānissaro Bhikkhu",
@@ -2994,6 +3006,60 @@ export const dhammapadaPages: LearningPage[] = [
 ];
 
 export const suttaPages: LearningPage[] = [
+  {
+    "section": "sutta-for-daily-life",
+    "slug": "upali-giving-before-the-four-truths-mn-56",
+    "title": "Why did the Buddha teach Upāli about giving before the Four Noble Truths?",
+    "seoTitle": "Upāli and the Buddha’s gradual teaching in MN 56",
+    "description": "Read MN 56 from a debate in a mango grove to an offer of food at the gate. Follow the Buddha’s gradual teaching from giving to the Four Noble Truths.",
+    "eyebrow": "Sutta for Daily Life",
+    "intro": "When Upāli asks to become a follower of the Buddha, the Buddha reminds him who already eats at his house. Jain ascetics have long depended on him. If they come for food, the Buddha asks him to consider giving it to them as before. Only after this exchange does he teach Upāli about generosity.",
+    "presentation": "manuscript",
+    "publishedDate": "2026-12-19",
+    "sections": [
+      {
+        "heading": "A question Upāli can answer from experience",
+        "paragraphs": [
+          "Upāli comes to the mango grove near Nāḷandā hoping to win an argument. Does the harm depend most on what people do with their bodies, what they say, or what goes on in their minds? Upāli argues for bodily action. The Buddha asks him to consider someone who accidentally kills small creatures while walking. Upāli agrees that it makes a difference whether the walker meant to kill them. In making that distinction, he has already admitted that intention matters.",
+          "When Upāli declares himself a follower, the Buddha urges him to think the decision through. His advice about feeding the Jain ascetics comes when Upāli declares his commitment again. Upāli had expected to hear that gifts should go only to his new teacher and that teacher’s followers. What he hears instead gives him another reason to trust the Buddha. <a href=\"https://suttacentral.net/mn56/en/sujato\">Read the exchange in Bhikkhu Sujato’s translation of MN 56.</a>"
+        ]
+      },
+      {
+        "heading": "From a good use of possessions to letting go",
+        "paragraphs": [
+          "Giving is the first subject of the gradual talk. For this particular listener, it is familiar ground. Upāli knows what a meal means to someone at his door. A change of allegiance now gives him reason to examine his own purpose in offering it. Would he still give if the person who ate the meal followed another teacher? This is one way to read the Buddha’s choice of a starting point. The discourse tells us the order of the talk but gives no separate explanation for choosing it.",
+          "The Buddha goes on to ethical conduct and heaven. Heaven here belongs to the Buddhist account of rebirth. A good life can bear fruit beyond death. Then the direction of the talk changes. Even the prospect of pleasure leaves a question open. What does it cost to keep pursuing it? The Buddha describes the drawbacks of sensual pleasures and the benefit of renunciation, the willingness to let such pleasures go.",
+          "Upāli began with something he could hand to another person. Now he is listening to a teaching about what he himself can release. The text says that the Buddha recognizes a change in his listener. Upāli’s mind is receptive, glad and free of the hindrances that would get in the way of listening. It is at this point that the Buddha teaches suffering, its origin, its cessation and the path to its cessation. <a href=\"https://www.dhammatalks.org/suttas/MN/MN56.html\">Compare the two stages in Ṭhānissaro Bhikkhu’s translation.</a>"
+        ]
+      },
+      {
+        "heading": "What happens at the gate",
+        "paragraphs": [
+          "The discourse compares Upāli to clean cloth taking dye. Upāli sees for himself that whatever arises is subject to cessation. The cloth image directs attention to what the listener is ready to understand. The story describes what happened to Upāli, without giving anyone a measure of how much to donate or how quickly insight should come.",
+          "Back home, Upāli gives his gatekeeper an instruction with two parts. The Jain ascetics are to wait outside. If they need food, it can be brought to them there. Access to the house has changed, and the offer of a meal survives the disagreement. When a Jain visitor actually comes, he declines the food. It matters that he has the choice. On a second reading, follow the meal from the Buddha’s advice to the gatekeeper’s offer. What has Upāli taken home from the grove that he can put into practice that day?"
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "The Four Noble Truths and their four tasks",
+        "href": "/learn/four-noble-truths/#foundations"
+      },
+      {
+        "label": "Giving with care in AN 5.148",
+        "href": "/learn/sutta-for-daily-life/giving-with-care-an-5-148/"
+      },
+      {
+        "label": "Giving, listening and practice in AN 8.25",
+        "href": "/learn/buddhist-handbook/practicing-for-yourself-and-others/"
+      },
+      {
+        "label": "Kamma, responsibility and results",
+        "href": "/learn/buddhist-handbook/kamma-responsibility-and-results/"
+      }
+    ],
+    "sourceNote": "Echo Buddha Editorial retells the encounter from MN 56. The questions about Upāli’s purpose in giving are our reading of the sequence. The cloth and the gatekeeper both come from the discourse."
+  },
   {
   "section": "sutta-for-daily-life",
   "slug": "giving-with-care-an-5-148",

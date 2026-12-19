@@ -75,7 +75,7 @@ test("new guide dates and semantic tables match visible, non-fabricated editoria
     assert.match(html, /scope="row"/, route);
     // Source corrections and practice consolidation have actual later revision dates.
     const revisedDates = {
-      "learn/four-noble-truths": "2026-12-01",
+      "learn/four-noble-truths": "2026-12-19",
       "learn/eightfold-path": "2026-12-01",
       "learn/buddhism-101/five-precepts-buddhism": "2026-12-15",
       "learn/buddhism-101/three-marks-of-existence": "2026-11-11",
