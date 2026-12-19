@@ -2160,6 +2160,8 @@ export type Article = {
   readTime: string;
   thumbnail: string;
   imageAlt: string;
+  leadImage?: { path: string; alt: string };
+  diagram?: { path: string; alt: string; caption: string };
   featured?: boolean;
   tags: string[];
   relatedSlugs?: string[];

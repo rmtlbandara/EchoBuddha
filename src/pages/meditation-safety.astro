@@ -1,4 +1,5 @@
 ---
+import SectionLinks from "../components/SectionLinks.astro";
 import Layout from "../layouts/Layout.astro";
 import { SITE } from "../data/site";
 import { PUBLISHER_SCHEMA } from "../data/editorialGovernance";
@@ -27,6 +28,11 @@ const jsonLd = {
         Echo Buddha meditation content is educational and reflective. It should support gentle practice without
         promising cure, treatment, guaranteed calm, guaranteed sleep, or any medical outcome.
       </p>
+      <SectionLinks label="On this page" links={[
+        { label: "Stop or adapt a practice", href: "#grounding" },
+        { label: "Feeling overwhelmed", href: "#overwhelm" },
+        { label: "When to seek support", href: "#support" },
+      ]} />
     </div>
   </section>
 
@@ -42,7 +48,7 @@ const jsonLd = {
         educational guidance. They should not be used to delay or replace qualified support.
       </p>
 
-      <h2>Stop, Ground, or Adapt</h2>
+      <h2 id="grounding">Stop, Ground, or Adapt</h2>
       <p>
         If breath focus, stillness, silence, loving-kindness, body awareness, or a difficult emotion feels
         overwhelming, stop or adapt the practice. Open your eyes, feel the feet or hands, notice the room, change to a
@@ -53,7 +59,7 @@ const jsonLd = {
         honesty, patience, and care for the actual body and mind present today.
       </p>
 
-      <h2>Trauma Sensitivity and Overwhelm</h2>
+      <h2 id="overwhelm">Trauma Sensitivity and Overwhelm</h2>
       <p>
         Some practices can stir fear, numbness, grief, intrusive memories, shame, or emotional flooding. If that
         happens, forcing the practice is not required. Choose grounding, connection, movement, or qualified support
@@ -64,7 +70,7 @@ const jsonLd = {
         boundaries, or pressure someone into reconciliation.
       </p>
 
-      <h2>When to Seek Support</h2>
+      <h2 id="support">When to Seek Support</h2>
       <p>
         Seek qualified professional support for serious, persistent, unsafe, or worsening distress. If there is
         immediate danger, use local emergency or crisis resources rather than relying on a website practice.

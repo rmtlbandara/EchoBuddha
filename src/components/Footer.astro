@@ -1,6 +1,6 @@
 ---
 const year = new Date().getFullYear();
-import { FOOTER_SOCIAL_PROFILES as socialLinks, PUBLISHER_LOGO } from "../data/brand";
+import { FOOTER_SOCIAL_PROFILES as socialLinks, SIGNATURE } from "../data/brand";
 
 // Platform logo paths from Simple Icons (CC0): https://github.com/simple-icons/simple-icons
 const socialIconPaths = {
@@ -15,10 +15,9 @@ const socialIconPaths = {
   <div class="container footer-grid">
     <div>
       <a class="footer-brand" href="/" aria-label="Echo Buddha home">
-        <img class="footer-brand-mark" src={PUBLISHER_LOGO.path} alt="" width={PUBLISHER_LOGO.width} height={PUBLISHER_LOGO.height} loading="lazy" aria-hidden="true" />
-        <span>Echo Buddha</span>
+        <img class="footer-brand-mark" src={SIGNATURE.path} alt="" width={SIGNATURE.width} height={SIGNATURE.height} loading="lazy" aria-hidden="true" />
       </a>
-      <p>Original Buddhist-inspired wisdom, meditation guidance, and educational reflections for steady daily practice.</p>
+      <p>Independent writing on Buddhist teachings and everyday practice.</p>
       <nav class="footer-social" aria-labelledby="footer-social-heading">
         <h2 id="footer-social-heading">Follow Echo Buddha</h2>
         <div class="footer-social-links">
@@ -73,7 +72,7 @@ const socialIconPaths = {
 
 <style>
   .site-footer {
-    background: #f7f0e5;
+    background: var(--color-green-soft);
     border-top: 1px solid var(--color-line);
     color: var(--color-muted);
     margin-top: clamp(2rem, 4vw, 3rem);
@@ -84,6 +83,8 @@ const socialIconPaths = {
     align-items: start;
     display: grid;
     gap: 1.5rem;
+    grid-template-columns: minmax(0, 1fr);
+    overflow-wrap: anywhere;
   }
 
   .footer-brand {
@@ -94,17 +95,12 @@ const socialIconPaths = {
     font-size: 1.25rem;
     font-weight: 700;
     gap: 0.6rem;
+    max-width: 100%;
     margin-bottom: 0.35rem;
     text-decoration: none;
   }
 
-  .footer-brand-mark {
-    display: block;
-    flex: none;
-    height: 3.5rem;
-    object-fit: contain;
-    width: 3.5rem;
-  }
+  .footer-brand-mark { width: 11rem; height: auto; }
 
   .site-footer p {
     font-size: 0.95rem;
@@ -120,7 +116,7 @@ const socialIconPaths = {
   .footer-social-links {
     align-items: center;
     display: flex;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     gap: 0.5rem;
   }
 
@@ -147,11 +143,12 @@ const socialIconPaths = {
   .footer-links {
     display: grid;
     gap: 1.25rem;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
   }
 
   .site-footer nav {
     align-content: start;
+    grid-template-columns: minmax(0, 1fr);
     display: grid;
     gap: 0.38rem;
   }
@@ -179,6 +176,7 @@ const socialIconPaths = {
     min-height: 1.75rem;
     padding: 0;
     text-align: left;
+    overflow-wrap: anywhere;
     text-decoration: none;
   }
 
@@ -197,24 +195,5 @@ const socialIconPaths = {
     .footer-grid {
       grid-template-columns: minmax(12rem, 0.65fr) minmax(0, 1.35fr);
     }
-
-    .footer-links {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-  }
-
-  @media (max-width: 420px) {
-    .footer-links {
-      grid-template-columns: 1fr;
-    }
-  }
-  @media (max-width: 40rem) {
-    .site-footer .footer-grid, .site-footer nav {
-      grid-template-columns: minmax(0, 1fr);
-      overflow-wrap: anywhere;
-    }
-
-    .site-footer .footer-brand { max-width: 100%; }
-    .footer-social-links { flex-wrap: wrap; }
   }
 </style>

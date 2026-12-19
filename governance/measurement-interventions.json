@@ -2916,6 +2916,477 @@
           "previousSha256": "5b42498d7e8da706ba1a50d4e80f16f2f55006608f2431999a0f590dec41dbbd"
         }
       ]
+    },
+    {
+      "id": "reading-edition-2026-12-19",
+      "status": "AUTHORIZED_RELEASE_CANDIDATE",
+      "authorizedBy": "Echo Buddha owner, December 19 final redesign master execution directive",
+      "authorizedOn": "2026-12-19",
+      "baselineSha": "32c48199b4d012663fc0ca84b5658a3b8e6b079b",
+      "baselineProductionSha": "32c48199b4d012663fc0ca84b5658a3b8e6b079b",
+      "baselineEvidence": "docs/audits/reading-edition-2026-12-19/PRE_RELEASE_BASELINE.json",
+      "baselineEvidenceSha256": "f9fe185dc13fd4850b30afde0c4251ca0db9bf4565167077a4c846accdab914c",
+      "publicRouteRemovals": 0,
+      "indexStateChanges": 0,
+      "ownerChanges": 0,
+      "canonicalChanges": 0,
+      "scope": "Reading edition, identity, publication illustrations, archive, search privacy, navigation, consent interface, reading system, regression tests and semver patch.",
+      "affectedRoutes": [
+        "All public HTML including /, /articles/, /learn/ and practice, reference, trust and reading routes"
+      ],
+      "approvedApplicationFiles": {
+        "package-lock.json": "44cb023e8ee83b59d9860834495f638732a6cbfd5db82cb58c73483aacb17fdf",
+        "public/apple-touch-icon.png": "7c8d700f2a5c3aab2a5a6a6b6c02d51ce50e4209ac44ea47b61cc3c4c5c8e03e",
+        "public/favicon-16x16.png": "2acc3e59a8c2b39478315d72fbe9ec5e8f9125e29ae543d977ee010f77d6c9cc",
+        "public/favicon-32x32.png": "6f1d793fdae85b0305ddb85a2937e2b023cde1702ba6e59f45978f4cf0935492",
+        "public/favicon-48x48.png": "791112233dca0fd52f78ae721b72dc377d247f022411383d861d5939a4553530",
+        "public/favicon-96x96.png": "5cda13e7ee85c41675a80bd664583a330c54668f48873d7447f0b31add2ff078",
+        "public/favicon.ico": "e78850fb04fb889a8f0e6690741a121e86a0b55fb97fee9afa59fad8165ab854",
+        "public/icon-192x192.png": "e65a324b559488d2f212daf0ed7512182ada2fafe4d95460d0718fff4c493505",
+        "public/icon-512x512.png": "239ecdbb70d379616dd99b0b41dbd723f8e4cec6ba382ec0f49a84ad79a62803",
+        "public/images/articles/beginning-a-daily-mindfulness-practice-240.avif": "629573b88525d679c45921e1ac2f58b34ef65500012c5cb6282d83d3cf4a8472",
+        "public/images/articles/beginning-a-daily-mindfulness-practice-240.webp": "f7aa87969753ee8c49eeb814ba43b7eb0a8a8e5300c6b5dc9a9ec435381d4729",
+        "public/images/articles/buddhism-for-beginners-simple-guide-240.avif": "a41c89ce1eeb45bfbeec5a70e528d014c892ca0caf5e798891fb2289a58ada53",
+        "public/images/articles/buddhism-for-beginners-simple-guide-240.webp": "9bf54e52d2b05484cfe340845e788453ed5ff539997da81c3262655aa2f22c66",
+        "public/images/articles/buddhist-approach-to-anger-240.avif": "2b621145e00e26156dedf2297bff2c33096b5b2801396646be76e18e3ae42d50",
+        "public/images/articles/buddhist-approach-to-anger-240.webp": "5517fa0820d16398324131951486d0995acb648f628078e7c570effe93c72651",
+        "public/images/articles/buddhist-gratitude-practice-240.avif": "553dae29d9b59f7b461a967fde0e5f77bd990ba23b16a13f5310747e5c5abe5a",
+        "public/images/articles/buddhist-gratitude-practice-240.webp": "57d1fcc7eee8d41b0327ae4f595b0a9bd5389062599d31fd4d6629b44b29ced8",
+        "public/images/articles/buddhist-teachings-on-forgiveness-240.avif": "fbaaf411810b3fd2df540af9b05570f3d911f541f8d044be0b7936e55f958425",
+        "public/images/articles/buddhist-teachings-on-forgiveness-240.webp": "6f9529a35ef0cfed9722dab21135808aaec99d6984c4896d3828738b8bef6012",
+        "public/images/articles/buddhist-teachings-on-impermanence-240.avif": "c24abf1aa454d5cd3a7a891e93a2ae0be9a3513a879a4b37dbdc29fb318a0227",
+        "public/images/articles/buddhist-teachings-on-impermanence-240.webp": "c67a8829c74a816a5bd754d3374d5e492a01579eef419a6b3fba4b8714cce8fe",
+        "public/images/articles/buddhist-wisdom-for-overthinking-240.avif": "54901e8b27f5da9c5d2da9539eaf8ca6b502642f00710ee3590bb47198403f8c",
+        "public/images/articles/buddhist-wisdom-for-overthinking-240.webp": "b9803950c2844476a024264bc7793d7e791c240dac3172d3996a50e14ad7638d",
+        "public/images/articles/compassion-as-a-daily-discipline-240.avif": "4c7350e53c65152a0af3963065ddd585774f403df6536a45d14b39e689ded737",
+        "public/images/articles/compassion-as-a-daily-discipline-240.webp": "46d0df2dd6c6521ba7d87eadafbf30aceeb285ab5488bc3515781915cc81647c",
+        "public/images/articles/compassion-in-buddhism-beginner-guide-240.avif": "7b89823bebe55a27abaf8a427685dca1fdb737444c2dd3a5d65aff2376a9ea4d",
+        "public/images/articles/compassion-in-buddhism-beginner-guide-240.webp": "2957fb436639d60ff5e27bf422aa1afc35deb9dc6d3b46286cfb843566fc39db",
+        "public/images/articles/compassion-with-boundaries-240.avif": "de3becd16bb1d6f175ae853d56cd774dc7f3a305c28693bd49eda8bdcb65e191",
+        "public/images/articles/compassion-with-boundaries-240.webp": "a2d2043731e2737d1ba4310a09a57914d314262a41d407f890d04da2c1e21d6b",
+        "public/images/articles/creating-a-peaceful-corner-at-home-240.avif": "d8efa154a518f11e6a13c0fd9496e219a6df9ba016db7b4d2eacad7f71b45717",
+        "public/images/articles/creating-a-peaceful-corner-at-home-240.webp": "95a3dc02ca125296583f448137b00524d6b7e1b3ad5d3db8184433522c24282a",
+        "public/images/articles/dhamma-vs-dharma-240.avif": "c5a4d124621074440c3ba296f62b1beeef71b916b11e346d54aeebcca7ce983a",
+        "public/images/articles/dhamma-vs-dharma-240.webp": "c7348d3f2c311055af188f073a53257fd42aaf3e766df8ecfcd77963b23665c5",
+        "public/images/articles/dhammapada-reflection-trained-mind-240.avif": "6710250ecada9697890064619169d81559895d28f0eef599c7e2771d0334501a",
+        "public/images/articles/dhammapada-reflection-trained-mind-240.webp": "8967ed57e44e4fed38a74cac72e001b1583cbad37ddf81731b914215c25859f6",
+        "public/images/articles/dhammapada-reflection-what-we-think-240.avif": "8010b2e10440334276907b55f1fac60f8d40c29399b73086aa5ba7440c91e9c5",
+        "public/images/articles/dhammapada-reflection-what-we-think-240.webp": "a67af189a589204844096470b9d5653bfa9cf55deb695fbb40b7ac5a9af0ea36",
+        "public/images/articles/dhammapada-verse-1-meaning-240.avif": "e495282810e81cdb05b2c56f6ae72af94ff6dca294897758e4a10c72fc1ccef7",
+        "public/images/articles/dhammapada-verse-1-meaning-240.webp": "e8a9cf11b25d2899c5343b759f3e07f860023e822346a00a57532412a067831b",
+        "public/images/articles/eightfold-path-explained-240.avif": "7443675586163334faafe6fb870917ce10b56cfd1dd5d3123797d54203b5465e",
+        "public/images/articles/eightfold-path-explained-240.webp": "9d6c54b4340258e4e672ca977439af3c0d06175a91cc68cfcbe547fdc2119ca2",
+        "public/images/articles/eightfold-path-explained-daily-life-240.avif": "786aece39f6880ff2e5d4bb9bd60ce7991b77228bd4f7e5ee14618f523cfd25e",
+        "public/images/articles/eightfold-path-explained-daily-life-240.webp": "694c0e129f829c5c40a9ae01790f93683567ddfc9c944dc47acb5a5a67ddf3ab",
+        "public/images/articles/equanimity-in-buddhism-240.avif": "63687c1abc889e266158ef49b8c9a10a008474c34247adf84f31df42b0ce8b66",
+        "public/images/articles/equanimity-in-buddhism-240.webp": "f542e33011589dea260ec9481ce3b4c70e0a5913850f9dcc3954c6a0fe95ec86",
+        "public/images/articles/first-week-buddhist-practice-240.avif": "4e5197f3a724dac6d468f23f15b4afd291f1d86aac0862a1f3f149a0967fc377",
+        "public/images/articles/first-week-buddhist-practice-240.webp": "e1eca55cad658ec82d254914387bbb2d5b5131309345d9e6ff0f68f82bb298d2",
+        "public/images/articles/five-precepts-in-daily-life-240.avif": "534202259817dcf8c3bc476fd42528aa397016aa580a897018b41e541b5c9cbf",
+        "public/images/articles/five-precepts-in-daily-life-240.webp": "7380ac1f689145691b1324c2c62bd0a77890a7f2cf2ae2a6c96f7142c074426d",
+        "public/images/articles/four-noble-truths-explained-240.avif": "0e648d62c4bd132c8f639903e4d7d477161082b08e3951d0975e2a5a3ec77f3e",
+        "public/images/articles/four-noble-truths-explained-240.webp": "d392c370789f6a402661c7789ace7d2985f7ef7dc3d6aef69a19c9145e669c49",
+        "public/images/articles/four-noble-truths-explained-simply-240.avif": "998fa660fb97b2cba75296368a3fd07de251e33cdd56babf95fe4bae22f128cf",
+        "public/images/articles/four-noble-truths-explained-simply-240.webp": "15fb8de421c69b2d59752e1e184a15de6950d547b6a2ac1990e613a0e398c9dd",
+        "public/images/articles/how-to-let-go-of-attachment-in-buddhism-240.avif": "ed05c7edafa92488c853fecd8efb9743e1db3b0c0634aac7501ee7bb6bf129e6",
+        "public/images/articles/how-to-let-go-of-attachment-in-buddhism-240.webp": "61cf4a76f1999b59be266439eb8193a536d397724c1543aafe6ed385ed670cde",
+        "public/images/articles/how-to-meditate-for-anxiety-240.avif": "23a4789538eabf84c0d9fcd7d460b19b94d8b795f32fbfffa5ad70625fd38736",
+        "public/images/articles/how-to-meditate-for-anxiety-240.webp": "fb55c1026e82d5c316b6f785a19b6dd5423bf7d8e0109cee95b976f2f17b0fde",
+        "public/images/articles/how-to-meditate-for-beginners-240.avif": "835c46a7ec22dd55badb5f4bd8510113f8f5523a15372743e223532616dc1f5a",
+        "public/images/articles/how-to-meditate-for-beginners-240.webp": "2c5bfb8fc0713945cd39b668cbec8375973b8e4d5f0151056a2ab5b566038b95",
+        "public/images/articles/how-to-practice-non-attachment-240.avif": "f1068488438426bd6bb7f55e26fe80b7ab334f3b0d128401bb2a8dcf7d4cc4b1",
+        "public/images/articles/how-to-practice-non-attachment-240.webp": "7906571d0f695b792c9e2631e4e327dfc328f1d68fc6735663cb4b0e4e4752ce",
+        "public/images/articles/impermanence-in-buddhism-240.avif": "7368d3fbed8ea050fd4790b51c96cc1f52e309733f648d88bfb97aefa4ab9f62",
+        "public/images/articles/impermanence-in-buddhism-240.webp": "91c8a4efdca34dd074b3bbf484576931f2bd109719124e760f95702a651d92b6",
+        "public/images/articles/impermanence-in-buddhism-letting-go-240.avif": "f2e861b8f994cd74385d6412e2cc2809aa0881d93007761a7eac9520d1b0d4c8",
+        "public/images/articles/impermanence-in-buddhism-letting-go-240.webp": "f1e5d9dc7f5e1ae70380e8dd7df8c625c632fc041c4736c656cdcbbe2892c149",
+        "public/images/articles/loving-kindness-meditation-beginners-240.avif": "7184394f1f62cd88c073e9d8dc89d7f1ad92c51e423dbfacb599036ff0b56fd5",
+        "public/images/articles/loving-kindness-meditation-beginners-240.webp": "05f724d164624fd1385a66531894c6783ac65e63c872a9987f3e7aaedd2befdb",
+        "public/images/articles/loving-kindness-meditation-guide-240.avif": "23a2589b093c2306d97fc04dbb4348a117c42f8813b1e9be881475bcc0e03b25",
+        "public/images/articles/loving-kindness-meditation-guide-240.webp": "294eb2b49b148035afb07c91e780db070050dbb9ee7cd7ac096ad857d09d9225",
+        "public/images/articles/metta-meditation-script-240.avif": "573d7b32305ea5a96398a86cb5df0542fe70733020e097722715db1e82f0c7dc",
+        "public/images/articles/metta-meditation-script-240.webp": "3817f6bd3a13433829c7bc45db3d8854ef6a8beaa99ee154d347f5bbbeb4a07f",
+        "public/images/articles/mindful-email-and-texting-240.avif": "88ed190a45e384d45d5bf9f2ac153bf4df46092ed22879ef1a77a009872400a8",
+        "public/images/articles/mindful-email-and-texting-240.webp": "cf70fc568d053bd13883f9a0988382f54de394ecebe5733d2164c31fe8f359c4",
+        "public/images/articles/mindful-listening-in-everyday-life-240.avif": "c8362e31903c011200b62e0dd278a27dd2e297bde4886d2f508c6c3a79875e65",
+        "public/images/articles/mindful-listening-in-everyday-life-240.webp": "7a7e4fbba6020147f44835ca076b4fd55f6994b9ead28b6e3ab235731a40a33a",
+        "public/images/articles/mindfulness-for-better-sleep-240.avif": "a168bbfe938768e4fe6e229e80af55dc693853a7d8b7e2f73c8bc2fe963ce6f8",
+        "public/images/articles/mindfulness-for-better-sleep-240.webp": "3d48aac710c5dbe4baedf95fc4ab2a0a5d2a8335dd491c9ef4dfa42c56b7bc1a",
+        "public/images/articles/mindfulness-morning-routine-240.avif": "dc63dfeabe6a3aa271ac31cbf28758c71fd7aae63f741acfba76f3c391eb6f39",
+        "public/images/articles/mindfulness-morning-routine-240.webp": "964f42ed9e5901a8f6f4d7494d44c59f4892b1d4145743e97b184bbb24b23c2e",
+        "public/images/articles/mindfulness-of-breathing-guide-240.avif": "d10f60c6c36f45801d09a5d98537f76095a0a11bb8f8374e735f5c17f699fa61",
+        "public/images/articles/mindfulness-of-breathing-guide-240.webp": "304bf29f9f3370d8f60199e1a0ae5c9cd2f4ce0ff6c0e371d45bceb894f6fc29",
+        "public/images/articles/mindfulness-vs-meditation-240.avif": "a4dac331fe2958c20e8ec1881f05b3cda2a98bec99db76931747668fd8c649d3",
+        "public/images/articles/mindfulness-vs-meditation-240.webp": "d51a476643cc67a8d918b3264295730c9195e3e89fa6b906400d7ac5a7e48dec",
+        "public/images/articles/noble-eightfold-path-practical-guide-240.avif": "9543cc850f74e2a37533ef95cb3b5a4eca34bc29b8ffd0ffb4c2b811d70efa5c",
+        "public/images/articles/noble-eightfold-path-practical-guide-240.webp": "a11fae8d3c6ab18a1f9a9c5d56e6c442d806097851884d21770fab9c77547547",
+        "public/images/articles/right-livelihood-modern-life-240.avif": "37ddeaab4d7e310fd7751968a7d6df94f99f1cfe26fe09f6bc13cce77745a3a9",
+        "public/images/articles/right-livelihood-modern-life-240.webp": "7edae9877ce74fa9ffbd146704cbd1877bcda522cec9b3a9c55106b8bcc7dee9",
+        "public/images/articles/right-speech-buddhism-240.avif": "270fab765c682c7fdd398cd8dd25f7660e50e7872afcb6fc83493884a2ec1e5c",
+        "public/images/articles/right-speech-buddhism-240.webp": "232db5777a4d48c65d7370129abe0ad6bbe57b8d1701b9b8d28e098e7085a8c8",
+        "public/images/articles/right-speech-examples-240.avif": "a27073ecb1b103da8dadcf710de404ddf6a356018bd328698bd532d93c01bfe0",
+        "public/images/articles/right-speech-examples-240.webp": "48fc593064fd7bbfaf42d6fe65347bd2b00cd9879f26a0caef78f864d8345f45",
+        "public/images/articles/three-poisons-buddhism-explained-240.avif": "fc63f0d0202558fe027aa75ef9bd9a4768c7ada4ad84b2b72a67440a4995a634",
+        "public/images/articles/three-poisons-buddhism-explained-240.webp": "936eb0e793f596ffe73ad5f38bf170cd50d2c97c358412790d122650b85a821a",
+        "public/images/articles/three-ways-to-practice-patience-240.avif": "55352fc17159343bd4aeea0484493b6b2d8f9dbe5e8416dd9457f16a54ccc71c",
+        "public/images/articles/three-ways-to-practice-patience-240.webp": "666234c452a7a61b8256c998d7076a4617b3d96b30c0de740af5e7702e5bb82e",
+        "public/images/articles/two-letters-1x1.webp": "fe644f4d972f8c7ec50a9c9321e4f94886b4d737d51fc35950c4fc32ac70c876",
+        "public/images/articles/two-letters-240.avif": "17647eb81aa6d835fcc9cd6e1bfae9451ba37ef7709d52a4ae774b9ac1fa655e",
+        "public/images/articles/two-letters-240.webp": "6aa31ce68d4ad82a5f60d67751c36df18d7195d303433507fcd5bca2ade627dc",
+        "public/images/articles/two-letters-480.avif": "1323058d5f05f0f11a690fb423e863d415eadfff03d46dad0e35b7dad8048b86",
+        "public/images/articles/two-letters-480.webp": "0b55f4ae31de6c052fc4b80d6581e9b7377e01df65d8648bb421db3fa616fea8",
+        "public/images/articles/two-letters-4x3.webp": "783b3061e1ede5a38351e4a0c6b52e0d42f4240ad3f23d7362c0e23964900639",
+        "public/images/articles/two-letters-800.avif": "495dd0c09a07943a33bde9f94152fa2e96fb8138596deeeef7cd1936e3300ee1",
+        "public/images/articles/two-letters-800.webp": "ce61034d1c1b2614b8c399a754448e12eb22d2b869fbe2f631837c4b08a57933",
+        "public/images/articles/two-letters.avif": "f73bfe3ea733c33b1885221fac8421057f0f9f3614910b7e03fbbe7244299326",
+        "public/images/articles/two-letters.webp": "4cc719f15aa7108fece583cf096cc8f92f37afa55efa3c3d8f4d39fdb500aa12",
+        "public/images/articles/visiting-a-buddhist-temple-respectfully-240.avif": "b24c062d772a9e4c32df20966486f754113166ab4cc5ea108b4ef3dd8033150e",
+        "public/images/articles/visiting-a-buddhist-temple-respectfully-240.webp": "7e679ed06cb76cdca2a7cf491dacd367a22e64f048526c804b1387cbde822666",
+        "public/images/articles/walking-meditation-step-by-step-240.avif": "a9944cf584602c18d3dc4d047b29022563d5e05285ec680556a51be17ff33adb",
+        "public/images/articles/walking-meditation-step-by-step-240.webp": "a35066db0c1e59af8919a2363152bddb27f2bae23df2737bfb8fb877513c5a11",
+        "public/images/articles/what-is-buddhism-beginner-guide-240.avif": "a46dfba93c4722794f31f80ee592c5ce393609a679e0fa8768b2d81d39d2800a",
+        "public/images/articles/what-is-buddhism-beginner-guide-240.webp": "5cfdfdd2e6f3c5cc13d85845930e9640416169a6f86e5180dcf9ba34581aca25",
+        "public/images/articles/what-is-karma-in-buddhism-240.avif": "b7f6f78513dd6756fd5f2d272b9fa3a38180cb37c0f3fd3488b206431251e61e",
+        "public/images/articles/what-is-karma-in-buddhism-240.webp": "f79e6af4e8275d8f6268623adf35ddaaa7334def4a4888d952ab2263610d34f5",
+        "public/images/articles/what-is-sangha-buddhist-community-240.avif": "ddf54b483cc2c4fb8910950d11a7dddec4b021b8e65846ebb804ab544960013e",
+        "public/images/articles/what-is-sangha-buddhist-community-240.webp": "0b673d239ae3973a8a56f2dc15e9a1668c26535fe1ce5a4efe1fcab0ed65ddfc",
+        "public/images/buddha-brand-icon.png": "3a4e91e39a84f187622595a8149df6bd1dfce2ebce41f001b5327155becc78d6",
+        "public/images/echo-buddha.svg": "524d96e1904cf052e10ce545e624e77cc329098da3e69901221db3ca8064cf14",
+        "public/images/leaf.svg": "d1bbb99127e02893c4064a81ffb0f8368ad7d256e864b47b81dbb019f9c67da2",
+        "public/images/publisher-logo.png": "8f935c8e3812f4eba78c11a0e21a7bdd936e14b44db5a145d3144c98d389a20e",
+        "public/images/publisher-logo.svg": "ab9db46ed23e106554d95e2a2123fd2c551c2de2c26cb5ace33500f5cded005a",
+        "public/images/studies/sorting-donated-books-320.avif": "d3db5b1744d578b22d63da318d6e539680e6ca99eb3e0a710cd03f73b948ccd9",
+        "public/images/studies/sorting-donated-books-320.webp": "f0b413734bef56911ccb85a3dd9be4c443695277f1d5dfce2d95889a815119c9",
+        "public/images/studies/sorting-donated-books.avif": "db0d75eb64279476bfb791c4df6664945aa879b4e8bc8c0306f9f130ac3b9156",
+        "public/images/studies/threshold-320.avif": "4d7530cc8df3ac1f652dd8b333f7ec70f26cec3033d219c05a29808d58a21532",
+        "public/images/studies/threshold-320.webp": "8d461d148b1d2bd63de3b71277e23bc3a95563c04aed6ecfddc48102d287f849",
+        "public/images/studies/threshold-640.avif": "0bd0229a0748191b28c0b76af4db1948f16bc8a17a9335e8e3bd12b98063a625",
+        "public/images/studies/threshold-640.webp": "c348b463ee7e6b80ebf0d2c03de4b0e86184b62ed31e68452c330ca640600b94",
+        "public/images/studies/threshold.avif": "b5b0a0b2cbf9c288040104c63fcc0118d267d21cb39432020eb52275f760bc4c",
+        "public/images/studies/threshold.webp": "96e49e3341e8886195c1ed2281b48d1c052dfe911d241ebd15718414245b5963",
+        "public/og-default.png": "5c14d34f4856e2d48c961a9bad330eba7b4331b3e40804143556ec6734ed0916",
+        "public/og-default.svg": "c2acb2af91c3944340ec5b0f92b961598a33a9f7d286e996cdaeecbd0b489762",
+        "public/og-handbook.png": "64d94090c935e927dcfccedba6ddff0553a2aed378896a325904cbfce2ce9ed0",
+        "public/og-learn.png": "23b01e02e88c917d184b889c9695c2362b58728e2bf18a5fb253d0d59f318f2f",
+        "public/og-meditation.png": "2016c9cb00aa35ee2c683a1abbe22b51594151317d44bd6266da358cb202b7ea",
+        "public/og-quotes.png": "46e3f7b6b72a7db3632977099e4242b0d3604178fd2c9fa0ea3ed237f08713fb",
+        "public/search.js": "714cbea566d2c670a477d59beb42186a5d89d2804d0e3b25f26cb5e0286b93cf",
+        "public/site.webmanifest": "0d97e4fde6290d06065e8d32a9d47ce5219f403280b23d5ca1855864a35504a0",
+        "scripts/audit-article-images.mjs": "ec845842a06af7c33a09bb12fce84f405fe563e004349cbeecc764916845ad9e",
+        "scripts/generate-article-image-variants.mjs": "c95526499f2cce9346ea346776f862a6f7de1b090cf8e1b9cc3ae99fe7e26e4e",
+        "scripts/generate-brand-images.mjs": "9933c4dc8cd643917b635fa6bd3231c0fbe4cdb186916f3b26c2802797253f66",
+        "scripts/validate-buddhist-questions-browser.mjs": "47862cc062377ba437ecac370b0197667b1a01435beeca8d0f5645513c9e9099",
+        "scripts/validate-tools-browser.mjs": "68093c55e3e72f505daa75eb799014286994b8678e4f39dc8ea32996feea1271",
+        "src/components/ArticleCard.astro": "5d1cc240b313cd9f356264fdfd9bae2c23307247febcab2f58f36cf1bbb7f143",
+        "src/components/ArticleImage.astro": "fd4277a9974311770f2b3b7a1ac6e14284d374d4bd57de88aa436c4aea99c283",
+        "src/components/ArticleShare.astro": "9e619241c427b847dd8cfc8283beba70a3e025613af5c8ad5005f77b2ff5ea6d",
+        "src/components/Breadcrumbs.astro": "ba571c379ec434d4771e1394d1c19f376409c1ff5d29c4330586a30b157b632b",
+        "src/components/ConsentManager.astro": "733cab04a26bf3531227f1bd60d2679f80f04b1d52718b6e2a0d32f9a013f133",
+        "src/components/Footer.astro": "b580ca0a9f7ef02f7e8024230f66084af5dd280122d31bb55afc51e805ad9282",
+        "src/components/Header.astro": "144eb4fabbbc4bd307d7c29533ec8431412ae62ba2618449b0e673112bdaa13b",
+        "src/components/SearchOverlay.astro": "4503654115b06eaa607a1ac4dc79e50018a01a7e684984f5caaa0b74929721b0",
+        "src/components/StudyImage.astro": "479cab41729eb91bcdd51ac8dbcc0f9e294a324bdb7039f1efa0b62c403b3901",
+        "src/data/brand.ts": "21f0ec1169380375166881b3cd3126ef2c700a7632733ecb6f4b04d724f7f57b",
+        "src/data/learn.ts": "1e3dc74274e446df943213652800b74653806b6245a6f2cbe08b56075edb223b",
+        "src/data/novemberEdition.ts": "df89d1107f1034a378991140f44520918d2a5d13fe9157800a992d27c205d28e",
+        "src/data/publishedReading.ts": "770cc240280ecd8a29dd8b415ec10c2ccf8c835e3eda11fff847bbe942b67dc9",
+        "src/data/site.ts": "440e4bdbdd7e5f94c873f64913abc95f233e9afcbf4e537d1221ccda0313858d",
+        "src/layouts/Layout.astro": "90f118d0b6ce16e4fcb3a4d0231e75c2824f5eaa7e2b2ccaa7c81d474e66e62f",
+        "src/pages/404.astro": "49896ae834a3222f7937375f71368e399c9b61ff0e2d4dcec63c59a171b9087b",
+        "src/pages/about.astro": "8afa1ebf6012bf4510d3b7ecad4047aae323e46c18ea747c441d0efac0cab6c4",
+        "src/pages/articles/[slug].astro": "e661a93403e1b32a6c2d6162cfd9589243b6c7d6c0798c74e45df47c43bc25ee",
+        "src/pages/articles/category/[category].astro": "2612e4df76e28d0411ffef7f5630bfc3a1c93132ac5f492f7b9c38cb69bf3847",
+        "src/pages/articles/index.astro": "3a80fb1761c805355a1961ad3b84b3fadcaea91095484e547e890de9d0e77e97",
+        "src/pages/buddhist-sources-and-citations.astro": "88ba34155ddf8134d354b3404c07f6a43163473db11c25babf75bd2dad6c6c89",
+        "src/pages/contact.astro": "9e0109dbfca2e1185d4e1adc526b725adeff20bc6a4a9fd690299fe12b02ca7c",
+        "src/pages/corrections.astro": "af84b1c060544d1ee20002ca2fc3092d026912dbb63548ff70c11e64f48cbfa6",
+        "src/pages/daily-reflections/index.astro": "1c51d6c0c86a1699e5dcfd491d5a4762d749a66f9850ed70121c87d8bb6bf181",
+        "src/pages/editorial-policy.astro": "4e2ca5886908f0af426783eb2c33e45443bdc7d5a2935e6b1d41e0719ae965d1",
+        "src/pages/index.astro": "cd01ba6efb2957d3c23e488af65cbe887e563f817cb242079901ecf798040cc5",
+        "src/pages/learn/[section]/[slug].astro": "4bfd766a6271360df07a89859685f7365ed3be5c2687535ba64e50f54d88910e",
+        "src/pages/learn/buddhist-handbook/[slug].astro": "6c18aefda011a9d9a2b4acde0bcfb26d4c41c5a441aa34078d1b38a3b75dc974",
+        "src/pages/learn/buddhist-handbook/index.astro": "a6d43a031af6791331fbb4e7bea2ba76947dcd2da36b5f705567756e8528556d",
+        "src/pages/learn/index.astro": "f51fa6ad502b81967178301c2a317c139ef9bf3aab8c6f2136b9c44baa3f7b5b",
+        "src/pages/learn/questions-about-buddhism/[slug].astro": "3b2e129ec881fb1f0b57b3e9827ca2293cb3be83374d10406ca16c2d5fe71bf3",
+        "src/pages/meditation-safety.astro": "33998f7cbcc877bb3c86df1ffed24315f3ce02dab43dd8b9e9e28df8813802bb",
+        "src/pages/meditation/index.astro": "e4e8b6164475d66717282400e2aebc2964a65ac43ad285ee09740c117975eb9a",
+        "src/pages/quotes.astro": "64a11bd9dbba5c094a242a58abc2fef325f40cfbf20261330925c8eb157c5793",
+        "src/pages/search.astro": "dc26817b06dffed97952b615db9f6b3290ceb382a65ec3aa991fecda5231bfcf",
+        "src/pages/start-here.astro": "a42fbda28d14f63ced038598f9ed6547910427bc44a1d3562c34e1b0482a7eec",
+        "src/pages/tools.astro": "72d39fb11534d0730d4059c03579d63916a6db8198a91c40742472c7ec57d49e",
+        "src/styles/global.css": "fe945a02e627a28f694f9d7f9f75939bbc679d827d97ba4c861d166602ec3575",
+        "src/utils/articleImages.ts": "78565b2803496486d5bfaaba74aebe94bf06f8ab4b1a4044b7756485cdd3c3a1",
+        "src/utils/publicationArt.ts": "a431280ddf4e2c31c5b6c424f32630007df975395868e82f10fcb16d49b08776",
+        "src/utils/readingCollection.ts": "77d86f2cdc35f360ad48774712a7b31eb65f4c6204b9e961bdd7253e8a973100",
+        "tests/buddhist-questions.test.mjs": "67f4398af22d97ac8e77d034ebb0f8995eaeed3b6bbf3a05f1ef64143a346090",
+        "tests/handbook.test.mjs": "de24bb38e9119ff7ac1ff477b8700f22f19d73c063951cf3d4fd38f842b6d2b7",
+        "tests/homepage.test.mjs": "a389ea1164c8318bda8761526df7704adca8541b1f27957327c44c32471a5663",
+        "tests/november-editorial-contract.test.mjs": "1c081039717f7ca9c4fa54cb5d16bb4a19efbe390a4e40ad95ce2f73547315c7",
+        "tests/reading-edition.test.mjs": "3f8fd29113e7fd9d535fcba2faf05f44e191ff2aa04166a9e448d0bcd5d2a985"
+      },
+      "supersedesFiles": [
+        {
+          "file": "package-lock.json",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "247960d6c7b79a3017a49ee91e52797a8a0a4c5fe94519e8a088192a920b587b"
+        },
+        {
+          "file": "public/apple-touch-icon.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "491dd9621e57171f547425bb5c5c8c403995f017569247700f4e3ec29547b1d9"
+        },
+        {
+          "file": "public/favicon-16x16.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "68127daaa073ac51765d3d3ec885e827543c6fd1a9b6af24b3c419cc543cb9bd"
+        },
+        {
+          "file": "public/favicon-32x32.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "f7cb12aa88161f51078f73961ae3870483d3b4393ea234af5f5c4aa1bc0e80eb"
+        },
+        {
+          "file": "public/favicon-48x48.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "01adde449c85fa1fc984e6bd143005c25c6e981794ac8602df4d7c180cf13a8e"
+        },
+        {
+          "file": "public/favicon.ico",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "3191925f3aed10d7ae5c0ac62af62b146b2c8d736b32cbc3ecad3722d88d6315"
+        },
+        {
+          "file": "public/icon-192x192.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "af19a9b6fea0a0f1fc1bcada095e7daf59c8b2e2e21b353aa66d2eddfec1ab26"
+        },
+        {
+          "file": "public/icon-512x512.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "0138e1ad25916b28e8932273a364fd723c3c05ef85be1563991111c56eba36f7"
+        },
+        {
+          "file": "public/images/publisher-logo.png",
+          "interventionId": "production-transformation-2026-10-23",
+          "previousSha256": "0138e1ad25916b28e8932273a364fd723c3c05ef85be1563991111c56eba36f7"
+        },
+        {
+          "file": "public/images/publisher-logo.svg",
+          "interventionId": "production-transformation-2026-10-23",
+          "previousSha256": "13f24544103874c58018a1b014e388f3d3e0503eb7f59d64cc35d18b459891cd"
+        },
+        {
+          "file": "public/og-default.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "a1a39b66c0e487977fad30112caf5a52a0182f1ce02229000375d3b58d5019e5"
+        },
+        {
+          "file": "public/og-default.svg",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "2431179fcf0009f8354b161852d0898f9483eedb7d406ef6c39142f9ab6c8da7"
+        },
+        {
+          "file": "public/og-handbook.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "c452a12abe8074437ac4f742fcf6af8490c2793ccf14defffbdfc126e0a9a36e"
+        },
+        {
+          "file": "public/og-learn.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "d025db1574d8ffa426a4cb7dc7f89df671fec331520cd4c7dba3ce46c989fc7f"
+        },
+        {
+          "file": "public/og-meditation.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "9553765e24d5f020a7e8c944166d0b042f45998f4409e32c9408812d7eab06ed"
+        },
+        {
+          "file": "public/og-quotes.png",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "0b5dc51a0ae3fecce01923be931b125c849cdc5bc511c9102c3189070a073f73"
+        },
+        {
+          "file": "public/search.js",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "6a639333f7735a6093f93308740c459c75f50acc44f047329b106db28562c350"
+        },
+        {
+          "file": "public/site.webmanifest",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "97aa1daaf760a08a43873ca137457da9450379da9ef15a408d8bd59207df60f7"
+        },
+        {
+          "file": "src/components/ArticleCard.astro",
+          "interventionId": "archive-cards-footer-2026-12-11",
+          "previousSha256": "89d5f77348565aad9e41df72c6daffe4a68c6abe87216d5834feec02ba0c2c62"
+        },
+        {
+          "file": "src/components/ConsentManager.astro",
+          "interventionId": "adsense-final-readiness-2026-11-11",
+          "previousSha256": "99f880d8f1211ab679e974e871b4bc4d67f4699cebc560dc737987e61a95ceba"
+        },
+        {
+          "file": "src/components/Footer.astro",
+          "interventionId": "archive-cards-footer-2026-12-11",
+          "previousSha256": "b406dd371b3abee1a9a73615b2cc0b48d71e25d444b924e300ac58a9ca34d35d"
+        },
+        {
+          "file": "src/components/Header.astro",
+          "interventionId": "reader-experience-2026-12-11",
+          "previousSha256": "84d164ac296292d07f1d30f2b988ef6cfbaea27078eac48acbeb34c0cf66e753"
+        },
+        {
+          "file": "src/components/SearchOverlay.astro",
+          "interventionId": "reader-experience-2026-12-11",
+          "previousSha256": "4a3b2e3fbcaeb29f9c8d43960c3beba1ec93b131ac043b985a8086a000cc5c8c"
+        },
+        {
+          "file": "src/data/brand.ts",
+          "interventionId": "archive-cards-footer-2026-12-11",
+          "previousSha256": "0640e27924d252ac5e2c099c7461d20b57a372b3089e2bc57fb30ac5fdb75a52"
+        },
+        {
+          "file": "src/data/learn.ts",
+          "interventionId": "upali-gradual-teaching-2026-12-19",
+          "previousSha256": "291ad02270ff14319dc32f9e78dd3d8bcd8a329c025234a79ee592f97f4f3d23"
+        },
+        {
+          "file": "src/data/novemberEdition.ts",
+          "interventionId": "production-quality-publication-date-2026-11-14",
+          "previousSha256": "9a8ca59e3e80912b054ab4d099252f953451741dc774ea14bce0e757001122f1"
+        },
+        {
+          "file": "src/data/publishedReading.ts",
+          "interventionId": "reader-experience-2026-12-11",
+          "previousSha256": "4f3e849b9c3ccd04e6cb999bcf66fd07f3a8c0fb8b1ebfc41f6a175a87cca406"
+        },
+        {
+          "file": "src/data/site.ts",
+          "interventionId": "reader-value-2026-12-10",
+          "previousSha256": "3a90afb3ad5733ea2230b79fa8599ffa75fa88227f5f785f9f8bcc8126cc0223"
+        },
+        {
+          "file": "src/layouts/Layout.astro",
+          "interventionId": "website-logo-2026-11-03",
+          "previousSha256": "df2b13332b14128b5836a1c91898c3e1e0733a9a6c8a7071c02e4b5aea3a1680"
+        },
+        {
+          "file": "src/pages/about.astro",
+          "interventionId": "adsense-final-readiness-2026-11-11",
+          "previousSha256": "a3adb3ce998e4ce46b81e2cf943997f294ef1773fc2e1100cce7d18ab996c598"
+        },
+        {
+          "file": "src/pages/articles/[slug].astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "27e7203e093ddba3744046693ed22099a9a6542080cb3696c812744918d1cce2"
+        },
+        {
+          "file": "src/pages/articles/category/[category].astro",
+          "interventionId": "adsense-final-content-recovery-2026-10-30",
+          "previousSha256": "024b2d9d0f00c31c62cbd503ad4932e099de2e4c54e2dc9d0829588bb18ecf05"
+        },
+        {
+          "file": "src/pages/articles/index.astro",
+          "interventionId": "archive-cards-footer-2026-12-11",
+          "previousSha256": "f0d333ad1c281873160bcff26bbe155b937876d476681603d4897b9f07a4e66a"
+        },
+        {
+          "file": "src/pages/contact.astro",
+          "interventionId": "adsense-final-readiness-2026-11-11",
+          "previousSha256": "840d791f9f176ffd6578d1487066c4ec06f02b5e2bcb5b7bbebc1499ca164e86"
+        },
+        {
+          "file": "src/pages/corrections.astro",
+          "interventionId": "adsense-final-readiness-2026-11-11",
+          "previousSha256": "901b889b9b3181d259fa3a5520565898323dc3a58dc6def42b7bbdce18e086fb"
+        },
+        {
+          "file": "src/pages/daily-reflections/index.astro",
+          "interventionId": "november-manuscript-refined-candidate-2026-11-14",
+          "previousSha256": "4a277b717560c9b05e64b675705a4b43904f38e5a2ebd8f027dd9e5caacfad3c"
+        },
+        {
+          "file": "src/pages/editorial-policy.astro",
+          "interventionId": "adsense-final-readiness-2026-11-11",
+          "previousSha256": "36dc341ea3983cf3a95fdafc011ab530d16247fb168a5f90cf6bc19f32b2799c"
+        },
+        {
+          "file": "src/pages/index.astro",
+          "interventionId": "reader-experience-2026-12-11",
+          "previousSha256": "0c46807ebd2e18e0757f7026f253975374e36b698284c55ae2d43ce7e176619d"
+        },
+        {
+          "file": "src/pages/learn/[section]/[slug].astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "a48578fc027b6234dff0ce5b280baa24ad480f3f44fe369c9d03fb1bcd116753"
+        },
+        {
+          "file": "src/pages/learn/buddhist-handbook/[slug].astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "50e8b61f7dc6f40c4c7c5d96a147e9e1a01b69a5c52297c2a9a0e0e44de2e8b0"
+        },
+        {
+          "file": "src/pages/learn/buddhist-handbook/index.astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "75aa06495b48aadf474e4d090508d0b848d13f0f947cfabeb73eba078361a181"
+        },
+        {
+          "file": "src/pages/learn/index.astro",
+          "interventionId": "handbook-precepts-2026-12-15",
+          "previousSha256": "abe4fe77cd3544b7f497d7f4df416e8e7942e2f65ad801c062f071eedf929a18"
+        },
+        {
+          "file": "src/pages/learn/questions-about-buddhism/[slug].astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "46aaf2ea2b58da05fc7747693db7933e52d62e2e608c752b5bf8e28e26dbff8a"
+        },
+        {
+          "file": "src/pages/meditation/index.astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "d671bebf6e13f1d40d11a8da1bcad2f7cb28d192e1146dc32c61d328c7a65f39"
+        },
+        {
+          "file": "src/pages/quotes.astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "592a3c37b763cb7da80153196062ad59b09ffddd2a03e574ef12a68c2857c08a"
+        },
+        {
+          "file": "src/pages/search.astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "7fb0db44e7153ee33bb604dc7e22993d617536bd4447337bafd589abb6fe6b8d"
+        },
+        {
+          "file": "src/pages/start-here.astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "f31df09e640d1d7f496a8a3e1830729ade1375db19602fe5dd95210ed2f986ed"
+        },
+        {
+          "file": "src/pages/tools.astro",
+          "interventionId": "sitewide-phase-ii-2026-12-11",
+          "previousSha256": "86d2cdc83f03399c5a80e8718415e3105a606da8b9835b360a504ae5edc9055c"
+        },
+        {
+          "file": "src/styles/global.css",
+          "interventionId": "reader-experience-2026-12-11",
+          "previousSha256": "b5b0c2e6a87ab440ce7079184cb8eae66f59285e1ba4107b7f924fddb48f4129"
+        },
+        {
+          "file": "tests/buddhist-questions.test.mjs",
+          "interventionId": "upali-gradual-teaching-2026-12-19",
+          "previousSha256": "e8ed345672b2dc07df119a2b5a5ff065915051a48b4ad9464f3be3733f2a694d"
+        },
+        {
+          "file": "tests/handbook.test.mjs",
+          "interventionId": "handbook-precepts-2026-12-15",
+          "previousSha256": "0eaa1687fca44af748d1859011d15671400c7be6f6c07c2e840ddc9c173c0bdf"
+        },
+        {
+          "file": "tests/november-editorial-contract.test.mjs",
+          "interventionId": "upali-gradual-teaching-2026-12-19",
+          "previousSha256": "24c3a2574c032450562440100315be59984db2733b22c5ac37a8092d9da32e75"
+        }
+      ],
+      "measurementImpact": "Website navigation and presentation change. Begin the next comparison after confirmed deployment and finalized data."
     }
   ]
 }

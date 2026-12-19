@@ -20,7 +20,7 @@ export type LearningPage = {
   seoTitle?: string;
   publishedDate?: string;
   modifiedDate?: string;
-  cardImage?: { path: string; width: number; height: number; alt: string };
+  cardImage?: { path: string; width: number; height: number; alt: string; credit?: string };
   description: string;
   eyebrow: string;
   intro: string;
@@ -3009,6 +3009,10 @@ export const suttaPages: LearningPage[] = [
   {
     "section": "sutta-for-daily-life",
     "slug": "upali-giving-before-the-four-truths-mn-56",
+    cardImage: {
+      path: "/images/studies/threshold.webp", width: 1200, height: 675,
+      alt: "An illustrated bowl of fruit beside an open gate under a mango tree."
+    },
     "title": "Why did the Buddha teach Upāli about giving before the Four Noble Truths?",
     "seoTitle": "Upāli and the Buddha’s gradual teaching in MN 56",
     "description": "Read MN 56 from a debate in a mango grove to an offer of food at the gate. Follow the Buddha’s gradual teaching from giving to the Four Noble Truths.",
@@ -3067,7 +3071,8 @@ export const suttaPages: LearningPage[] = [
     "path": "/images/studies/sorting-donated-books.webp",
     "width": 800,
     "height": 450,
-    "alt": "A volunteer sorting donated books into baskets beside an open cardboard box."
+    "alt": "A volunteer sorting donated books into baskets beside an open cardboard box.",
+    "credit": "Photograph by Sgt. Carson Gramley, U.S. Marine Corps, 2016. Public domain."
   },
   "title": "Before you give, ask what the gift will ask of its recipient",
   "seoTitle": "Giving with care in Buddhism: what a gift asks of its recipient",

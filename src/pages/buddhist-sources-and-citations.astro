@@ -1,4 +1,5 @@
 ---
+import SectionLinks from "../components/SectionLinks.astro";
 import Layout from "../layouts/Layout.astro";
 import { SITE } from "../data/site";
 import { PUBLISHER_SCHEMA, SOURCE_HIERARCHY } from "../data/editorialGovernance";
@@ -27,6 +28,11 @@ const jsonLd = {
         Echo Buddha uses source context to help readers understand where a teaching comes from, while keeping original
         explanation, paraphrase, scripture, and commentary clearly separated.
       </p>
+      <SectionLinks label="On this page" links={[
+        { label: "Types of sources", href: "#sources" },
+        { label: "Reading an explanation", href: "#interpretation" },
+        { label: "Translations", href: "#translations" },
+      ]} />
     </div>
   </section>
 
@@ -39,7 +45,7 @@ const jsonLd = {
         resources, recognized institutions, teachers, or practice communities.
       </p>
 
-      <h2>Source Hierarchy</h2>
+      <h2 id="sources">Source Hierarchy</h2>
       <ol>
         {SOURCE_HIERARCHY.map((source) => (
           <li><strong>{source.label}:</strong> {source.use}</li>
@@ -56,7 +62,7 @@ const jsonLd = {
         checking context, comparing translation choices, and continuing study.
       </p>
 
-      <h2>Scripture, Commentary, Paraphrase, and Explanation</h2>
+      <h2 id="interpretation">Scripture, Commentary, Paraphrase, and Explanation</h2>
       <p>
         A scripture passage is a traditional text or translation. Commentary explains or interprets a teaching.
         Paraphrase restates an idea in new language. Echo Buddha explanation is original educational writing inspired
@@ -68,7 +74,7 @@ const jsonLd = {
         clearly labeled.
       </p>
 
-      <h2>Translations and Copyright Care</h2>
+      <h2 id="translations">Translations and Copyright Care</h2>
       <p>
         Buddhist translations differ across traditions, translators, and editions. Echo Buddha avoids long copied
         passages from modern translations unless rights and attribution are clear. When a public-domain or freely

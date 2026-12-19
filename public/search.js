@@ -108,7 +108,7 @@
 
     if (!input || !results) return;
 
-    function render(query, updateUrl = false) {
+    function render(query) {
       const trimmed = query.trim();
       const request = ++revision;
       setVisible(failure, false);
@@ -121,7 +121,7 @@
           setVisible(noResults, false);
           if (count) count.textContent = "";
           results.setAttribute("aria-busy", "false");
-          if (updateUrl && mode === "page") history.replaceState(null, "", "/search/");
+
           return;
         }
 
@@ -147,28 +147,24 @@
           ? `${matches.length} result${matches.length === 1 ? "" : "s"} for “${trimmed}”`
           : `No results for “${trimmed}”`;
         results.setAttribute("aria-busy", "false");
-        if (updateUrl && mode === "page") history.replaceState(null, "", `/search/?q=${encodeURIComponent(trimmed)}`);
+
       }, 140);
     }
 
-    input.addEventListener("input", () => render(input.value, mode === "page"));
+    input.addEventListener("input", () => render(input.value));
 
     form?.addEventListener("submit", (event) => {
       event.preventDefault();
       const query = input.value.trim();
       if (query) window.EchoBuddhaPrivacy?.trackSearchUsed?.(mode);
-      if (mode === "overlay" && query) {
-        window.location.href = `/search/?q=${encodeURIComponent(query)}`;
-      } else {
-        render(query, true);
-      }
+      render(query);
     });
 
     clearButtons.forEach((clear) => {
       clear.addEventListener("click", () => {
         input.value = "";
         input.focus();
-        render("", true);
+        render("");
       });
     });
 
@@ -176,16 +172,17 @@
       button.addEventListener("click", () => {
         input.value = button.dataset.popularSearch || button.textContent.trim();
         input.focus();
-        render(input.value, mode === "page");
+        render(input.value);
       });
     });
 
     const initialQuery = new URLSearchParams(window.location.search).get("q");
     if (mode === "page" && initialQuery) {
       input.value = initialQuery;
-      render(initialQuery, false);
+      history.replaceState(null, "", "/search/");
+      render(initialQuery);
     } else {
-      render(input.value, false);
+      render(input.value);
     }
   }
 
@@ -195,7 +192,10 @@
     const backdrop = root.querySelector("[data-search-backdrop]");
     const closeButtons = root.querySelectorAll("[data-search-close]");
     const input = root.querySelector("[data-search-input]");
-    let previousFocus;
+    const outside = [];
+    for (let node = root; node !== document.body; node = node.parentElement) {
+      outside.push(...[...node.parentElement.children].filter(el => el !== node && !el.inert));
+    }
 
     if (!button || !panel) return;
 
@@ -205,13 +205,13 @@
     }
 
     function open() {
-      previousFocus = document.activeElement;
+      for (const el of outside) el.inert = true;
       root.dataset.open = "true";
       button.setAttribute("aria-expanded", "true");
       panel.removeAttribute("hidden");
       backdrop?.removeAttribute("hidden");
       document.body.classList.add("search-modal-open");
-      window.setTimeout(() => input?.focus(), 0);
+      input?.focus();
     }
 
     function close() {
@@ -220,12 +220,8 @@
       panel.setAttribute("hidden", "");
       backdrop?.setAttribute("hidden", "");
       document.body.classList.remove("search-modal-open");
-      // Safari does not necessarily focus a button when it is clicked.
-      // Restore to the trigger when opening left focus on the document body.
-      const focusTarget = previousFocus?.isConnected && previousFocus !== document.body
-        ? previousFocus
-        : button;
-      focusTarget.focus();
+      for (const el of outside) el.inert = false;
+      button.focus();
     }
 
     const fallback = root.querySelector("[data-search-fallback]");
@@ -267,22 +263,58 @@
     const groups = [...root.querySelectorAll("[data-filter-group]")];
     const letters = root.querySelector("[data-filter-letters]");
 
+    const kind = root.querySelector("[data-kind]");
+    const topic = root.querySelector("[data-topic]");
+    const count = root.querySelector("[data-result-count]");
     function filter() {
       const query = searchableText(input.value).trim();
       let visibleCount = 0;
       for (const item of items) {
         const haystack = searchableText(item.dataset.filterText || item.textContent);
-        const visible = !query || haystack.includes(query);
+        const visible = (!query || haystack.includes(query))
+          && (!kind?.value || kind.value === item.dataset.kindName)
+          && (!topic?.value || topic.value === item.dataset.topicName);
         item.hidden = !visible;
         if (visible) visibleCount += 1;
       }
       for (const group of groups) group.hidden = !group.querySelector("[data-filter-item]:not([hidden])");
       if (letters) letters.hidden = Boolean(query);
       setVisible(empty, visibleCount === 0);
+      if (count) count.textContent = visibleCount + (visibleCount === 1 ? " reading" : " readings");
     }
 
+    kind?.addEventListener("change", () => {
+      if (kind.value === "study") topic.value = "";
+      filter();
+    });
+    topic?.addEventListener("change", () => {
+      if (topic.value) kind.value = "article";
+      filter();
+    });
+    // Preserve this archive visit on Back without a query string, storage or telemetry.
+    if (kind && topic) {
+      const restore = () => {
+        const saved = history.state?.readingFilter;
+        if (!saved) return;
+        input.value = saved.text;
+        kind.value = saved.kind;
+        topic.value = saved.topic;
+        filter();
+      };
+      restore();
+      window.addEventListener("pageshow", restore);
+      window.addEventListener("pagehide", () => {
+        history.replaceState({ ...history.state, readingFilter: {
+          text: input.value, kind: kind.value, topic: topic.value
+        } }, "");
+      });
+    } else {
+      window.addEventListener("pageshow", filter);
+    }
     input.addEventListener("input", filter);
     clear?.addEventListener("click", () => {
+      if (kind) kind.value = "";
+      if (topic) topic.value = "";
       input.value = "";
       input.focus();
       filter();

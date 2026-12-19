@@ -53,7 +53,7 @@ test("handbook generates one hub and exactly seventeen canonical article routes"
   assert.match(hub, /"@type":"ItemList"/);
   assert.match(hub, /"numberOfItems":17/);
   assert.match(hub, /"@type":"BreadcrumbList"/);
-  assert.equal((hub.match(/class="surface chapter-card"/g) ?? []).length, 17);
+  assert.equal((hub.match(/class="chapter-card"/g) ?? []).length, 17);
   assert.match(hub, /Part I · The Triple Gem &amp; Refuge/);
   assert.match(hub, /Part II · The Lay Buddhist Path/);
   assert.match(hub, /Part III · Buddhist Ethics &amp; Wholesome Living/);

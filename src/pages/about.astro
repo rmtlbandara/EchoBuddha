@@ -1,4 +1,5 @@
 ---
+import SectionLinks from "../components/SectionLinks.astro";
 import Layout from "../layouts/Layout.astro";
 import { SITE } from "../data/site";
 import { PUBLISHER_CONTACT_SCHEMA } from "../data/editorialGovernance";
@@ -23,6 +24,11 @@ const jsonLd = {
       <p class="lede">
         Echo Buddha is a quiet online space for original Buddhist-inspired quotes, articles, and meditation guidance.
       </p>
+      <SectionLinks label="On this page" links={[
+        { label: "Our approach", href: "#editorial-approach" },
+        { label: "Who writes here", href: "#publisher" },
+        { label: "Contact", href: "#contact" },
+      ]} />
     </div>
   </section>
   <section class="section section--tight">
@@ -56,7 +62,7 @@ const jsonLd = {
         The website separates original reflections from traditional Buddhist themes. When a page discusses a teaching,
         it is presented as an accessible explanation rather than an official translation or final authority.
       </p>
-      <h2>Editorial Approach</h2>
+      <h2 id="editorial-approach">Editorial Approach</h2>
       <p>
         Echo Buddha publishes original writing in accessible language. The editorial voice avoids sensational claims,
         false attribution, invented authority, and promises that meditation or spiritual practice will guarantee a
@@ -68,7 +74,7 @@ const jsonLd = {
         <a href="/how-echo-buddha-creates-content/">How Echo Buddha Creates Content</a>, or read about
         <a href="/authors/echo-buddha-editorial/">Echo Buddha Editorial</a>.
       </p>
-      <h2>Publisher and Authorship</h2>
+      <h2 id="publisher">Publisher and Authorship</h2>
       <p>
         Echo Buddha is the publisher responsible for this website. “Echo Buddha Editorial” is the organizational
         publication byline used on site-authored material; it is not a named person, a professional credential, or a
@@ -82,7 +88,7 @@ const jsonLd = {
         and reputable translations. The <a href="/quote-attribution-policy/">Quote Attribution Policy</a> and
         <a href="/buddhist-sources-and-citations/">Buddhist Sources and Citations</a> explain those standards.
       </p>
-      <h2>Transparency and Contact</h2>
+      <h2 id="contact">Transparency and Contact</h2>
       <p>
         Please review the <a href="/disclaimer/">Disclaimer</a> for important limitations, the
         <a href="/privacy-policy/">Privacy Policy</a> for information about analytics and advertising, or

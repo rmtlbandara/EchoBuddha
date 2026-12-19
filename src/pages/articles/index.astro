@@ -2,13 +2,15 @@
 import { EDITION_COPY } from "../../data/novemberEdition";
 import Layout from "../../layouts/Layout.astro";
 import ArticleCard from "../../components/ArticleCard.astro";
-import { SITE, articleCategories } from "../../data/site";
+import { SITE, articleCategories, getArticleCategory } from "../../data/site";
 import { PUBLISHER_SCHEMA } from "../../data/editorialGovernance";
 
+import { readingGroups } from "../../utils/readingCollection";
 import { publishedReading as listing } from "../../data/publishedReading";
 
-const title = "Articles and Blog";
+const title = "Articles and studies";
 const description = "Browse Echo Buddha articles on mindfulness, meditation, compassion, patience, and Buddhist-inspired daily reflection.";
+const groups = readingGroups(listing, item => ("article" in item ? item.article : item.page).description);
 const jsonLd = [
   {
     "@context": "https://schema.org",
@@ -52,70 +54,44 @@ const jsonLd = [
 ---
 
 <Layout title={title} description={description} canonicalPath="/articles/" jsonLd={jsonLd}>
-  <section class="page-hero">
-    <div class="container prose">
-      <span class="eyebrow">Articles</span>
-      <h1>Articles and Blog</h1>
-      <p class="lede">
-        Original educational writing on meditation, Buddhist wisdom, and practical ways to meet daily life with care.
-      </p>
-      <nav class="archive-jumps" aria-label="Browse the article library">
-        <a href="#article-filter">Search articles</a>
-        <a href="#all-articles">Latest articles and studies</a>
+  <section class="container archive" data-filter-root>
+    <span class="eyebrow">Reading archive</span>
+    <h1>Articles and studies</h1>
+    <div class="filters">
+      <label>Search the collection
+        <input id="article-filter" type="search" data-filter-input autocomplete="off" placeholder="Title, topic or keyword" />
+      </label>
+      <label>Type
+        <select data-kind><option value="">All reading</option><option value="article">Articles</option><option value="study">Sutta studies</option></select>
+      </label>
+      <label>Article topic
+        <select data-topic><option value="">All topics</option>
+          {articleCategories.map(c => <option value={c.slug}>{c.name} ({c.count})</option>)}
+        </select>
+      </label>
+      <button type="button" data-filter-clear>Reset</button>
+    </div>
+    <details>
+      <summary>Browse topic pages and studies</summary>
+      <nav class="category-grid" aria-label="Article categories">
+        {articleCategories.map(c => <a href={`/articles/category/${c.slug}/`}>{c.name} · {c.count} articles</a>)}
+        <a href="/learn/sutta-for-daily-life/">All sutta notes and studies</a>
       </nav>
+    </details>
+    <h2 id="all-articles" aria-live="polite" data-result-count>{listing.length} readings</h2>
+    <p data-filter-empty hidden>No matches. Try a shorter term or reset the filters.</p>
+    {groups.map(group => (
+      <div class="archive-cards">
+      {group.map(item => (
+        <div data-filter-item data-kind-name={"article" in item ? "article" : "study"}
+          data-topic-name={"article" in item ? getArticleCategory(item.article.category).slug : ""}
+          data-filter-text={item.filterText}>
+          {"article" in item ? <ArticleCard article={item.article} /> : <ArticleCard study={item.page} />}
+        </div>
+      ))}
     </div>
-  </section>
-
-  <section class="section section--tight">
-    <div class="container article-index">
-      <div data-filter-root>
-        <div class="category-heading">
-          <span class="eyebrow">Browse by category</span>
-          <h2>Article Topics</h2>
-        </div>
-        <nav class="category-grid" aria-label="Article categories">
-          {articleCategories.map((category) => (
-            <a class="category-link surface" href={`/articles/category/${category.slug}/`}>
-              <span>{category.name}</span>
-              <small>{category.count} {category.count === 1 ? "article" : "articles"}</small>
-            </a>
-          ))}
-        </nav>
-
-        <div class="surface filter-panel">
-          <label for="article-filter">Search articles</label>
-          <div class="filter-controls">
-            <input
-              id="article-filter"
-              type="search"
-              data-filter-input
-              autocomplete="off"
-              placeholder="Search by title, topic, excerpt, category, or keyword..."
-            />
-            <button type="button" data-filter-clear>Clear</button>
-          </div>
-          <p class="filter-empty" data-filter-empty hidden>No articles found. Try meditation, anger, patience, or mindfulness.</p>
-        </div>
-
-        <h2 id="all-articles" class="all-articles-heading">All Articles</h2>
-        <div class="grid grid--2 archive-cards">
-          {listing.map(item => (
-            <div data-filter-item data-filter-text={item.filterText}>
-              {"article" in item ? <ArticleCard article={item.article} /> : <ArticleCard study={item.page} />}
-            </div>
-          ))}
-        </div>
-      </div>
-      <aside class="sidebar">
-        <div class="surface sidebar-note">
-          <h2>Editorial Note</h2>
-          <p>
-            Echo Buddha publishes original educational writing in clear language. Articles are reviewed for
-            respectful presentation, practical usefulness, and consistency with the site's contemplative purpose.
-          </p>
-        </div>
-      </aside>
-    </div>
+    ))}
+    <aside><a href="/editorial-policy/">How Echo Buddha reviews its articles</a></aside>
   </section>
 
   <section class="section section--tight"><div class="container prose"><h2>{EDITION_COPY[179]}</h2><p>{EDITION_COPY[180]}</p><p>{EDITION_COPY[181]}</p></div></section>
@@ -139,158 +115,30 @@ const jsonLd = [
 </Layout>
 
 <style>
-  .archive-jumps { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
-  .archive-jumps a { padding-block: .45rem; font-weight: 700; }
-
-  .article-index {
-    overflow-wrap: anywhere;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 2rem;
+  .archive { padding-block: 2rem; }
+  .filters, .category-grid { display: grid; gap: .6rem; align-items: end; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .filters label { min-width: 0; font: 650 .88rem/1.8 var(--font-sans); }
+  .filters :is(input,select,button) {
+    display: block; width: 100%; font: 1rem var(--font-sans); color: var(--color-ink);
+    padding: .5rem; border: 1px solid #768378; border-radius: var(--radius); min-height: 2.8rem; background: white;
   }
-
-  .sidebar-note {
-    padding: 1.25rem;
+  .filters button { background: var(--color-forest); color: white; cursor: pointer; }
+  .filters label:first-child { grid-column: 1/-1; }
+  @media (min-width: 23rem) and (max-width: 44.999rem) {
+    .filters { grid-template-columns: 1fr 1.1fr auto; }
   }
-
-  .sidebar-note h2 {
-    font-size: 1.4rem;
+  details { margin-block: .5rem; }
+  summary { padding-block: .55rem; color: var(--color-green); }
+  [data-result-count] { font: 650 .92rem var(--font-sans); margin-top: 1.2rem; }
+  .archive-cards { display: grid; grid-auto-rows: 1fr; column-gap: 2.25rem; }
+  .archive-cards:has(> :only-child) { grid-template-columns: minmax(0,1fr); }
+  .archive-cards > :not([hidden]) { display: grid; min-width: 0; }
+  @media (scripting: none) { .filters { display: none; } }
+  @media (min-width: 45rem) {
+    .filters { grid-template-columns: minmax(0,2fr) 1fr 1.25fr auto; }
+    .filters label:first-child { grid-column: auto; }
+    .filters button { padding-inline: 1.5rem; }
+    .category-grid { grid-template-columns: repeat(3,1fr); }
   }
-
-  .category-heading h2,
-  .all-articles-heading {
-    font-size: clamp(1.8rem, 4vw, 2.4rem);
-  }
-
-  .category-grid {
-    display: grid;
-    gap: 0.75rem;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .archive-cards,
-  .category-grid {
-    grid-auto-rows: 1fr;
-  }
-
-  .archive-cards > [data-filter-item]:not([hidden]) {
-    display: grid;
-  }
-
-  .category-link {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-    padding: 1rem;
-    text-decoration: none;
-  }
-
-  .category-link span {
-    color: var(--color-ink);
-    font-family: var(--font-serif);
-    font-size: 1.08rem;
-    font-weight: 700;
-  }
-
-  .category-link small {
-    color: var(--color-green);
-    font-size: 0.8rem;
-    font-weight: 800;
-  }
-
-  .category-link:hover {
-    border-color: var(--color-green);
-  }
-
-  .all-articles-heading {
-    margin-top: 3rem;
-  }
-
-  .filter-panel {
-    display: grid;
-    gap: 0.75rem;
-    margin-top: 1.5rem;
-    padding: 1.25rem;
-  }
-
-  .filter-panel label {
-    color: var(--color-ink);
-    font-family: var(--font-serif);
-    font-size: 1.35rem;
-    font-weight: 700;
-  }
-
-  .filter-controls {
-    display: grid;
-    gap: 0.65rem;
-  }
-
-  .article-index > *, .filter-panel > *, .filter-controls > *, [data-filter-item] {
-    min-width: 0;
-  }
-
-  @media (max-width: 40rem) {
-    .category-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); }
-  }
-
-  .filter-controls input {
-    background: #fffdf8;
-    border: 1px solid var(--color-line);
-    border-radius: var(--radius);
-    color: var(--color-ink);
-    font: inherit;
-    min-height: 3rem;
-    padding: 0.75rem 0.9rem;
-    width: 100%;
-  }
-
-  .filter-controls button {
-    background: transparent;
-    border: 1px solid var(--color-brown);
-    border-radius: var(--radius);
-    color: var(--color-brown);
-    cursor: pointer;
-    font: inherit;
-    font-weight: 800;
-    min-height: 2.75rem;
-    padding: 0.7rem 1rem;
-  }
-
-  .filter-controls button:hover {
-    background: var(--color-green-soft);
-    border-color: var(--color-green);
-    color: var(--color-green);
-  }
-
-  .filter-empty {
-    color: var(--color-muted);
-    margin-bottom: 0;
-  }
-
-  .archive-intro {
-    background: rgba(247, 240, 229, 0.64);
-    border-top: 1px solid var(--color-line);
-  }
-
-  @media (min-width: 960px) {
-    .article-index {
-      align-items: start;
-      grid-template-columns: minmax(0, 1fr) 280px;
-    }
-
-    .sidebar {
-      position: sticky;
-      top: 5.5rem;
-    }
-  }
-
-  @media (min-width: 720px) {
-    .category-grid {
-      grid-template-columns: repeat(5, minmax(0, 1fr));
-    }
-
-    .filter-controls {
-      grid-template-columns: minmax(0, 1fr) auto;
-    }
-  }
+  @media (min-width: 64rem) { .archive-cards { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 </style>

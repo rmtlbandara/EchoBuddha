@@ -1,0 +1,14 @@
+---
+import type { LearningPage } from "../data/learn";
+type Props = { art: NonNullable<LearningPage["cardImage"]>; sizes: string; lead?: boolean };
+const { art, sizes, lead = false } = Astro.props;
+const widths = art.width === 1200 ? [320, 640, 1200] : [320, art.width];
+const variants = (type: string) => widths.map(w =>
+  `${art.path.slice(0, -5)}${w === art.width ? "" : "-" + w}.${type} ${w}w`
+).join(", ");
+const attributes = { src: art.path, srcset: variants("webp"), sizes, width: art.width, height: art.height, decoding: "async" } as const;
+---
+<picture>
+  <source type="image/avif" srcset={variants("avif")} sizes={sizes} />
+  {lead ? <img {...attributes} loading="eager" alt={art.alt} /> : <img {...attributes} loading="lazy" alt="" />}
+</picture>

@@ -8,18 +8,18 @@ const description = "The requested Echo Buddha page could not be found. Return t
 <Layout title={title} description={description} canonicalPath={false} noindex>
   <section class="page-hero not-found">
     <div class="container prose">
-      <span class="eyebrow">404</span>
+      <span class="eyebrow">Error 404</span>
       <h1>Page Not Found</h1>
       <p class="lede">
         The page may have moved or the address may be incomplete. Search for the topic, begin again with Start Here,
         or choose one of the main paths below.
       </p>
       <nav class="not-found-links" aria-label="Helpful links">
-        <a class="button" href="/">Home</a>
-        <a class="button button--secondary" href="/search/">Search</a>
-        <a class="button button--secondary" href="/start-here/">Start Here</a>
-        <a class="button button--secondary" href="/learn/">Learn</a>
-        <a class="button button--secondary" href="/meditation/">Meditation</a>
+        <a class="button" href="/search/">Search Echo Buddha</a>
+        <a href="/">Home</a>
+        <a href="/start-here/">Start Here</a>
+        <a href="/learn/">Learn</a>
+        <a href="/meditation/">Meditation</a>
       </nav>
     </div>
   </section>
@@ -27,13 +27,14 @@ const description = "The requested Echo Buddha page could not be found. Return t
 
 <style>
   .not-found {
-    min-height: 65vh;
+    min-height: 45vh;
   }
 
   .not-found-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.75rem;
+    align-items: center;
+    gap: .75rem 1.25rem;
     margin-top: 1.5rem;
   }
 </style>

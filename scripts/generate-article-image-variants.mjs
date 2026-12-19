@@ -44,6 +44,11 @@ for (const thumbnail of thumbnails) {
   const source = sourceCandidate && await exists(sourceCandidate) ? sourceCandidate : primary;
 
   if (!(await exists(source))) throw new Error(`Missing source image for ${thumbnail}`);
+  await Promise.all([
+    writeVariant(source, path.join(articleDirectory, `${stem}-240.avif`), 240, 135, "avif", 52),
+    writeVariant(source, path.join(articleDirectory, `${stem}-240.webp`), 240, 135, "webp", 80)
+  ]);
+  if (process.argv.includes("--cards-only")) continue;
   if (source !== primary) await writeVariant(source, primary, 1200, 675, "webp", 82);
 
   await Promise.all([

@@ -241,9 +241,9 @@ test("hub, internal search, and sitemap discover all twelve question pages exact
 
 test("homepage uses one representative question as a compact gateway in the intended journey position", () => {
   const homepage = read("dist/index.html");
-  const returnSection = homepage.indexOf("Pause With One Reflection");
+  const returnSection = homepage.indexOf("Today’s reflection");
   const deeperSection = homepage.indexOf('<section class="section deeper-questions"');
-  const aboutSection = homepage.indexOf("Why Readers Can Trust the Care Behind the Work");
+  const aboutSection = homepage.indexOf("Reference and editorial information");
 
   assert.ok(returnSection >= 0 && deeperSection > returnSection && aboutSection > deeperSection);
 
@@ -251,7 +251,7 @@ test("homepage uses one representative question as a compact gateway in the inte
   assert.equal((deeperSectionHtml.match(/<article class="question-highlight"/g) ?? []).length, 1);
   assert.match(deeperSectionHtml, /Source-aware study/);
   assert.match(deeperSectionHtml, /Questions About Buddhist Tradition/);
-  assert.match(deeperSectionHtml, /Explore all Questions About Buddhism/);
+  assert.match(deeperSectionHtml, /All questions/);
   assert.match(deeperSectionHtml, /\/learn\/questions-about-buddhism\//);
   assert.match(deeperSectionHtml, new RegExp(escapeRegex(questionRoutes[1])));
   for (const [index, route] of questionRoutes.entries()) {

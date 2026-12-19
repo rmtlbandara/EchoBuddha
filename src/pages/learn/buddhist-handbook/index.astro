@@ -97,7 +97,7 @@ const jsonLd = [
         </div>
         <ol class="chapter-grid" start={part.chapters[0].number}>
           {part.chapters.map((page) => (
-            <li class="surface chapter-card">
+            <li class="chapter-card">
               <span class="chapter-number" aria-hidden="true">{String(page.number).padStart(2, "0")}</span>
               <div>
                 <h3><a href={getHandbookPath(page)}>{page.title}</a></h3>
@@ -134,7 +134,7 @@ const jsonLd = [
 </Layout>
 
 <style>
-  .handbook-hero { background: linear-gradient(135deg, rgba(240, 232, 211, 0.72), rgba(231, 240, 229, 0.54)); }
+  .handbook-hero { background: var(--color-green-soft); }
   .handbook-hero__grid { align-items: center; display: grid; gap: clamp(2rem, 5vw, 4.5rem); grid-template-columns: minmax(0, 1fr); }
   .handbook-hero__visual { display: block; }
   .handbook-hero__visual img { aspect-ratio: 16 / 9; border: 1px solid var(--color-line); border-radius: calc(var(--radius) * 1.5); box-shadow: var(--shadow-soft); display: block; height: auto; object-fit: cover; width: 100%; }
@@ -143,8 +143,8 @@ const jsonLd = [
   .scope-grid, .pathway-grid { display: grid; gap: 1.25rem 2.5rem; grid-template-columns: minmax(0, 1fr); overflow-wrap: anywhere; }
   .scope-note, .pathway-card { padding: 1.4rem; }
   .scope-note p:last-child, .pathway-card p:last-of-type { margin-bottom: 0; }
-  .chapter-grid { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); list-style: none; margin: 2rem 0 0; padding: 0; }
-  .chapter-card { display: grid; gap: 1rem; grid-template-columns: auto minmax(0, 1fr); overflow-wrap: anywhere; padding: min(1.35rem, 5vw); }
+  .chapter-grid { display: grid; gap: 0 2rem; grid-template-columns: minmax(0, 1fr); list-style: none; margin: 2rem 0 0; padding: 0; }
+  .chapter-card { display: grid; gap: 1rem; grid-template-columns: auto minmax(0, 1fr); overflow-wrap: anywhere; padding: 1.1rem 0; border-top: 1px solid var(--color-line); }
   .chapter-number { color: var(--color-gold-dark, #75531f); font-family: var(--font-display); font-size: 1.45rem; font-weight: 800; }
   .chapter-card h3 { font-size: 1.35rem; margin: 0 0 0.45rem; }
   .chapter-card p { color: var(--color-muted); margin: 0; }

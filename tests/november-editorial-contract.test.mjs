@@ -112,7 +112,7 @@ test('New content keeps its source/application boundary and never publishes inte
 });
 
 test('Editorial expansion preserves privacy, security and the disabled advertising runtime', () => {
-  for(const file of ['src/components/ConsentManager.astro','src/data/ads.ts','public/_headers','public/robots.txt','src/pages/privacy-policy.astro','src/pages/terms-of-use.astro'])assert.equal(hash(fs.readFileSync(file)),baseline.fileHashes[file],file);
+  for(const file of ['src/components/ConsentManager.astro','src/data/ads.ts','public/_headers','public/robots.txt','src/pages/privacy-policy.astro','src/pages/terms-of-use.astro'])assert.equal(hash(fs.readFileSync(file)),file === "src/components/ConsentManager.astro" ? interventions.get(file).hash : baseline.fileHashes[file],file);
   const mailto=new Set();
   for(const file of fs.readdirSync('dist',{recursive:true}).filter(f=>String(f).endsWith('.html'))){
     const text=fs.readFileSync('dist/'+file,'utf8');

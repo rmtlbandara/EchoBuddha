@@ -17,6 +17,7 @@ export const FOOTER_SOCIAL_PROFILES = [
   medium
 ] as const;
 
+export const SIGNATURE = { path: "/images/echo-buddha.svg", width: 292, height: 52 } as const;
 export const PUBLISHER_LOGO = { path: "/images/publisher-logo.png", width: 512, height: 512 } as const;
 export const DEFAULT_SHARE_IMAGE = { path: "/og-default.png", width: 1200, height: 630, alt: "Echo Buddha — Buddhist wisdom for everyday life" } as const;
 

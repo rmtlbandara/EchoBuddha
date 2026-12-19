@@ -8,10 +8,12 @@ const popularSearches = ["Mindfulness", "Metta", "Karma", "Anicca", "Meditation"
     class="search-trigger"
     type="button"
     data-search-open
+    aria-label="Search"
     aria-haspopup="dialog"
     aria-controls="site-search-panel"
     aria-expanded="false"
   >
+    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg>
     <span>Search</span>
   </button>
   <div class="search-backdrop" data-search-backdrop hidden></div>
@@ -27,7 +29,7 @@ const popularSearches = ["Mindfulness", "Metta", "Karma", "Anicca", "Meditation"
     <div class="search-panel__header">
       <div>
         <span class="eyebrow">Search Echo Buddha</span>
-        <h2 id="site-search-heading">Find Buddhist Wisdom</h2>
+        <h2 id="site-search-heading">Find a teaching or practice</h2>
       </div>
       <button class="search-close" type="button" data-search-close aria-label="Close search">&times;</button>
     </div>
@@ -35,7 +37,6 @@ const popularSearches = ["Mindfulness", "Metta", "Karma", "Anicca", "Meditation"
       <label class="visually-hidden" for="header-search-input">Search Buddhist wisdom</label>
       <input
         id="header-search-input"
-        name="q"
         type="search"
         data-search-input
         autocomplete="off"
@@ -88,19 +89,19 @@ const popularSearches = ["Mindfulness", "Metta", "Karma", "Anicca", "Meditation"
     background: rgba(38, 35, 31, 0.34);
     inset: 0;
     position: fixed;
-    z-index: 30;
+    z-index: 50;
   }
 
   .search-panel {
     inset: 5.5rem 1rem auto;
     margin-inline: auto;
-    max-height: calc(100vh - 7rem);
+    max-height: calc(100dvh - 7rem);
     max-width: 720px;
     overflow: auto;
     padding: 1.25rem;
     position: fixed;
     width: min(100% - 2rem, 720px);
-    z-index: 31;
+    z-index: 51;
   }
 
   .search-panel__header {
@@ -111,7 +112,7 @@ const popularSearches = ["Mindfulness", "Metta", "Karma", "Anicca", "Meditation"
   }
 
   .search-panel h2 {
-    font-size: clamp(1.7rem, 4vw, 2.25rem);
+    font-size: clamp(1.7rem, 4vw, 2.75rem);
   }
 
   .search-close {
@@ -124,10 +125,10 @@ const popularSearches = ["Mindfulness", "Metta", "Karma", "Anicca", "Meditation"
     display: inline-flex;
     font-size: 1.35rem;
     font-weight: 800;
-    height: 2.25rem;
+    height: 2.75rem;
     justify-content: center;
     line-height: 1;
-    width: 2.25rem;
+    width: 2.75rem;
   }
 
   .search-close:hover {
@@ -217,9 +218,10 @@ const popularSearches = ["Mindfulness", "Metta", "Karma", "Anicca", "Meditation"
   }
 
   @media (max-width: 620px) {
+    button.search-trigger span { display: none; }
     .search-panel {
-      inset: 4.75rem 0.75rem auto;
-      max-height: calc(100vh - 5.5rem);
+      inset: .75rem 0.75rem auto;
+      max-height: calc(100dvh - 1.5rem);
       padding: 1rem;
       width: calc(100% - 1.5rem);
     }

@@ -98,7 +98,7 @@ const jsonLd = [
       itemListElement: [
         "Daily Buddhist Reflection Tool",
         "Random Buddhist Quote Tool",
-        "5-Minute Meditation Timer",
+        "Meditation Timer",
         "Breathing Practice Timer",
         "7-Day Mindfulness Challenge",
         "Buddhist Terms Mini Glossary"
@@ -124,11 +124,8 @@ const jsonLd = [
   <section class="page-hero">
     <div class="container prose">
       <span class="eyebrow">Practice tools</span>
-      <h1>Buddhist Mindfulness Tools and Daily Practice Resources</h1>
-      <p class="lede">
-        Simple static tools for daily Buddhist-inspired reflection, quotes, meditation timing, breathing practice, and
-        beginner mindfulness. Everything works in your browser without login or a database.
-      </p>
+      <h1>Tools for daily practice</h1>
+      <p class="lede">Set a timer, follow your breathing or choose a reflection. Each tool works in your browser.</p>
       <SectionLinks label="Choose a practice tool" links={[
         { label: "Meditation timer", href: "#timer-heading" },
         { label: "Breathing timer", href: "#breathing-heading" },
@@ -174,8 +171,18 @@ const jsonLd = [
       <section class="surface tool-panel" aria-labelledby="timer-heading">
         <div class="tool-heading">
           <span class="eyebrow">Timer</span>
-          <h2 id="timer-heading">5-Minute Meditation Timer</h2>
-          <p>A quiet timer for short meditation. Practice gently and stop if the session feels overwhelming.</p>
+          <h2 id="timer-heading">Meditation Timer</h2>
+          <p>Practice gently and stop if the session feels overwhelming. <a href="/meditation-safety/">Meditation safety</a></p>
+        </div>
+        <div class="timer-options">
+          <label>Duration
+            <select data-duration>
+              {[1, 3, 5, 10, 15, 20, 30].map(minutes => (
+                <option value={minutes} selected={minutes === 5}>{minutes} {minutes === 1 ? "minute" : "minutes"}</option>
+              ))}
+            </select>
+          </label>
+          <label><input type="checkbox" data-chime autocomplete="off" /> Soft chime at the end</label>
         </div>
         <div class="timer-display" data-timer-display>05:00</div>
         <div class="tool-actions">
@@ -190,7 +197,7 @@ const jsonLd = [
         <div class="tool-heading">
           <span class="eyebrow">Breath</span>
           <h2 id="breathing-heading">Breathing Practice Timer</h2>
-          <p>Follow a simple inhale and exhale rhythm. This can support mindful attention for some readers.</p>
+          <p>Let your breath move naturally. Skip the rhythm if it feels uncomfortable. You can also notice your feet on the floor or listen to nearby sounds.</p>
         </div>
         <div class="breath-visual" data-breath-visual>
           <span data-breath-label>Inhale</span>
@@ -289,7 +296,10 @@ const jsonLd = [
   const copyStatus = document.querySelector("[data-copy-status]");
   let reflectionIndex = new Date().getDate() % reflectionItems.length;
   let quoteIndex = new Date().getDate() % quoteItems.length;
-  const sessionLength = 300_000;
+  const duration = document.querySelector("[data-duration]");
+  const chime = document.querySelector("[data-chime]");
+  let sessionLength = Number(duration.value) * 60_000;
+  let audio;
   let remainingMs = sessionLength;
   let deadline = 0;
   let timerId;
@@ -388,6 +398,39 @@ const jsonLd = [
   const timerPause = document.querySelector("[data-timer-pause]");
   const timerMessage = document.querySelector("[data-timer-message]");
 
+  // Create audio only in response to an explicit choice and a user gesture.
+  function prepareChime() {
+    if (!chime.checked) return;
+    const unavailable = () => {
+      chime.checked = false;
+      timerMessage.textContent = "Sound unavailable. The timer still works silently.";
+    };
+    try {
+      audio ??= new AudioContext();
+      audio.resume().catch(unavailable);
+    } catch {
+      unavailable();
+    }
+  }
+
+  function finishChime() {
+    if (!chime.checked || audio?.state !== "running") return;
+    const tone = audio.createOscillator();
+    const gain = audio.createGain();
+    const now = audio.currentTime;
+    tone.frequency.value = 528;
+    gain.gain.setValueAtTime(0, now);
+    gain.gain.linearRampToValueAtTime(.08, now + .035);
+    gain.gain.exponentialRampToValueAtTime(.0001, now + 1.6);
+    tone.connect(gain).connect(audio.destination);
+    tone.start(now);
+    tone.stop(now + 1.65);
+  }
+
+  chime.addEventListener("change", () => {
+    if (deadline) prepareChime();
+  });
+
   function stopTimer() {
     window.clearInterval(timerId);
     deadline = 0;
@@ -401,8 +444,10 @@ const jsonLd = [
     updateTimer();
     if (remainingMs === 0) {
       stopTimer();
+      duration.disabled = false;
       timerStart.textContent = "Start again";
       timerMessage.textContent = "Practice complete. Return gently.";
+      finishChime();
     }
   }
 
@@ -413,7 +458,9 @@ const jsonLd = [
     timerStart.disabled = true;
     timerStart.textContent = "Start";
     timerPause.disabled = false;
+    duration.disabled = true;
     timerMessage.textContent = "Timer running.";
+    prepareChime();
     syncTimer();
     timerId = window.setInterval(syncTimer, 250);
   });
@@ -425,13 +472,18 @@ const jsonLd = [
     timerStart.textContent = "Resume";
     timerMessage.textContent = "Timer paused.";
   });
-  document.querySelector("[data-timer-reset]").addEventListener("click", () => {
+  function resetTimer() {
+    duration.disabled = false;
+    sessionLength = Number(duration.value) * 60_000;
     stopTimer();
     remainingMs = sessionLength;
     updateTimer();
     timerStart.textContent = "Start";
-    timerMessage.textContent = "Timer reset to five minutes.";
-  });
+    timerMessage.textContent = "Timer set for " + duration.selectedOptions[0].textContent + ".";
+  }
+  duration.addEventListener("change", resetTimer);
+  document.querySelector("[data-timer-reset]").addEventListener("click", resetTimer);
+  updateTimer();
 
   document.querySelector("[data-breath-start]")?.addEventListener("click", () => {
     const visual = document.querySelector("[data-breath-visual]");
@@ -538,6 +590,24 @@ const jsonLd = [
     text-decoration: none;
   }
 
+  .timer-options, .timer-options label {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .5rem 1rem;
+    min-height: 44px;
+  }
+
+  .timer-options select {
+    padding: .5rem;
+    color: inherit;
+    background: var(--color-surface);
+    font: inherit;
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius);
+  }
+
+  .timer-options input { width: 1.25rem; height: 1.25rem; margin: 0; }
   .timer-display {
     color: var(--color-brown);
     font-family: var(--font-serif);

@@ -432,8 +432,13 @@ export const APPRECIATIVE_JOY_ARTICLE: Article = {
   "category": "Practice",
   "readTime": "5 min read",
   "presentation": "manuscript",
-  "thumbnail": "/images/articles/appreciative-joy-when-comparison-hurts.webp",
-  "imageAlt": "Their good news and my unmet hope: two facts can coexist, and neither decides my worth. Original Echo Buddha editorial diagram.",
+  "thumbnail": "/images/articles/two-letters.webp",
+  "diagram": {
+    "path": "/images/articles/appreciative-joy-when-comparison-hurts.webp",
+    "alt": "Their good news and my unmet hope can coexist. Neither decides my worth.",
+    "caption": "Room for both · An Echo Buddha reflection"
+  },
+  "imageAlt": "Flowers and a letter emerge from an envelope where light meets shadow. Two petals have fallen.",
   "tags": [
     "Appreciative joy",
     "Mudita",

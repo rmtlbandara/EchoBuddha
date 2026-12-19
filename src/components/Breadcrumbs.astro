@@ -59,13 +59,6 @@ const { items } = Astro.props;
     min-height: 1.75rem;
   }
 
-  .breadcrumbs span {
-    overflow-wrap: anywhere;
-  }
-
-  @media (max-width: 420px) {
-    .breadcrumbs li:last-child {
-      flex: 1 1 100%;
-    }
-  }
+  /* The H1 identifies this page. Keep only the parent trail in the reading flow. */
+  .breadcrumbs li:last-child, .breadcrumbs li:nth-last-child(2)::after { display: none; }
 </style>
